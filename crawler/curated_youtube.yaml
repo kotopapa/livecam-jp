@@ -4162,14 +4162,15 @@ cameras:
     lng: 142.4694
     note: "埋め込み不可→誘導型 旧ID WQfqitaVfqA は配信終了→チャンネル/liveの現行IDに差替え(2026-08-25)。channel_id追加"
 
-  - id: curated-r2-4d786767
-    name: 富良野スキー場 北の峰
-    operator: "FURANO LIVE CAM"
-    video_id: "xu7xanczRus"
-    category: scenic
-    prefecture: "01"
-    lat: 43.3497
-    lng: 142.3958
+  # 2026-11-29 退役: 配信枠が開始待ちのまま（予定 2023-04-27）、チャンネルに現行ライブなし（最後の配信は3年前）
+  # - id: curated-r2-4d786767
+  # name: 富良野スキー場 北の峰
+  # operator: "FURANO LIVE CAM"
+  # video_id: "xu7xanczRus"
+  # category: scenic
+  # prefecture: "01"
+  # lat: 43.3497
+  # lng: 142.3958
 
   - id: curated-r2-8f407d9f
     name: 霧ヶ峰高原 ビバルデの丘
