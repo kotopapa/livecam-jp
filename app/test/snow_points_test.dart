@@ -56,6 +56,23 @@ void main() {
     expect(r.observedAt, DateTime(2026, 12, 30, 21, 0));
     expect(r.externalSources.map((s) => s.id), ['mlit', 'tottori']);
     expect(r.byPrefecture().length, 3);
+    expect(r.zeros.map((o) => o.station.id), ['mlit:1']);
+  });
+
+  test('parse: 路線名 r を観測点に持たせる。無ければ null', () {
+    final d = SnowPoints.parse({
+      'version': 'v',
+      'sources': [
+        {
+          'id': 'mlit', 'name': 'n', 'short': '国交省', 'points': [
+            {'id': '1', 'n': '八紘沢', 'r': '国道112号', 'lat': 38.5, 'lng': 139.9, 'd': 37},
+            {'id': '2', 'n': '路線なし', 'lat': 38.5, 'lng': 139.9, 'd': 1},
+          ]
+        }
+      ]
+    })!;
+    expect(d.sources.single.points.map((p) => p.station.route),
+        ['国道112号', null]);
   });
 
   test('merge: アメダスが無ければ配信の版をJST壁時計にする。両方無ければ null', () {

@@ -28,7 +28,11 @@ class SnowStation {
     required this.municipality,
     this.source,
     this.sourceId,
+    this.route,
   });
+
+  /// 観測点のある路線名（「国道112号」など）。道路管理者の観測点にだけ入る
+  final String? route;
 
   /// 出典の短い名前（「国交省」など）。アメダスは null
   final String? source;
@@ -69,7 +73,7 @@ class SnowObs {
   final int? snow24h;
 }
 
-/// 市区町村ごとのまとめ（観測点は積雪深の深い順）
+/// 市区町村ごとのまとめ（観測点は積雪深の深い順。積雪 0cm の観測点も末尾に入る）
 class SnowMunicipality {
   const SnowMunicipality(
       {required this.code, required this.stations});
@@ -93,8 +97,9 @@ class SnowPrefecture {
   /// 最深の観測点
   SnowObs get deepest => municipalities.first.stations.first;
 
-  int get stationCount =>
-      municipalities.fold(0, (n, m) => n + m.stations.length);
+  /// 積雪のある（1cm 以上の）観測点の数
+  int get stationCount => municipalities.fold(
+      0, (n, m) => n + m.stations.where((o) => o.depth >= 1).length);
 }
 
 /// 1回分の観測（10分値）
@@ -103,7 +108,12 @@ class SnowReport {
     required this.observedAt,
     required this.observations,
     this.externalSources = const [],
+    this.zeros = const [],
   });
+
+  /// 積雪深 0cm を観測している点。積雪のある市区町村の一覧にだけ添える
+  /// （山間部の 1 点だけが出て、市街地にも雪があるように読めるのを避ける）
+  final List<SnowObs> zeros;
 
   /// 合算に含まれている外部情報源（アメダス以外）。出典表記に使う
   final List<SnowPointSource> externalSources;
@@ -122,6 +132,12 @@ class SnowReport {
       final m = o.station.municipality;
       if (p == null || m == null) continue;
       byPref.putIfAbsent(p, () => {}).putIfAbsent(m, () => []).add(o);
+    }
+    for (final o in zeros) {
+      final p = o.station.prefecture;
+      final m = o.station.municipality;
+      if (p == null || m == null) continue;
+      byPref[p]?[m]?.add(o);
     }
     final out = <SnowPrefecture>[];
     for (final e in byPref.entries) {
@@ -203,13 +219,18 @@ class AmedasSnow {
       Object? json, List<SnowStation> stations, DateTime observedAt) {
     final byId = {for (final s in stations) s.id: s};
     final out = <SnowObs>[];
+    final zeros = <SnowObs>[];
     if (json is Map) {
       for (final e in json.entries) {
         final st = byId[e.key];
         final v = e.value;
         if (st == null || v is! Map) continue;
         final depth = _cm(v['snow']);
-        if (depth == null || depth <= 0) continue;
+        if (depth == null || depth < 0) continue;
+        if (depth == 0) {
+          zeros.add(SnowObs(station: st, depth: 0));
+          continue;
+        }
         out.add(SnowObs(
           station: st,
           depth: depth,
@@ -220,7 +241,7 @@ class AmedasSnow {
       }
     }
     out.sort((a, b) => b.depth.compareTo(a.depth));
-    return SnowReport(observedAt: observedAt, observations: out);
+    return SnowReport(observedAt: observedAt, observations: out, zeros: zeros);
   }
 
   /// 要素は [値, 品質フラグ]。欠測は値が null

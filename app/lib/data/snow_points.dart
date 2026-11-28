@@ -118,6 +118,7 @@ class SnowPoints {
         if (id == null || n is! String || lat is! num || lng is! num) continue;
         if (d is! num || d < 0) continue;
         final m = p['m'];
+        final r = p['r'];
         points.add(SnowPoint(
           depth: d.round(),
           station: SnowStation(
@@ -128,6 +129,7 @@ class SnowPoints {
             municipality: m is String && m.length == 5 ? m : null,
             source: short,
             sourceId: sid,
+            route: r is String && r.isNotEmpty ? r : null,
           ),
         ));
       }
@@ -159,6 +161,12 @@ class SnowPoints {
         for (final p in s.points)
           if (p.depth >= 1) SnowObs(station: p.station, depth: p.depth),
     ]..sort((a, b) => b.depth.compareTo(a.depth));
+    final zeros = <SnowObs>[
+      ...?amedas?.zeros,
+      for (final s in used)
+        for (final p in s.points)
+          if (p.depth < 1) SnowObs(station: p.station, depth: 0),
+    ];
     DateTime at;
     if (amedas != null) {
       at = amedas.observedAt;
@@ -170,7 +178,10 @@ class SnowPoints {
       }
     }
     return SnowReport(
-        observedAt: at, observations: obs, externalSources: used);
+        observedAt: at,
+        observations: obs,
+        externalSources: used,
+        zeros: zeros);
   }
 
   /// 近くの観測点の候補（アメダス観測点＋配信にある外部点すべて）

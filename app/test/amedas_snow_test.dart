@@ -46,6 +46,33 @@ void main() {
     expect(prefs.first.deepest.station.name, '小樽');
     expect(prefs.first.stationCount, 2);
     expect(prefs.first.municipalities.map((m) => m.code), ['01203', '01101']);
+    // 0cm の地点は別に持つ。積雪のある市区町村が無い県（新潟）は一覧に出さない
+    expect(r.zeros.map((o) => o.station.id), ['54232']);
+  });
+
+  test('積雪のある市区町村には、同じ市区町村の 0cm の観測点も末尾に添える', () {
+    const city = SnowStation(
+        id: 'a', name: '鶴岡', lat: 38.7, lng: 139.8, municipality: '06203');
+    const pass = SnowStation(
+        id: 'b', name: '八紘沢', lat: 38.5, lng: 139.9, municipality: '06203',
+        route: '国道112号');
+    const other = SnowStation(
+        id: 'c', name: '酒田', lat: 38.9, lng: 139.8, municipality: '06204');
+    final r = SnowReport(
+      observedAt: DateTime(2026, 11, 29, 5, 0),
+      observations: const [SnowObs(station: pass, depth: 37)],
+      zeros: const [
+        SnowObs(station: city, depth: 0),
+        SnowObs(station: other, depth: 0),
+      ],
+    );
+    final p = r.byPrefecture().single;
+    expect(p.municipalities.map((m) => m.code), ['06203']);
+    expect(p.municipalities.single.stations.map((o) => o.station.name),
+        ['八紘沢', '鶴岡']);
+    expect(p.maxDepth, 37);
+    expect(p.deepest.station.name, '八紘沢');
+    expect(p.stationCount, 1);
   });
 
   test('冬季は熱中症の運用期間の外（10/22〜4/21）', () {

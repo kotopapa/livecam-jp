@@ -2581,20 +2581,26 @@ class SnowPrefectureScreen extends StatelessWidget {
                 title: l10n.bosaiSnowPrefCamerasTitle(name)))),
       ));
       for (final o in m.stations) {
+        final grey = TextStyle(
+            fontSize: 11,
+            color: Theme.of(context).colorScheme.onSurfaceVariant);
         rows.add(ListTile(
+          key: ValueKey('snow_row_${o.station.id}'),
           dense: true,
           contentPadding: const EdgeInsets.fromLTRB(32, 0, 16, 0),
           title: Text.rich(TextSpan(children: [
             TextSpan(text: o.station.name),
+            // 路線名を添えて、市街地ではなく道路沿いの値だと分かるようにする
+            if (o.station.route != null)
+              TextSpan(text: '  ${o.station.route}', style: grey),
             if (o.station.source != null)
-              TextSpan(
-                  text: '  ${o.station.source}',
-                  style: TextStyle(
-                      fontSize: 11,
-                      color: Theme.of(context).colorScheme.onSurfaceVariant)),
+              TextSpan(text: '  ${o.station.source}', style: grey),
           ])),
           trailing: Row(mainAxisSize: MainAxisSize.min, children: [
-            snowDepthChip(context, l10n, o),
+            if (o.depth < 1)
+              Text(l10n.bosaiSnowNoSnowAtPoint, style: grey)
+            else
+              snowDepthChip(context, l10n, o),
             const SizedBox(width: 6),
             Icon(Icons.videocam_outlined,
                 size: 18,

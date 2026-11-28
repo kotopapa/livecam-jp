@@ -55,4 +55,33 @@ void main() {
         tester.getTopLeft(find.text('月山第1TN鶴岡側')).dy,
         lessThan(tester.getTopLeft(find.text('道行沢橋')).dy));
   });
+
+  testWidgets('路線名を添え、0cm の観測点は「積雪なし」と出す', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final app = AppState(CameraRepository(
+      api: ApiClient(client: MockClient((_) async => http.Response('x', 404))),
+      cache: CacheStore(Directory(Directory.systemTemp.path)),
+    ));
+    const data = SnowPrefecture(prefCode: '06', municipalities: [
+      SnowMunicipality(code: '06203', stations: [
+        SnowObs(
+            station: SnowStation(
+                id: 'mlit:1', name: '八紘沢', lat: 38.5, lng: 139.9,
+                municipality: '06203', source: '国交省', sourceId: 'mlit',
+                route: '国道112号'),
+            depth: 37),
+        SnowObs(
+            station: SnowStation(
+                id: '35052', name: '鶴岡', lat: 38.7, lng: 139.8,
+                municipality: '06203'),
+            depth: 0),
+      ]),
+    ]);
+    await tester.pumpWidget(
+        testApp(SnowPrefectureScreen(app: app, title: '山形', data: data)));
+    expect(find.textContaining('国道112号'), findsOneWidget);
+    expect(find.text('積雪 37cm'), findsOneWidget);
+    expect(find.text('積雪なし'), findsOneWidget);
+    expect(find.text('積雪 0cm'), findsNothing);
+  });
 }
