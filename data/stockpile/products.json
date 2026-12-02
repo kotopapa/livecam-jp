@@ -1,5 +1,5 @@
 {
- "version": "2026-10-01T22:58:17Z",
+ "version": "2026-12-02T15:23:05Z",
  "notice": "商品リンクにはアフィリエイトプログラムを利用しています。",
  "merchants": {
   "_comment": "バリューコマースの提携承認状況。true にして publish するとアプリ更新なしで導線に出る（キーは app/lib/config.dart の vcMerchants.key / hotelSites.key）",
@@ -1089,27 +1089,7 @@
       "yahoo": "作業用手袋 背抜き 防災",
       "rakuten": "耐切創手袋 EN388 ガラス 片付け 防災",
       "amazon": "軍手 作業用 防災 耐切創"
-     },
-     "products": [
-      {
-       "shop": "official",
-       "title": "ショーワグローブ No.310 グリップ（背抜き手袋のロングセラーと公式に明記・10ゲージシームレス・抗菌防臭）",
-       "url": "https://www.showaglove.co.jp/product/detail/professional/21",
-       "checked_at": "2026-09-01"
-      },
-      {
-       "shop": "official",
-       "title": "ショーワグローブ S-TEX 581（EN 388:2016 / EN ISO 13997 耐切創レベルE・アラミド＋ステンレス繊維）",
-       "url": "https://www.showaglove.co.jp/product/detail/industrial/660",
-       "checked_at": "2026-09-01"
-      },
-      {
-       "shop": "official",
-       "title": "ショーワグローブ No.281 テムレス（透湿防水。濡れた瓦礫・冬季の作業向け）",
-       "url": "https://www.showaglove.co.jp/product/detail/professional/421",
-       "checked_at": "2026-09-01"
-      }
-     ]
+     }
     },
     {
      "id": "helmet",
