@@ -7,10 +7,11 @@
 # 2026-08-18 調査時点。運営者不明のカメラは載せない。
 
 cameras:
+  # 2026-12-03 配信枠更新: 8H3nRCFVR6Y → 5B4LmH4JbnY
   - id: curated-shibuya-ann
     name: 渋谷スクランブル交差点
     operator: テレビ朝日（ANNnewsCH）
-    video_id: 8H3nRCFVR6Y
+    video_id: "5B4LmH4JbnY"
     category: road
     prefecture: "13"
     lat: 35.6595
@@ -442,10 +443,12 @@ cameras:
   # note: 冬期はゲレンデ
 
   # 2026-08-31 配信枠更新: UjmKoVmjcBE → SscKa-yoPLM
+  # 2026-12-03 配信枠更新: SscKa-yoPLM → 0zEQmoW6x8E（channel_id + live_match 化）
   - id: curated-niseko-hirafu-yotei
     name: ニセコグラン・ヒラフ（羊蹄山側）
     operator: "ニセコ東急リゾート"
-    video_id: "SscKa-yoPLM"
+    channel_id: UCi5rodStpvsXMJMXAvk-OnA
+    live_match: "Yotei Side"
     category: scenic
     prefecture: "01"
     lat: 42.8615
@@ -461,10 +464,12 @@ cameras:
 #     lat: 38.166
 #     lng: 140.403
 
+  # 2026-12-03 配信枠更新: GrEEoEmmrKs → caahuMvVxsw（channel_id + live_match 化）
   - id: curated-kusatsu-yubatake
     name: 草津温泉 湯畑
     operator: "草津町"
-    video_id: "GrEEoEmmrKs"
+    channel_id: UCbLm5pG7JURHymVMcISf6_g
+    live_match: "湯滝前"
     category: scenic
     prefecture: "10"
     lat: 36.622
@@ -682,10 +687,11 @@ cameras:
     lng: 132.475
     note: 期間限定の可能性あり
 
+  # 2026-12-03 配信枠更新: Gf33xbhRw6E → iR2y94To7rQ（channel_id 化）
   - id: curated-tadanoumi-port
     name: 忠海港（うさぎ島フェリー）
     operator: "忠海港ターミナル（rabbit-island.info）"
-    video_id: "Gf33xbhRw6E"
+    channel_id: UCpHT_66E7YVI33nvaVD5KPw
     category: port
     prefecture: "34"
     lat: 34.326
@@ -3430,10 +3436,12 @@ cameras:
     lng: 135.6716
     note: "山頂広場"
 
+  # 2026-12-03 配信枠更新: w9zKli6lmwc → I012w1TiDto（埋め込み不可のため誘導型）
   - id: curated-r2-08729bce
     name: 立山 雄山山頂 北（剱岳方面）
     operator: "tateyama now"
-    video_id: "w9zKli6lmwc"
+    video_id: "I012w1TiDto"
+    embed: false
     category: scenic
     prefecture: "16"
     lat: 36.5725
@@ -4709,10 +4717,11 @@ cameras:
   # lat: 42.8058
   # lng: 140.6875
 
+  # 2026-12-03 配信枠更新: aoBkllBoMWQ → AiUwJwGAXn4
   - id: curated-hakuba-goryu-alpsdaira
     name: "白馬五竜 アルプス平"
     operator: "株式会社五龍(白馬村公式観光サイト埋め込み)"
-    video_id: "aoBkllBoMWQ"
+    video_id: "AiUwJwGAXn4"
     category: scenic
     prefecture: "20"
     lat: 36.6975
@@ -4815,10 +4824,11 @@ cameras:
     lat: 35.304
     lng: 136.803
 
+  # 2026-12-03 配信枠更新: j1nfkpuQDLQ → Vq_jei3SjHU
   - id: curated-ryukyushimpo-nahashiyakusho-mae
     name: 那覇 国際通り・県庁前（りゅうちゃんカメラ）
     operator: "琉球新報社（泉崎本社）"
-    video_id: "j1nfkpuQDLQ"
+    video_id: "Vq_jei3SjHU"
     category: road
     prefecture: "47"
     lat: 26.2129
@@ -6187,10 +6197,11 @@ cameras:
     lng: 137.39227
     note: "oEmbed 200確認(2026-08-24)。チャンネル/live または /streams で配信中(LIVE)確認(2026-08-24)。座標:Nominatim(豊川市豊川町)。geo=豊川稲荷, 宿谷川線, 中央通一丁目, 旭町, 豊川市, 愛知県, 442-0068, 日本"
 
+  # 2026-12-03 配信枠更新: xsIuKwfHs84 → ErwBdhISN5Q
   - id: curated-temple-byodoji
     name: "平等寺（四国霊場第22番）"
     operator: "平等寺"
-    video_id: "xsIuKwfHs84"
+    video_id: "ErwBdhISN5Q"
     category: "scenic"
     prefecture: "36"
     lat: 33.85173
@@ -8580,10 +8591,11 @@ cameras:
   # note: "oEmbed 200 / isLiveNow:true。草千里の阿蘇火山博物館既知座標。既存の自然公園財団草千里4Kとは別運営者"
 
   # 2026-09-23 配信枠更新: JLABQcjsHd4 → C5KT-6mj2Ao
+  # 2026-12-03 配信枠更新: C5KT-6mj2Ao → AZtMZlAMnKY（channel_id 化）
   - id: curated-mountain-kurodake-rinyu
     name: "大雪山 黒岳五合目（りんゆう黒岳）"
     operator: "りんゆう観光（黒岳ロープウェイ）"
-    video_id: C5KT-6mj2Ao
+    channel_id: UCVYIhTlhrSYB5plZwf-i7IA
     category: "scenic"
     prefecture: "01"
     lat: 43.72
@@ -9298,10 +9310,11 @@ cameras:
     lng: 135.1296
     note: "oEmbed 200 / isLiveNow:true。日付付きタイトル→枠切替注意。台帳の福知山は河川事務所のみ"
 
+  # 2026-12-03 配信枠更新: L0C80aVxJaU → L9iFcWEOQ1k
   - id: curated-castle-gujo-hachiman
     name: "郡上八幡城 お天気カメラ"
     operator: "郡上どっとcom"
-    video_id: "L0C80aVxJaU"
+    video_id: "L9iFcWEOQ1k"
     category: "scenic"
     prefecture: "21"
     lat: 35.7531
@@ -9512,10 +9525,11 @@ cameras:
     lng: 141.6923
     note: "oEmbed 200 / isLiveNow true。既存 curated-chitose-stv（STV新千歳空港）と同一カメラの可能性あり(既存のvideo_idがindexに無く照合不能)。video_idが異なれば差し替え候補。座標は新千歳空港ターミナル既知位置"
 
+  # 2026-12-03 配信枠更新: IDXRscHtp2s → 3nsYPW9PtDY
   - id: curated-transport-airport-obihiro-kachimai
     name: "とかち帯広空港"
     operator: "十勝毎日新聞"
-    video_id: "IDXRscHtp2s"
+    video_id: "3nsYPW9PtDY"
     category: other  # 2026-10-15 港湾→その他
     prefecture: "01"
     lat: 42.7333
@@ -10165,14 +10179,16 @@ cameras:
   #   video_id: 8rrHvq4Mwpc
   #   note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.aab-tv.co.jp/live/'
   # 2026-09-23 配信枠更新: 2esxbRlwPJM → EWxzTkgNIBw
+  # 2026-12-03 配信枠更新: EWxzTkgNIBw → V4sgelp4rZk（channel_id + live_match 化）
   - id: curated-lcdb-54a96978
     name: ABS秋田駅前
     operator: 秋田放送(ABS)
+    channel_id: UCVRs8dYm9OH-_g4V84BfbQw
+    live_match: "秋田駅前"
     category: other
     prefecture: '05'
     lat: 39.715782
     lng: 140.126628
-    video_id: EWxzTkgNIBw
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.akita-abs.co.jp/'
   - id: curated-lcdb-128eee66
     name: ジェクサーライトジムメトロポリタン秋田店駐車場
@@ -10866,14 +10882,16 @@ cameras:
   # lng: 139.221557
   # video_id: 4vKu7dkvfRw
   # note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://katashinakogen.co.jp/'
+  # 2026-12-03 配信枠更新: XqiDLNQA0HM → ef-bYCaHgBs（channel_id + live_match 化）
   - id: curated-lcdb-10be6550
     name: 【冬季限定】丸沼高原スキー場イエローコース
     operator: MARUNUMA
+    channel_id: UCVh1-I9rKs7w7C7_LuUhwcg
+    live_match: "イエローコース"
     category: scenic
     prefecture: '10'
     lat: 36.813976
     lng: 139.33517
-    video_id: XqiDLNQA0HM
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.youtube.com/watch?v=XqiDLNQA0HM'
   - id: curated-lcdb-c26bec09
     name: 丸沼高原スキー場レストランとんふぁん
@@ -10884,14 +10902,16 @@ cameras:
     lng: 139.328089
     video_id: Xd5ssXY_BVA
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.marunuma.jp/winter/'
+  # 2026-12-03 配信枠更新: UpezrvfAl-o → 9jCIRhmuvJc（channel_id + live_match 化）
   - id: curated-lcdb-0038e62e
     name: 丸沼高原天空の足湯
     operator: 丸沼高原リゾート
+    channel_id: UCVh1-I9rKs7w7C7_LuUhwcg
+    live_match: "天空テラス"
     category: scenic
     prefecture: '10'
     lat: 36.806624
     lng: 139.352492
-    video_id: UpezrvfAl-o
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.marunuma.jp/'
   # 2026-10-28 チャンネル登録化（旧 yLmHCuy4Wlg。同チャンネルが複数拠点を同時配信するので題名に「レストランホルン前」を含む枠だけを選ぶ）
   - id: curated-lcdb-e976e501
@@ -11166,14 +11186,15 @@ cameras:
   # 2026-08-31 配信枠更新: r7W90hKKpKA → 0u8El2HX1hI
   # 2026-09-23 配信枠更新: 0u8El2HX1hI → NgP7VE90aHQ
   # 2026-09-30 配信枠更新: NgP7VE90aHQ → 0don49a2U4Y（旧枠が配信終了・同チャンネルの現行枠）
+  # 2026-12-03 配信枠更新: 0don49a2U4Y → F9Orz6jJVm0
   - id: curated-lcdb-64a207b6
     name: 北海道録画センター旭川上空天気
     operator: 北海道録画センター
+    video_id: "F9Orz6jJVm0"
     category: scenic
     prefecture: '01'
     lat: 43.770132
     lng: 142.36985
-    video_id: "0don49a2U4Y"
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: http://www.eolas.co.jp/rokuga/'
   - id: curated-lcdb-652a7c27
     name: 霧多布湿原
@@ -11372,14 +11393,15 @@ cameras:
     lng: 143.33124
     video_id: hYb_-3QPYzg
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.o-kenki.com/'
+  # 2026-12-03 配信枠更新: iCetfeKzJFs → z4xJYd7931A（channel_id 化）
   - id: curated-lcdb-2b569e0e
     name: ニセコアンヌプリ国際スキー場ゴンドラ
     operator: 中央バスニセコ観光開発
+    channel_id: UCrgX2wz-e6y2no7Vhqqn29A
     category: coast
     prefecture: '01'
     lat: 42.847476
     lng: 140.645376
-    video_id: iCetfeKzJFs
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://annupuri.info/'
   - id: curated-lcdb-9ecd9b21
     name: ニセコビレッジザグリーンリーフ隣接コース
@@ -11811,14 +11833,15 @@ cameras:
     live_match: 奥州市水沢
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.answerpoint.jp/'
   # 2026-09-23 配信枠更新: xd3CzEF3XFQ → N7EUEN_B1Fk
+  # 2026-12-03 配信枠更新: N7EUEN_B1Fk → RQ5h8JqpApQ
   - id: curated-lcdb-22ddcfe4
     name: 【期間限定】荒神神社
     operator: 遠野テレビ
+    video_id: "RQ5h8JqpApQ"
     category: scenic
     prefecture: '03'
     lat: 39.303139
     lng: 141.586278
-    video_id: N7EUEN_B1Fk
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図マーカー実位置。掲載元: https://www.city.tono.iwate.jp/index.cfm/48,73660,303,656,html'
   # 2026-09-23 配信枠更新: 6IqDcui_ANU → mCh6tTckzL0
   - id: curated-lcdb-7b67d4a7
@@ -12158,14 +12181,15 @@ cameras:
     lng: 139.550304
     video_id: h9oNCve4WNo
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.beachfm.co.jp/'
+  # 2026-12-03 配信枠更新: kJLL6uXWVaI → 4DnpCXf4R60
   - id: curated-lcdb-9fdd2976
     name: 厚沢部観光バス厚沢部町
     operator: マルジュウ高田
+    video_id: "4DnpCXf4R60"
     category: coast
     prefecture: '01'
     lat: 41.916857
     lng: 140.222601
-    video_id: kJLL6uXWVaI
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://assabu-kankoubus.com/'
   - id: curated-lcdb-1eaf7fcd
     name: KKT牛深
@@ -12592,14 +12616,15 @@ cameras:
     lng: 137.979348
     video_id: Eapk3CDh3Go
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.matsubun.jp/'
+  # 2026-12-03 配信枠更新: qtzPaAgItzQ → wbJQu6piZ0w
   - id: curated-lcdb-439e6a43
     name: テレビ松本防災交通情報
     operator: テレビ松本ケーブルビジョン
+    video_id: "wbJQu6piZ0w"
     category: other
     prefecture: '20'
     lat: 36.194437
     lng: 137.67578
-    video_id: qtzPaAgItzQ
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.tvm.ne.jp/'
   - id: curated-lcdb-428e0534
     name: 美ケ原標高1900m付近
@@ -16459,14 +16484,15 @@ cameras:
     video_id: 7FJB7ynNIfE
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 【LIVE】石狩湾新港地域ライブカメラ　石狩市新港西１丁目（市道流通通・道道小樽)。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.ishikari-dev.co.jp/'
   # 2026-09-23 配信枠更新: fO9aTWMN2yA → eLB3RmOAxyk
+  # 2026-12-03 配信枠更新: eLB3RmOAxyk → 4CudTiikBCQ（channel_id 化）
   - id: curated-lcdb-1eba61de
     name: 黒岳5合目山麓方向
     operator: りんゆう観光
+    channel_id: UCU6bgk_6-Sfk1A9a4SlhAuA
     category: coast
     prefecture: '01'
     lat: 43.711215
     lng: 142.938093
-    video_id: eLB3RmOAxyk
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: りんゆう黒岳② のライブ配信)。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.rinyu.co.jp/kurodake/'
   - id: curated-lcdb-8e54af0e
     name: 北海道カップスープトウモロコシ畑
@@ -17234,14 +17260,15 @@ cameras:
   # lng: 139.665385
   # video_id: sueqjE7P6dU
   # note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 駒沢公園動物病院 のライブ配信)。oEmbed 200。座標は地図中心(概略)。掲載元: http://www.komakou-animal.com/'
+  # 2026-12-03 配信枠更新: upP3XFnZ-Zs → ZkFJRRDDpbM
   - id: curated-lcdb-9f08e943
     name: 古河産業東京上空天気
     operator: 古河産業
+    video_id: "ZkFJRRDDpbM"
     category: other  # 2026-10-15 港湾→その他
     prefecture: '13'
     lat: 35.664143
     lng: 139.755755
-    video_id: upP3XFnZ-Zs
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 【LIVE】MILE ZERO SHIMBASHI　新橋〇零哩　（新橋・汐留 ラ)。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.furusan.co.jp/'
   # 2026-09-23 配信枠更新: 72eWIXnWFt4 → oXuF8W1PDjQ
   - id: curated-lcdb-70481cd6
@@ -17292,14 +17319,15 @@ cameras:
     lng: 137.137339
     channel_id: "UCORWlxVcJjm3UWsmjDZqDFA"
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 【4K】富山短期大学 立山連峰 ライブカメラ 2026/08/29 PM)。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.toyama-c.ac.jp/'
+  # 2026-12-03 配信枠更新: Kuy0xi4ndhU → iMTmavLLlOs
   - id: curated-lcdb-da057a14
     name: 熊野那智大社那智の瀧
     operator: 熊野那智大社
+    video_id: "iMTmavLLlOs"
     category: scenic
     prefecture: '30'
     lat: 33.674232
     lng: 135.885421
-    video_id: Kuy0xi4ndhU
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 那智の瀧　ライブ配信)。oEmbed 200。座標は地図中心(概略)。掲載元: https://kumanonachitaisha.or.jp/pavilion/waterfall.html'
   - id: curated-lcdb-09575d6a
     name: 龍神つり吉日高川
@@ -18227,14 +18255,15 @@ cameras:
   # lng: 136.616953
   # video_id: 6yur1_DocOY
   # note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 中央通りAIカメラ - 3 - 2026-08-29 PM)。oEmbed 200。座標は地図中心(概略)。掲載元: https://niwamichi-yokkaichi.com/'
+  # 2026-12-03 配信枠更新: JM4Dzq1-n40 → YsCIVXI3qEg（channel_id 化）
   - id: curated-lcdb-2af1abe9
     name: オニコウベスキー場
     operator: オニコウベ
+    channel_id: UCEn0Hi9JcImtXxqdEPPbfjQ
     category: scenic
     prefecture: '04'
     lat: 38.786894
     lng: 140.63683
-    video_id: JM4Dzq1-n40
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: オニコウベスキー場 のライブ配信)。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.onikoube.com/'
   # 2026-08-31 配信枠更新: EDVNfGsNxoc → NIXM5xQQLCw
   # 2026-09-23 配信枠更新: NIXM5xQQLCw → KBwh_qOGSws
@@ -20163,23 +20192,25 @@ cameras:
     lng: 140.016251
     note: "2026-09-30 全国多角調査(town_gov)。2026-09-29 isLiveNow=true, playableInEmbed=false → 誘導型。同チャンネルの河川監視カメラ7本は台帳登録済み、お天気カメラのみ未登録。市役所屋上から市街・大田原体育館方面"
 
+  # 2026-12-03 配信枠更新: 1bQXtWosIFs → K-VRs_xIF6o（埋め込み不可のため誘導型）
   - id: curated-town-toyama-cityhall-tateyama-east
     name: "富山市役所展望塔 立山映像ライブカメラ（立山連峰東側）"
     operator: "富山市"
-    category: scenic
-    video_id: "1bQXtWosIFs"
+    video_id: "K-VRs_xIF6o"
     embed: false
+    category: scenic
     prefecture: "16"
     lat: 36.695351
     lng: 137.213165
     note: "2026-09-30 全国多角調査(town_gov)。2026-09-29 isLiveNow=true, playableInEmbed=false → 誘導型。チャンネル『富山市EastCamera』(UC6HR78K_ZaPUlPXeG9AdLBg) は1配信のみ。中心市街地の市役所展望塔から立山連峰"
 
+  # 2026-12-03 配信枠更新: I8vGYDACOzw → yyxb7Mcl6U8（埋め込み不可のため誘導型）
   - id: curated-town-toyama-cityhall-tateyama-south
     name: "富山市役所展望塔 立山映像ライブカメラ（立山連峰南側）"
     operator: "富山市"
-    category: scenic
-    video_id: "I8vGYDACOzw"
+    video_id: "yyxb7Mcl6U8"
     embed: false
+    category: scenic
     prefecture: "16"
     lat: 36.695351
     lng: 137.213165
@@ -20524,23 +20555,23 @@ cameras:
     lng: 136.1968
     note: "2026-09-30 全国多角調査(transport_culture)。status=OK isLiveNow=true だが playableInEmbed=false → 誘導型（22:10）"
 
+  # 2026-12-03 配信枠更新: r6lxvPy1_rQ → eG4hZydnw6w
   - id: curated-tc-kosenji-kusatsu-keidai
     name: "草津山光泉寺 境内（草津温泉）"
     operator: "草津山光泉寺"
+    video_id: "eG4hZydnw6w"
     category: other
-    video_id: "r6lxvPy1_rQ"
-    embed: false
     prefecture: "10"
     lat: 36.6222
     lng: 138.5962
     note: "2026-09-30 全国多角調査(transport_culture)。status=OK isLiveNow=true playableInEmbed=false → 誘導型（22:10）。寺公式チャンネル（配信2本）"
 
+  # 2026-12-03 配信枠更新: ciDt_O0h7v4 → 2Idxeg94REg
   - id: curated-tc-kosenji-kusatsu-pagoda
     name: "草津山光泉寺 五重塔（草津温泉）"
     operator: "草津山光泉寺"
+    video_id: "2Idxeg94REg"
     category: other
-    video_id: "ciDt_O0h7v4"
-    embed: false
     prefecture: "10"
     lat: 36.6222
     lng: 138.5962
@@ -21149,31 +21180,37 @@ cameras:
     lng: 140.3673
     note: "2026-09-30 全国多角調査 鉱脈追加(veins_operators)。status=OK isLiveNow=true playableInEmbed=true。『緊急情報はこちらでLIVE配信します』の注記があり、災害時は別映像に切り替わりうる。台帳の山形空港は YBC 枠のみ"
 
+  # 2026-12-03 配信枠更新: vMyKRCq3HMI → UDBhQfvrWro（channel_id + live_match 化）
   - id: curated-vo-tv-abs-akita-airport
     name: "秋田空港 お天気カメラ（ABS秋田放送）"
     operator: "秋田放送（ABS）"
+    channel_id: UCVRs8dYm9OH-_g4V84BfbQw
+    live_match: "秋田空港"
     category: other
-    video_id: "vMyKRCq3HMI"
     prefecture: "05"
     lat: 39.6136
     lng: 140.2052
     note: "2026-09-30 全国多角調査 鉱脈追加(veins_operators)。status=OK isLiveNow=true playableInEmbed=true。台帳の秋田空港は AKT（夜間は駅前へ切替）のみ、ABS 枠は無し"
 
+  # 2026-12-03 配信枠更新: 4_NvXFvjfKM → 9mAiUwns4-o（channel_id + live_match 化）
   - id: curated-vo-tv-abs-akita-port
     name: "秋田港 お天気カメラ（ABS秋田放送）"
     operator: "秋田放送（ABS）"
+    channel_id: UCVRs8dYm9OH-_g4V84BfbQw
+    live_match: "秋田港"
     category: port
-    video_id: "4_NvXFvjfKM"
     prefecture: "05"
     lat: 39.7523
     lng: 140.0612
     note: "2026-09-30 全国多角調査 鉱脈追加(veins_operators)。status=OK isLiveNow=true playableInEmbed=true。台帳の秋田港は AAB・AKT4地点切替・セリオン静止画で、ABS 枠は無し"
 
+  # 2026-12-03 配信枠更新: ERpPxOLDlqI → ADTnVxrJurk（channel_id + live_match 化）
   - id: curated-vo-tv-aab-akita-airport
     name: "秋田空港 情報カメラ（AAB秋田朝日放送）"
     operator: "秋田朝日放送（AAB）"
+    channel_id: UCEobbi8fWt_DibQzOImnKqQ
+    live_match: "秋田空港"
     category: other
-    video_id: "ERpPxOLDlqI"
     prefecture: "05"
     lat: 39.614
     lng: 140.2056
@@ -26401,3 +26438,1130 @@ cameras:
     lat: 39.890028
     lng: 140.977459
     note: "2026-11-22 追加。2026-11-22 /channel/UCK-174OXa-6JQCniHJvfdwA/live で isLiveNow:false, playableInEmbed:true（直近の動画 O4VjCJWlHno）"
+
+  # ---- 2026-12-03 冬のカメラ調査（スキー場・冬の景色・お天気カメラ・社寺ほか。ユーザー判断で採用） ----
+
+  - id: curated-wn-y-c420cb30
+    name: "ニセコ東急 グラン・ヒラフ エースゴンドラ山頂（アンヌプリビュー）"
+    operator: "ニセコ東急 グラン・ヒラフ（東急リゾーツ＆ステイ）"
+    channel_id: UCi5rodStpvsXMJMXAvk-OnA
+    live_match: "Annupuri Side"
+    category: scenic
+    prefecture: "01"
+    lat: 42.857
+    lng: 140.692
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow:true / playableInEmbed:true"
+
+  - id: curated-wn-y-7a754937
+    name: "ニセコ東急 グラン・ヒラフ ベース"
+    operator: "ニセコ東急 グラン・ヒラフ（東急リゾーツ＆ステイ）"
+    channel_id: UCi5rodStpvsXMJMXAvk-OnA
+    live_match: "(.Base)"
+    category: scenic
+    prefecture: "01"
+    lat: 42.8626
+    lng: 140.6987
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow:true / playableInEmbed:true"
+
+  - id: curated-wn-y-60902bfa
+    name: "ニセコ東急 グラン・ヒラフ マウンテンセンター"
+    operator: "ニセコ東急 グラン・ヒラフ（東急リゾーツ＆ステイ）"
+    channel_id: UCi5rodStpvsXMJMXAvk-OnA
+    live_match: "Mountain Center"
+    category: scenic
+    prefecture: "01"
+    lat: 42.8626
+    lng: 140.6987
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow:true / playableInEmbed:true"
+
+  - id: curated-wn-y-c0dc03c8
+    name: "ニセコモイワスキーリゾート ライブカメラ（1）"
+    operator: "ニセコモイワスキーリゾート（Moiwa Resorts Operation Co.,Ltd.）"
+    video_id: "SxplboqEXb4"
+    category: scenic
+    prefecture: "01"
+    lat: 42.8483
+    lng: 140.6303
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:05 JST watch ページで isLiveNow:true / playableInEmbed:true"
+
+  - id: curated-wn-y-18609e63
+    name: "ニセコモイワスキーリゾート ライブカメラ（2）"
+    operator: "ニセコモイワスキーリゾート（Moiwa Resorts Operation Co.,Ltd.）"
+    video_id: "nZ0cCQpWPqk"
+    category: scenic
+    prefecture: "01"
+    lat: 42.8483
+    lng: 140.6303
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:05 JST watch ページで isLiveNow:true / playableInEmbed:true"
+
+  - id: curated-wn-y-a9c3a310
+    name: "Hakuba47 ウェブカメラ"
+    operator: "株式会社白馬フォーティセブン（Hakuba47マウンテンリゾート）"
+    channel_id: UCPldIceiQxfDX-nHAQOem7w
+    live_match: "Hakuba47"
+    category: scenic
+    prefecture: "20"
+    lat: 36.6725
+    lng: 137.8179
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-a3eb93cb
+    name: "白馬五竜 とおみ駅"
+    operator: "株式会社五龍（エイブル白馬五竜）"
+    video_id: "-1BT6PpvNew"
+    category: scenic
+    prefecture: "20"
+    lat: 36.688
+    lng: 137.832
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-62095ac2
+    name: "白馬八方尾根 うさぎ平ゲレンデ"
+    operator: "八方尾根索道事業者協議会（白馬八方尾根スキー場）"
+    channel_id: UCny7Q56Pd6P8b4OnJeE2oMw
+    live_match: "うさぎ平ゲレンデライブカメラ"
+    category: scenic
+    prefecture: "20"
+    lat: 36.701
+    lng: 137.8235
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-527fbae2
+    name: "白馬八方尾根 パノラマゲレンデ（黒菱）"
+    operator: "八方尾根索道事業者協議会（白馬八方尾根スキー場）"
+    channel_id: UCny7Q56Pd6P8b4OnJeE2oMw
+    live_match: "パノラマゲレンデライブカメラ"
+    category: scenic
+    prefecture: "20"
+    lat: 36.7
+    lng: 137.828
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-940381b0
+    name: "白馬八方尾根 ゴンドラ乗り場（ゴンドラ白樺）"
+    operator: "八方尾根索道事業者協議会（白馬八方尾根スキー場）"
+    channel_id: UCny7Q56Pd6P8b4OnJeE2oMw
+    live_match: "ゴンドラ乗り場ライブカメラ"
+    category: scenic
+    prefecture: "20"
+    lat: 36.6965
+    lng: 137.8335
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-48fd420a
+    name: "白馬八方尾根 第3駐車場"
+    operator: "八方尾根索道事業者協議会（白馬八方尾根スキー場）"
+    channel_id: UCny7Q56Pd6P8b4OnJeE2oMw
+    live_match: "第3駐車場ライブカメラ"
+    category: scenic
+    prefecture: "20"
+    lat: 36.6985
+    lng: 137.8365
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-255028a3
+    name: "爺ガ岳スキー場 ゲレンデ"
+    operator: "大町温泉観光株式会社"
+    channel_id: UCku4SwzWL8LLDFm4f8twlsQ
+    category: scenic
+    prefecture: "20"
+    lat: 36.5604
+    lng: 137.8013
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページと channel/live を確認"
+
+  - id: curated-wn-y-1db3a377
+    name: "栂池高原スキー場 中央駐車場"
+    operator: "小谷村CATV おたりがぶったch（栂池高原スキー場公式サイト掲載）"
+    video_id: "2yuXHxRIBBY"
+    category: scenic
+    prefecture: "20"
+    lat: 36.749
+    lng: 137.864
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-481c27b6
+    name: "タングラム斑尾 スキーサーカス"
+    operator: "タングラム斑尾東急リゾート（東急リゾーツ＆ステイ株式会社）"
+    channel_id: UCnO4Bd0YTXkth8dpxVOq1xQ
+    live_match: "スキーサーカス"
+    category: scenic
+    prefecture: "20"
+    lat: 36.845
+    lng: 138.265
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-3bdd4845
+    name: "湯の丸スキー場 第2ゲレンデ"
+    operator: "湯の丸観光開発株式会社（湯の丸スキー場）"
+    video_id: "i_iFJXlh3x0"
+    category: scenic
+    prefecture: "20"
+    lat: 36.4245
+    lng: 138.421
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-1869aa29
+    name: "佐久スキーガーデンパラダ 北ゲレンデ"
+    operator: "佐久スキーガーデン「パラダ」（運営会社名は公式ページから特定できず・スキー場公式サイト掲載）"
+    video_id: "U4lgc436cWY"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2796
+    lng: 138.5137
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-078eabc7
+    name: "佐久スキーガーデンパラダ 駐車場"
+    operator: "佐久スキーガーデン「パラダ」（運営会社名は公式ページから特定できず・スキー場公式サイト掲載）"
+    video_id: "Q18wNlSzxL8"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2796
+    lng: 138.5137
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-c26108c0
+    name: "菅平高原スノーリゾート 裏太郎ファミリーゲレンデ Cam1"
+    operator: "菅平高原スノーリゾート（株式会社ハーレスキーリゾート／公式サイト下部の記載）"
+    channel_id: UCHfIys7XElwZhbh-5wnMIBg
+    live_match: "Cam1"
+    category: scenic
+    prefecture: "20"
+    lat: 36.53
+    lng: 138.347
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-207be8d8
+    name: "菅平高原スノーリゾート 裏太郎ファミリーゲレンデ Cam2"
+    operator: "菅平高原スノーリゾート（株式会社ハーレスキーリゾート／公式サイト下部の記載）"
+    channel_id: UCHfIys7XElwZhbh-5wnMIBg
+    live_match: "Cam2"
+    category: scenic
+    prefecture: "20"
+    lat: 36.53
+    lng: 138.347
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-352ff5af
+    name: "高峰高原 ライブカメラ"
+    operator: "高峰マウンテンパーク（高峰マウンテンリゾート）"
+    video_id: "XUoHFbS0-qc"
+    category: scenic
+    prefecture: "20"
+    lat: 36.402
+    lng: 138.462
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST watch ページ(isLiveNow/playableInEmbed)を確認"
+
+  - id: curated-wn-y-bc133062
+    name: "丸沼高原スキー場 入口"
+    operator: "丸沼高原（日本製紙総合開発）"
+    channel_id: UCVh1-I9rKs7w7C7_LuUhwcg
+    live_match: "入口"
+    category: scenic
+    prefecture: "10"
+    lat: 36.8115
+    lng: 139.3464
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=true"
+
+  - id: curated-wn-y-09869231
+    name: "丸沼高原スキー場 山麓"
+    operator: "丸沼高原（日本製紙総合開発）"
+    channel_id: UCVh1-I9rKs7w7C7_LuUhwcg
+    live_match: "山麓"
+    category: scenic
+    prefecture: "10"
+    lat: 36.8115
+    lng: 139.3464
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=true"
+
+  - id: curated-wn-y-5c316005
+    name: "丸沼高原スキー場 レストラン プラトー"
+    operator: "丸沼高原（日本製紙総合開発）"
+    channel_id: UCVh1-I9rKs7w7C7_LuUhwcg
+    live_match: "プラトー"
+    category: scenic
+    prefecture: "10"
+    lat: 36.8115
+    lng: 139.3464
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=true"
+
+  - id: curated-wn-y-f1ac5ec2
+    name: "丸沼高原スキー場 ツリーアドベンチャー"
+    operator: "丸沼高原（日本製紙総合開発）"
+    channel_id: UCVh1-I9rKs7w7C7_LuUhwcg
+    live_match: "ツリーアドベンチャー"
+    category: scenic
+    prefecture: "10"
+    lat: 36.8115
+    lng: 139.3464
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=true"
+
+  - id: curated-wn-y-636c7401
+    name: "丸沼高原スキー場 国道沿い"
+    operator: "丸沼高原（日本製紙総合開発）"
+    video_id: "Sz2CXdoJQds"
+    embed: false
+    category: scenic
+    prefecture: "10"
+    lat: 36.8115
+    lng: 139.3464
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=false"
+
+  - id: curated-wn-y-e6c75513
+    name: "丸沼高原スキー場 第1駐車場"
+    operator: "丸沼高原（日本製紙総合開発）"
+    video_id: "CUr8fljoeoM"
+    embed: false
+    category: scenic
+    prefecture: "10"
+    lat: 36.8115
+    lng: 139.3464
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=false"
+
+  - id: curated-wn-y-fdc62b71
+    name: "丸沼高原スキー場 高原の駅 駐車場"
+    operator: "丸沼高原（日本製紙総合開発）"
+    video_id: "2GcQAiqHGU8"
+    embed: false
+    category: scenic
+    prefecture: "10"
+    lat: 36.8115
+    lng: 139.3464
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=false"
+
+  - id: curated-wn-y-bf41ca6a
+    name: "丸沼高原スキー場 中央駐車場"
+    operator: "丸沼高原（日本製紙総合開発）"
+    video_id: "WW9g88awoso"
+    embed: false
+    category: scenic
+    prefecture: "10"
+    lat: 36.8115
+    lng: 139.3464
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=false"
+
+  - id: curated-wn-y-086b3d62
+    name: "丸沼高原スキー場 第3駐車場"
+    operator: "丸沼高原（日本製紙総合開発）"
+    video_id: "tCfIHVn21lU"
+    embed: false
+    category: scenic
+    prefecture: "10"
+    lat: 36.8115
+    lng: 139.3464
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=false"
+
+  - id: curated-wn-y-1bef8a66
+    name: "たんばらスキーパーク センターコース"
+    operator: "東急リゾーツ＆ステイ株式会社"
+    channel_id: UC2Po3dlr82XNBlO1yXtZQ0Q
+    category: scenic
+    prefecture: "10"
+    lat: 36.7783
+    lng: 139.073
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=true。公式ページ https://www.tambara.co.jp/winter/ に同じ動画が"
+
+  - id: curated-wn-y-6233b47e
+    name: "鹿沢スノーエリア ゲレンデ"
+    operator: "鹿沢スノーエリア（YouTube 公式チャンネル名義。運営会社名は未確認）"
+    channel_id: UC1IsRxNxL5RE0Zor93oDpBw
+    category: scenic
+    prefecture: "10"
+    lat: 36.4656
+    lng: 138.4246
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=true"
+
+  - id: curated-wn-y-4d1a103d
+    name: "六日町八海山スキー場 ベースキャンプ前"
+    operator: "六日町八海山スキー場・八海山ロープウェー（公式チャンネル『八海山ライブチャンネル』）"
+    channel_id: UC9UHwq2QRrv3R_pVI3cGrKw
+    live_match: "ベースキャンプ前"
+    category: scenic
+    prefecture: "15"
+    lat: 37.078
+    lng: 138.972
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=true。題名に『※テスト配信中』"
+
+  - id: curated-wn-y-b01cb6f3
+    name: "シャルマン火打スキー場 センターハウス前"
+    operator: "シャルマン火打スキー場"
+    video_id: "DqfAm-bWy7g"
+    category: scenic
+    prefecture: "15"
+    lat: 37.0005
+    lng: 138.0674
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST watch ページで isLiveNow=true・playableInEmbed=true。公式トップに同動画を埋め込み"
+
+  - id: curated-wn-y-18b736a1
+    name: "蔵王温泉スキー場 横倉ゲレンデ"
+    operator: "蔵王索道協会"
+    channel_id: UC1xeTccsAQdz7-fF0eAa5HA
+    live_match: "横倉ゲレンデ"
+    category: scenic
+    prefecture: "06"
+    lat: 38.1625
+    lng: 140.3945
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページで isLiveNow:true / playableInEmbed:true、author=蔵王索道協会 を確認"
+
+  - id: curated-wn-y-b9ba0f3b
+    name: "蔵王温泉スキー場 サンライズゲレンデ"
+    operator: "蔵王索道協会"
+    channel_id: UC1xeTccsAQdz7-fF0eAa5HA
+    live_match: "サンライズ"
+    category: scenic
+    prefecture: "06"
+    lat: 38.1655
+    lng: 140.4085
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページで isLiveNow:true / playableInEmbed:true、題名『蔵王サンライズライブカメラ』"
+
+  - id: curated-wn-y-46a5aa2d
+    name: "蔵王温泉スキー場 中央ゲレンデ"
+    operator: "蔵王索道協会"
+    channel_id: UC1xeTccsAQdz7-fF0eAa5HA
+    live_match: "中央ゲレンデ"
+    category: scenic
+    prefecture: "06"
+    lat: 38.1605
+    lng: 140.3985
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページで isLiveNow:true / playableInEmbed:true、題名『中央ゲレンデライブカメラ』"
+
+  - id: curated-wn-y-ac3ca4f6
+    name: "蔵王温泉 上の台第一駐車場"
+    operator: "蔵王索道協会"
+    channel_id: UC1xeTccsAQdz7-fF0eAa5HA
+    live_match: "上の台第一駐車場"
+    category: scenic
+    prefecture: "06"
+    lat: 38.1655
+    lng: 140.4005
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページで isLiveNow:true / playableInEmbed:true、題名『上の台第一駐車場ライブカメラ』"
+
+  - id: curated-wn-y-0489fd21
+    name: "みやぎ蔵王白石スキー場 ゲレンデ"
+    operator: "みやぎ蔵王白石スキー場（公式サイト nposki.com。運営法人名はページ上に記載なし）"
+    video_id: "RTqnSLi3rrU"
+    embed: false
+    category: scenic
+    prefecture: "04"
+    lat: 38.0688
+    lng: 140.4995
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 13:05 JST チャンネルの /live が RTqnSLi3rrU に解決、watch ページで isLiveNow:true / playableInEmbed:false"
+
+  - id: curated-wn-y-97c09a7c
+    name: "高鷲スノーパーク ライブカメラ"
+    operator: "中部スノーアライアンス株式会社（高鷲スノーパーク・TAKASU MOUNTAINS）"
+    channel_id: UCcMpmmLMG0XSLDdu7WyheNg
+    category: scenic
+    prefecture: "21"
+    lat: 35.9983
+    lng: 136.8776
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed true）。takasumountains.com/livecamera/ にも掲載"
+
+  - id: curated-wn-y-3f5ac2cd
+    name: "ダイナランド ライブカメラ（ゲレンデ）"
+    operator: "中部スノーアライアンス株式会社（ダイナランド）"
+    channel_id: UCEYqlkNeWxj9PIhA-vzRbrw
+    live_match: "Dynaland ライブカメラ"
+    category: scenic
+    prefecture: "21"
+    lat: 35.9846
+    lng: 136.8819
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed true）"
+
+  - id: curated-wn-y-f15b79a6
+    name: "ダイナランド ゲレンデ中腹（ダウンヒルコース）"
+    operator: "中部スノーアライアンス株式会社（ダイナランド）"
+    channel_id: UCEYqlkNeWxj9PIhA-vzRbrw
+    live_match: "ダウンヒル"
+    category: scenic
+    prefecture: "21"
+    lat: 35.9846
+    lng: 136.8819
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed true）"
+
+  - id: curated-wn-y-79fdbace
+    name: "鷲ヶ岳スキー場 ゲレンデライブ"
+    operator: "鷲ヶ岳スキー場（TAKASU MOUNTAINS・公式）"
+    channel_id: UClcZlI1n5ZZSqiv4uCtPyhQ
+    category: scenic
+    prefecture: "21"
+    lat: 35.9432
+    lng: 136.9197
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed true）。チャンネル名『鷲ヶ岳スキー場【公式】』"
+
+  - id: curated-wn-y-4a6bf94d
+    name: "ひるがの高原スキー場 ライブカメラ"
+    operator: "ひるがの高原スキー場（TAKASU MOUNTAINS・公式）"
+    channel_id: UCbu7zpFxtBV8wIZJuKsO6dw
+    category: scenic
+    prefecture: "21"
+    lat: 36.0058
+    lng: 136.9138
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed true）"
+
+  - id: curated-wn-y-7f68f78b
+    name: "ひだ流葉スキー場 山頂ゲレンデ"
+    operator: "ひだ流葉スキー場（公式チャンネル『【公式】ひだ流葉』）"
+    channel_id: UCmG_xfbDKD2gAe0X7sLr4RQ
+    live_match: "山頂"
+    category: scenic
+    prefecture: "21"
+    lat: 36.3108
+    lng: 137.24
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:35 JST watch ページ確認（isLiveNow true / playableInEmbed true）"
+
+  - id: curated-wn-y-b957e12f
+    name: "ひだ流葉スキー場 山麓カメラ（Mプラザ前）"
+    operator: "ひだ流葉スキー場（公式チャンネル『【公式】ひだ流葉』）"
+    channel_id: UCmG_xfbDKD2gAe0X7sLr4RQ
+    live_match: "山麓"
+    category: scenic
+    prefecture: "21"
+    lat: 36.3108
+    lng: 137.24
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:35 JST watch ページ確認（isLiveNow true / playableInEmbed true）"
+
+  - id: curated-wn-y-d571ce37
+    name: "平湯温泉スキー場 ライブカメラ"
+    operator: "平湯温泉ひらゆの森（森チャンネル）"
+    channel_id: UCfDqBGuSQ2vzSTDgGvoj-fw
+    category: scenic
+    prefecture: "21"
+    lat: 36.1848
+    lng: 137.5591
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:35 JST watch ページ確認（isLiveNow true / playableInEmbed true）。channel/UC.../live が tJCAffS9smE に解決"
+
+  - id: curated-wn-y-285f713f
+    name: "モンデウス飛騨位山スノーパーク ゲレンデライブ"
+    operator: "モンデウス飛騨位山スノーパーク（montdeus.jp 公式）"
+    channel_id: UCtpIke4MsCcFj-mmJzck4Gg
+    category: scenic
+    prefecture: "21"
+    lat: 36.0595
+    lng: 137.2216
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:35 JST watch ページ確認（isLiveNow true / playableInEmbed true）。公式トップに埋め込み"
+
+  - id: curated-wn-y-a9c7d49a
+    name: "立山山麓あわすのスキー場 ゲレンデ"
+    operator: "あわすのスキー場（公式チャンネル『あわすのスキー場』）"
+    video_id: "koImj0mocs0"
+    embed: false
+    category: scenic
+    prefecture: "16"
+    lat: 36.576
+    lng: 137.4404
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:45 JST watch ページ確認（isLiveNow true / playableInEmbed false、開始 2026-11-20）"
+
+  - id: curated-wn-y-d47d880f
+    name: "JAM福井勝山マウンテンリゾート 正面ゲレンデ"
+    operator: "JAM福井勝山マウンテンリゾート（旧スキージャム勝山）"
+    channel_id: UCByz2AHAWa4IJrR1Z6iow5g
+    live_match: "正面ゲレンデ"
+    category: scenic
+    prefecture: "18"
+    lat: 36.0734
+    lng: 136.5557
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed true）"
+
+  - id: curated-wn-y-3cb222ec
+    name: "JAM福井勝山マウンテンリゾート バラエティ山頂"
+    operator: "JAM福井勝山マウンテンリゾート（旧スキージャム勝山）"
+    channel_id: UCByz2AHAWa4IJrR1Z6iow5g
+    live_match: "バラエティ山頂"
+    category: scenic
+    prefecture: "18"
+    lat: 36.0734
+    lng: 136.5557
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed true）"
+
+  - id: curated-wn-y-ecf9041a
+    name: "JAM福井勝山マウンテンリゾート ファンタジー頂上"
+    operator: "JAM福井勝山マウンテンリゾート（旧スキージャム勝山）"
+    channel_id: UCByz2AHAWa4IJrR1Z6iow5g
+    live_match: "ファンタジー頂上"
+    category: scenic
+    prefecture: "18"
+    lat: 36.0734
+    lng: 136.5557
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed true）"
+
+  - id: curated-wn-y-bfae4aab
+    name: "ハイパーボウル東鉢スキー場 ライブカメラ"
+    operator: "ハイパーボウル東鉢スキー場（公式チャンネル）"
+    video_id: "h2Fpyl0_8SI"
+    embed: false
+    category: scenic
+    prefecture: "28"
+    lat: 35.386
+    lng: 134.5665
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed false、開始 2026-11-19）"
+
+  - id: curated-wn-y-13643ec1
+    name: "芸北高原 大佐スキー場 レストハウス"
+    operator: "大佐スキー場（osaski.co.jp 公式、チャンネル『大佐スキー場』）"
+    channel_id: UCRn61Hg_TdfFrhk-0HjLQPA
+    category: scenic
+    prefecture: "34"
+    lat: 34.7473
+    lng: 132.2204
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed true、開始 2026-12-01）"
+
+  - id: curated-wn-y-4dd15ca8
+    name: "くじゅうスキー場 ゲレンデLIVE"
+    operator: "くじゅうスキー場（kujyuski.co.jp 公式、チャンネル『くじゅうスキー場【公式】』）"
+    channel_id: UCsRqr1S5z0-AwE9YAuf6-YA
+    category: scenic
+    prefecture: "44"
+    lat: 33.0977
+    lng: 131.1853
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:40 JST watch ページ確認（isLiveNow true / playableInEmbed true、開始 2026-11-14）"
+
+  - id: curated-wn-y-e5293025
+    name: "宇奈月温泉 温泉噴水広場・踏切前交差点"
+    operator: "（一社）黒部・宇奈月温泉観光局"
+    video_id: "wHL6eKmNoMc"
+    category: scenic
+    prefecture: "16"
+    lat: 36.8167
+    lng: 137.5833
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-4d5eba1b
+    name: "飛騨小坂 巌立峡（がんだて公園）"
+    operator: "飛騨小坂観光協会"
+    video_id: "v9VsY721RSs"
+    category: scenic
+    prefecture: "21"
+    lat: 35.905
+    lng: 137.31
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-19765121
+    name: "会津東山温泉 向瀧 中庭"
+    operator: "会津東山温泉 向瀧（旅館）"
+    video_id: "E7jIN4FDKIU"
+    category: scenic
+    prefecture: "07"
+    lat: 37.4778
+    lng: 139.9292
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-0a979a81
+    name: "草津温泉 バスターミナル"
+    operator: "草津町（草津町公式YouTubeチャンネル2）"
+    channel_id: UCbLm5pG7JURHymVMcISf6_g
+    live_match: "バスターミナル"
+    category: scenic
+    prefecture: "10"
+    lat: 36.6226
+    lng: 138.595
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-478394fd
+    name: "草津温泉 西の河原露天風呂入り口"
+    operator: "草津町（草津町公式YouTubeチャンネル2）"
+    channel_id: UCbLm5pG7JURHymVMcISf6_g
+    live_match: "西の河原"
+    category: scenic
+    prefecture: "10"
+    lat: 36.6258
+    lng: 138.5897
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-9720997d
+    name: "新倉山浅間公園 忠霊塔展望デッキ（富士山）"
+    operator: "富士吉田市（【公式】ふじよしだ-観光・イベント広報）"
+    video_id: "atSLRsIDOgk"
+    category: scenic
+    prefecture: "19"
+    lat: 35.5006
+    lng: 138.8088
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-312bc15e
+    name: "小樽天狗山 山頂（小樽の市街・石狩湾）"
+    operator: "小樽天狗山ロープウエイ（北海道中央バス）"
+    video_id: "4SW9YQI4lXQ"
+    category: scenic
+    prefecture: "01"
+    lat: 43.1517
+    lng: 140.9906
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-0cef64d2
+    name: "洞爺湖 ウィンザーホテル屋上"
+    operator: "ザ・ウィンザーホテル洞爺リゾート＆スパ【公式】"
+    channel_id: UCzra9cYMLwOTkSRff-4XJag
+    live_match: "洞爺湖"
+    category: scenic
+    prefecture: "01"
+    lat: 42.5622
+    lng: 140.8497
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-7c161421
+    name: "内浦湾（噴火湾） ウィンザーホテル屋上"
+    operator: "ザ・ウィンザーホテル洞爺リゾート＆スパ【公式】"
+    channel_id: UCzra9cYMLwOTkSRff-4XJag
+    live_match: "内浦湾"
+    category: scenic
+    prefecture: "01"
+    lat: 42.5622
+    lng: 140.8497
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-8bd39700
+    name: "洞爺湖 GeoView Toya"
+    operator: "GeoView Toya（KAMONOYA）"
+    video_id: "f25Mib6JY98"
+    category: scenic
+    prefecture: "01"
+    lat: 42.5668
+    lng: 140.816
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-ef79455d
+    name: "十勝川温泉 白鳥大橋（冬は白鳥）"
+    operator: "十勝毎日新聞"
+    video_id: "MXabd7Nac7E"
+    category: scenic
+    prefecture: "01"
+    lat: 42.9167
+    lng: 143.3167
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-d15749c9
+    name: "ニセコ 羊蹄山 24/7"
+    operator: "本田珈琲店"
+    video_id: "hyUyoQeqd7U"
+    category: scenic
+    prefecture: "01"
+    lat: 42.8
+    lng: 140.68
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-4d605272
+    name: "ニセコ ビュープラザ（道の駅）"
+    operator: "ニセコリゾート観光協会"
+    video_id: "7_NT6JsNhKE"
+    category: scenic
+    prefecture: "01"
+    lat: 42.8272
+    lng: 140.6869
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-2b52d8cd
+    name: "田沢湖"
+    operator: "秋田県仙北市"
+    video_id: "qdOl_q1OzhU"
+    category: scenic
+    prefecture: "05"
+    lat: 39.7167
+    lng: 140.6667
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-8f8e2ea4
+    name: "男鹿 寒風山回転展望台"
+    operator: "寒風山回転展望台"
+    video_id: "gdQ9Yv-du9g"
+    category: scenic
+    prefecture: "05"
+    lat: 39.9333
+    lng: 139.8667
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-e9c25b43
+    name: "五城目 朝市通り①"
+    operator: "五城目町（公式）"
+    channel_id: UCu90HYUT1qOTRPOJrOTwocQ
+    live_match: "①"
+    category: scenic
+    prefecture: "05"
+    lat: 39.9417
+    lng: 140.1167
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-6a5d8372
+    name: "五城目 朝市通り②"
+    operator: "五城目町（公式）"
+    channel_id: UCu90HYUT1qOTRPOJrOTwocQ
+    live_match: "②"
+    category: scenic
+    prefecture: "05"
+    lat: 39.9417
+    lng: 140.1167
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-eafbc533
+    name: "尾瀬檜枝岐 ミニ尾瀬公園"
+    operator: "尾瀬檜枝岐温泉観光協会"
+    video_id: "bXwZVV8RE7c"
+    category: scenic
+    prefecture: "07"
+    lat: 37.0
+    lng: 139.3667
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-b093d19e
+    name: "奥日光 湯元温泉"
+    operator: "奥日光湯元温泉 湯〜Tube"
+    video_id: "cLIokcJnRV4"
+    category: scenic
+    prefecture: "09"
+    lat: 36.8
+    lng: 139.4167
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-f4753d55
+    name: "那須高原（那須連山）"
+    operator: "那須自然村TV"
+    video_id: "zcOrhCv5JWg"
+    category: scenic
+    prefecture: "09"
+    lat: 37.1
+    lng: 139.97
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-c47c853c
+    name: "飛騨高山 陣屋前"
+    operator: "飛騨・高山観光コンベンション協会"
+    channel_id: UCo9jSEdhc5nhmpLbwF_tSBA
+    live_match: "陣屋前"
+    category: scenic
+    prefecture: "21"
+    lat: 36.1397
+    lng: 137.2513
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-06a40a6c
+    name: "飛騨高山 中橋"
+    operator: "飛騨・高山観光コンベンション協会"
+    channel_id: UCo9jSEdhc5nhmpLbwF_tSBA
+    live_match: "中橋"
+    category: scenic
+    prefecture: "21"
+    lat: 36.1425
+    lng: 137.2585
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-7008bfba
+    name: "奥飛騨 新穂高温泉 槍見館（槍ヶ岳）"
+    operator: "槍見館（旅館）"
+    video_id: "7jdlPPYvOZQ"
+    category: scenic
+    prefecture: "21"
+    lat: 36.2833
+    lng: 137.5833
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-312088bb
+    name: "奥飛騨温泉郷 福地温泉 来福の森"
+    operator: "新岐阜興業株式会社"
+    video_id: "WwVdwaxxxQo"
+    category: scenic
+    prefecture: "21"
+    lat: 36.2
+    lng: 137.53
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-0cd746db
+    name: "新穂高ロープウェイ"
+    operator: "新穂高ロープウェイ"
+    video_id: "g8pxwjvqgCw"
+    category: scenic
+    prefecture: "21"
+    lat: 36.265
+    lng: 137.5836
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-7c78c2da
+    name: "笠ヶ岳（奥飛騨ビジターセンター）"
+    operator: "飛騨山脈ジオチャンネル（中部山岳国立公園奥飛騨ビジターセンター）"
+    video_id: "LSdEI_M1QBE"
+    category: scenic
+    prefecture: "21"
+    lat: 36.22
+    lng: 137.58
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-45bd65a1
+    name: "富山 田尻池（白鳥の飛来）"
+    operator: "ケーブルテレビ富山"
+    video_id: "4RkMMzVOojM"
+    category: scenic
+    prefecture: "16"
+    lat: 36.5833
+    lng: 137.2833
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-67d79a2c
+    name: "立山山頂 東（雄山）"
+    operator: "立山山頂ライブカメラ tateyama now【公式】"
+    channel_id: UCjUUHJIGClFkfPPk0LWXNAg
+    live_match: "東"
+    category: scenic
+    prefecture: "16"
+    lat: 36.5775
+    lng: 137.6197
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-9bf1d765
+    name: "天橋立 傘松公園"
+    operator: "傘松チャンネル"
+    video_id: "ARvr5sShrPc"
+    category: scenic
+    prefecture: "26"
+    lat: 35.5936
+    lng: 135.1925
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-93109580
+    name: "奥日光 中禅寺湖畔（奥日光診療所）"
+    operator: "日光市民病院"
+    video_id: "Xwsir4Mxgl8"
+    embed: false
+    category: scenic
+    prefecture: "09"
+    lat: 36.7389
+    lng: 139.4833
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-10df16bc
+    name: "南陽スカイパーク 十分一山山頂（雲海・雪）"
+    operator: "南陽スカイパーク ライブ"
+    video_id: "dEGLNeUJlwY"
+    embed: false
+    category: scenic
+    prefecture: "06"
+    lat: 38.05
+    lng: 140.12
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-ec5ca36e
+    name: "立山山頂 西（山崎カール・富山平野）"
+    operator: "立山山頂ライブカメラ tateyama now【公式】"
+    video_id: "6J32iXCodGQ"
+    embed: false
+    category: scenic
+    prefecture: "16"
+    lat: 36.5775
+    lng: 137.6197
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-2a39a970
+    name: "天橋立観光船桟橋"
+    operator: "京都府宮津市 天橋立観光船桟橋ライブカメラ（運営者名不詳）"
+    video_id: "l17kmy7pOVM"
+    embed: false
+    category: scenic
+    prefecture: "26"
+    lat: 35.5575
+    lng: 135.183
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
+
+  - id: curated-wn-y-454db572
+    name: "池上本門寺"
+    operator: "日蓮宗大本山池上本門寺公式チャンネル"
+    video_id: "GjBvaIce014"
+    category: scenic
+    prefecture: "13"
+    lat: 35.5744
+    lng: 139.7053
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:10 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-8e6a923c
+    name: "仙台愛宕神社 境内"
+    operator: "愛宕神社（公式チャンネル）"
+    video_id: "I_GEKQroIiw"
+    category: scenic
+    prefecture: "04"
+    lat: 38.2368
+    lng: 140.8591
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:10 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-d2bf1709
+    name: "智積院 参道"
+    operator: "総本山智積院【公式サブチャンネル】"
+    video_id: "QiL_pFsbVoQ"
+    category: scenic
+    prefecture: "26"
+    lat: 34.988
+    lng: 135.7768
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:10 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-53670b36
+    name: "京都 北野天満宮前付近"
+    operator: "京都市観光協会"
+    channel_id: UCLpgVZwl9CaXierI3oq08mQ
+    live_match: "北野天満宮前付近"
+    category: scenic
+    prefecture: "26"
+    lat: 35.0264
+    lng: 135.7355
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:10 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-ea8a53bc
+    name: "京都 伏見稲荷大社付近 裏参道"
+    operator: "京都市観光協会"
+    channel_id: UCLpgVZwl9CaXierI3oq08mQ
+    live_match: "伏見稲荷大社付近 裏参道"
+    category: scenic
+    prefecture: "26"
+    lat: 34.96698
+    lng: 135.77476
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:10 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-312dbe6e
+    name: "くじゅう駐車場（くじゅうスキー場）"
+    operator: "くじゅうスキー場【公式】"
+    video_id: "YmcYgfL7FTg"
+    category: scenic
+    prefecture: "44"
+    lat: 33.09
+    lng: 131.24
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:20 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-68dd776a
+    name: "NST新潟総合テレビ 万代シテイ"
+    operator: "NST新潟総合テレビ【公式】"
+    video_id: "x7eCQxlXlpo"
+    category: scenic
+    prefecture: "15"
+    lat: 37.922
+    lng: 139.0587
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:20 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-8f6b7c8b
+    name: "ケーブルテレビ富山 富山大橋"
+    operator: "ケーブルテレビ富山"
+    channel_id: UCMX-t9xNtjNShlFQZBC4dLg
+    live_match: "富山大橋"
+    category: scenic
+    prefecture: "16"
+    lat: 36.689
+    lng: 137.225
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:20 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-c2209195
+    name: "ケーブルテレビ富山 県民会館前交差点"
+    operator: "ケーブルテレビ富山"
+    channel_id: UCMX-t9xNtjNShlFQZBC4dLg
+    live_match: "県民会館前"
+    category: scenic
+    prefecture: "16"
+    lat: 36.694
+    lng: 137.213
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:20 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-782b274e
+    name: "ケーブルテレビ富山 北日本新聞社から富山駅方面"
+    operator: "ケーブルテレビ富山"
+    channel_id: UCMX-t9xNtjNShlFQZBC4dLg
+    live_match: "北日本新聞社"
+    category: scenic
+    prefecture: "16"
+    lat: 36.696
+    lng: 137.211
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:20 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-1fde292f
+    name: "福井 国道8号 大和田交差点（福井新聞社屋上）"
+    operator: "福井新聞社"
+    video_id: "XnMR2s4vZPw"
+    category: scenic
+    prefecture: "18"
+    lat: 36.087
+    lng: 136.241
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:20 JST isLiveNow:true playableInEmbed:true"
+
+  - id: curated-wn-y-3bc61c3f
+    name: "JR中央本線 春日居町〜石和温泉間（熊野堂）"
+    operator: "The Dramatic 中央本線。（個人運営）"
+    channel_id: UCZ974tQkAeV7_l_opPHCcdg
+    live_match: "春日居町"
+    category: other
+    prefecture: "19"
+    lat: 35.66
+    lng: 138.64
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 JST YouTube watchページで isLiveNow:true / playableInEmbed:true を確認。公式サイトの実在確認はチャンネル情報まで"
+
+  - id: curated-wn-y-40584142
+    name: "ウミネコ商店（店内カメラ）"
+    operator: "株式会社ウミネコ商店"
+    video_id: "3o9aoRyrvAk"
+    category: other
+    prefecture: "07"
+    lat: 36.93
+    lng: 140.9
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 JST YouTube watchページで isLiveNow:true / playableInEmbed:true を確認。公式サイトの実在確認はチャンネル情報まで"
+
+  - id: curated-wn-y-267627ae
+    name: "十勝大橋（十勝川・国道241号）"
+    operator: "十勝毎日新聞社"
+    video_id: "hfs857Tsfcg"
+    category: road
+    prefecture: "01"
+    lat: 42.9346
+    lng: 143.2037
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 JST YouTube watchページで isLiveNow:true / playableInEmbed:true を確認。公式サイトの実在確認はチャンネル情報まで"
+
+  - id: curated-wn-y-0577ec31
+    name: "久里浜遠望（くりはま花の国方面）"
+    operator: "kimopy（個人運営）"
+    video_id: "hVGdqZAd1xA"
+    category: other
+    prefecture: "14"
+    lat: 35.226
+    lng: 139.712
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 JST YouTube watchページで isLiveNow:true / playableInEmbed:true を確認。公式サイトの実在確認はチャンネル情報まで"
+
+  - id: curated-wn-y-3ff5d628
+    name: "長崎港（NCC 情報カメラ）"
+    operator: "NCC長崎文化放送"
+    channel_id: UCWkqxFZQSdkR_q8kGz6p9mw
+    live_match: "長崎港"
+    category: port
+    prefecture: "42"
+    lat: 32.742
+    lng: 129.868
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 JST YouTube watchページで isLiveNow:true / playableInEmbed:true を確認。公式サイトの実在確認はチャンネル情報まで"
+
+  - id: curated-wn-y-0d9e7344
+    name: "広島県立文化芸術ホール（上野学園ホール）本川・北大橋側"
+    operator: "上野学園ホール（広島県立文化芸術ホール）"
+    video_id: "J7sBLE_8LEg"
+    category: scenic
+    prefecture: "34"
+    lat: 34.3996
+    lng: 132.455
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 JST YouTube watchページで isLiveNow:true / playableInEmbed:true を確認。公式サイトの実在確認はチャンネル情報まで"
+
+  - id: curated-wn-y-56b79299
+    name: "松本城 本丸庭園（お天気ライブカメラ#3）"
+    operator: "国宝松本城（公式）"
+    video_id: "0_XvMwiR4Bw"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2386
+    lng: 137.9688
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 JST YouTube watchページで isLiveNow:true / playableInEmbed:true を確認。公式サイトの実在確認はチャンネル情報まで"
+
+  - id: curated-wn-y-e60b4ed2
+    name: "新大阪 東海道新幹線（大阪コロナホテル屋上）"
+    operator: "大阪コロナホテル"
+    video_id: "oEp8WYtmfw0"
+    category: other
+    prefecture: "27"
+    lat: 34.734
+    lng: 135.5
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 JST YouTube watchページで isLiveNow:true / playableInEmbed:true を確認。公式サイトの実在確認はチャンネル情報まで"
+
+  - id: curated-wn-y-1379e26d
+    name: "新宿駅東口（新宿猫の目線）"
+    operator: "クロススペース（クロス新宿ビジョン）"
+    video_id: "Zhmmh7l6KEw"
+    category: other
+    prefecture: "13"
+    lat: 35.6905
+    lng: 139.7022
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 JST YouTube watchページで isLiveNow:true / playableInEmbed:true を確認。公式サイトの実在確認はチャンネル情報まで"

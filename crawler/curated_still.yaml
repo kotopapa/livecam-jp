@@ -33036,6 +33036,7 @@ cameras:
     image_url: https://www.youtube.com/watch?v=_b-sqU3B8zk
     page_url: https://www.aikoku.co.jp/corporate/ikoi/
     note: '埋め込み不可(oEmbed 401)のため誘導型。チャンネル配信一覧でライブ中確認(タイトル: アイコクアルファ いこいの広場 のライブ配信)。座標は地図中心(概略)'
+  # 2026-12-03 配信枠更新: ZhwKTuoIpzc → 9cKu9vVd3tM
   - id: curated-link-lcdb-d400e753
     name: 阿仁スキー場
     operator: 森吉山
@@ -33044,8 +33045,8 @@ cameras:
     lat: 39.957315
     lng: 140.495095
     feed_type: web_page
-    feed_url: https://www.youtube.com/watch?v=ZhwKTuoIpzc
-    image_url: https://www.youtube.com/watch?v=ZhwKTuoIpzc
+    feed_url: https://www.youtube.com/watch?v=9cKu9vVd3tM
+    image_url: https://www.youtube.com/watch?v=9cKu9vVd3tM
     page_url: https://www.aniski.jp/
     note: '埋め込み不可(oEmbed 401)のため誘導型。チャンネル配信一覧でライブ中確認(タイトル: 森吉山阿仁スキー駐車場のライブ配信)。座標は地図中心(概略)'
   # 2026-08-31 退役: YouTube上で非公開動画になっている(oEmbed 403)
@@ -34189,6 +34190,7 @@ cameras:
     image_url: https://www.youtube.com/watch?v=lJl2ANNVldA
     page_url: https://www.youtube.com/@nikkolivechannel
     note: '埋め込み不可(oEmbed 401)のため誘導型。チャンネル配信一覧でライブ中確認(タイトル: 【LIVE】東武日光駅前ライブカメラ Tobu NIKKO Station Li)。座標は地図中心(概略)'
+  # 2026-12-03 配信枠更新: NAQJv3yrTBU → 6Ytr43BwY2s
   - id: curated-link-lcdb-35fdc592
     name: 【期間限定】靖国神社
     operator: 靖國神社
@@ -34197,8 +34199,8 @@ cameras:
     lat: 35.69414
     lng: 139.738978
     feed_type: web_page
-    feed_url: https://www.youtube.com/watch?v=NAQJv3yrTBU
-    image_url: https://www.youtube.com/watch?v=NAQJv3yrTBU
+    feed_url: https://www.youtube.com/watch?v=6Ytr43BwY2s
+    image_url: https://www.youtube.com/watch?v=6Ytr43BwY2s
     page_url: https://www.yasukuni.or.jp/
     note: '埋め込み不可(oEmbed 401)のため誘導型。チャンネル配信一覧でライブ中確認(タイトル: 靖國神社境内風景)。座標は地図中心(概略)'
   - id: curated-link-lcdb-e4dd14ac
@@ -34341,6 +34343,7 @@ cameras:
     note: '埋め込み不可(oEmbed 401)のため誘導型。チャンネル配信一覧でライブ中確認(タイトル: みずがき湖ビジターセンターの西空)。座標は地図中心(概略)'
   # 2026-08-31 配信枠更新: RS7n_Gu7eDk → grGi5dgztyw
   # 2026-09-23 配信枠更新: grGi5dgztyw → 7bYXmgRaRJ4（埋め込み不可のため誘導型）
+  # 2026-12-03 配信枠更新: 7bYXmgRaRJ4 → b5inIXzyltU
   - id: curated-link-lcdb-af2e8b4b
     name: 猪苗代スキー場幸せの鐘
     operator: マックアースリゾート福島
@@ -34349,8 +34352,8 @@ cameras:
     lat: 37.572803
     lng: 140.08995
     feed_type: web_page
-    feed_url: https://www.youtube.com/watch?v=7bYXmgRaRJ4
-    image_url: https://www.youtube.com/watch?v=7bYXmgRaRJ4
+    feed_url: https://www.youtube.com/watch?v=b5inIXzyltU
+    image_url: https://www.youtube.com/watch?v=b5inIXzyltU
     page_url: https://www.inawashiro-ski.com/
     note: '埋め込み不可(oEmbed 401)のため誘導型。チャンネル配信一覧でライブ中確認(タイトル: 【ライブ配信】絶景・猪苗代スキー場  思い出2.0®幸せの鐘カメラ)。座標は地図中心(概略)'
   - id: curated-link-lcdb-951987b0
@@ -49392,3 +49395,770 @@ cameras:
     image_url: "https://www.tachibana-fuji.co.jp/fujisan/index.html"
     page_url: "https://www.tachibana-fuji.co.jp/fujisan/index.html"
     note: "2026-11-22 追加。2026-11-22 iframe 内の最新画像が 2026/11/22 10:53 撮影。モーション検知で更新される画像のため更新間隔は不定。最新画像の固定 URL は未確認。台帳に近傍の富士宮系カメラあり(別カメラ)。"
+
+  # ---- 2026-12-03 冬のカメラ調査（スキー場・冬の景色・お天気カメラ・社寺ほか。ユーザー判断で採用） ----
+
+  - id: curated-wn-s-f6c47c67
+    name: "富良野スキー場 ロープウェー山頂"
+    operator: "富良野スキー場（西武プリンスホテルズ＆リゾーツ）"
+    category: scenic
+    prefecture: "01"
+    lat: 43.3266
+    lng: 142.354
+    image_url: "https://skiday.app/qjjomrGpZ2icbbkYBQxh/869223040349118/images/latest"
+    refresh_sec: 600
+    page_url: "https://www.princehotels.co.jp/ski/furano/livecamera/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:19 JST Last-Modified 03:19 GMT（更新中）"
+
+  - id: curated-wn-s-918dbdf6
+    name: "富良野スキー場 ロープウェー山頂 積雪計"
+    operator: "富良野スキー場（西武プリンスホテルズ＆リゾーツ）"
+    category: scenic
+    prefecture: "01"
+    lat: 43.3266
+    lng: 142.354
+    image_url: "https://skiday.app/qjjomrGpZ2icbbkYBQxh/865036042047983/images/latest"
+    refresh_sec: 1800
+    page_url: "https://www.princehotels.co.jp/ski/furano/livecamera/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:01 JST Last-Modified 03:01 GMT"
+
+  - id: curated-wn-s-de16269b
+    name: "富良野 パノマックス 360°カメラ（富良野スキー場）"
+    operator: "富良野スキー場（西武プリンスホテルズ＆リゾーツ）"
+    category: scenic
+    prefecture: "01"
+    lat: 43.3266
+    lng: 142.354
+    image_url: "https://panodata.panomax.com/cams/10898/preview_og.jpg"
+    refresh_sec: 900
+    page_url: "https://furano.panomax.com/?cu=ja-JP"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:11 JST Last-Modified 03:11 GMT"
+
+  - id: curated-wn-s-e68e789c
+    name: "サホロリゾート ゲレンデカメラ"
+    operator: "十勝サホロリゾート"
+    category: scenic
+    prefecture: "01"
+    lat: 43.1761
+    lng: 142.8086
+    image_url: "https://sahoro-resort.com/livecam/glive.jpg"
+    refresh_sec: 600
+    page_url: "https://sahoro-resort.com/winter/live-camera-24"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:18 JST 画像内時刻 2026/12/03 12:18:26、Last-Modified 03:17 GMT"
+
+  - id: curated-wn-s-1e3e3d6b
+    name: "カルルス温泉 サンライバスキー場 ゲレンデカメラ 1"
+    operator: "カルルス温泉 サンライバスキー場"
+    category: scenic
+    prefecture: "01"
+    lat: 42.5217
+    lng: 141.1048
+    image_url: "https://sanlaiva.com/livecam/cam1/sanlaivaimg01_bk.jpg"
+    refresh_sec: 300
+    page_url: "https://sanlaiva.com/live-camera"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:20 JST 『2026年12月03日 12:15 現在の映像』、Last-Modified 03:20 GMT"
+
+  - id: curated-wn-s-bc27ec30
+    name: "カルルス温泉 サンライバスキー場 ゲレンデカメラ 2"
+    operator: "カルルス温泉 サンライバスキー場"
+    category: scenic
+    prefecture: "01"
+    lat: 42.5217
+    lng: 141.1048
+    image_url: "https://sanlaiva.com/livecam/cam2/sanlaivaimg02_bk.jpg"
+    refresh_sec: 300
+    page_url: "https://sanlaiva.com/live-camera"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:15 JST Last-Modified 03:15 GMT"
+
+  - id: curated-wn-s-8be8fc3d
+    name: "栂池高原スキー場 ゴンドラ山頂(栂の森駅)"
+    operator: "栂池高原スキー場（栂池ゴンドラリフト株式会社ほか栂池索道事業者）"
+    category: scenic
+    prefecture: "20"
+    lat: 36.762
+    lng: 137.85
+    image_url: "https://skiday.app/Y2oE7beX4q7UrkXyQIx9/ie9KVgBJ5G9R1jlmtfxp/images/latest"
+    refresh_sec: 600
+    page_url: "https://www.tsugaike.gr.jp/livecamera"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST images/latest が当日の画像へ302されることを確認"
+
+  - id: curated-wn-s-0af6cbf1
+    name: "栂池高原スキー場 ロープウェイ山頂駅(自然園駅)"
+    operator: "栂池高原スキー場（栂池ゴンドラリフト株式会社ほか栂池索道事業者）"
+    category: scenic
+    prefecture: "20"
+    lat: 36.7726
+    lng: 137.8144
+    image_url: "https://skiday.app/Y2oE7beX4q7UrkXyQIx9/865036042041226/images/latest"
+    refresh_sec: 600
+    page_url: "https://www.tsugaike.gr.jp/livecamera"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST 画像の撮影時刻 2026-12-03 12:00 を確認"
+
+  - id: curated-wn-s-2542f9c0
+    name: "志賀高原 東館山山頂"
+    operator: "志賀高原リゾート開発株式会社"
+    category: scenic
+    prefecture: "20"
+    lat: 36.7075
+    lng: 138.4975
+    image_url: "https://skiday.app/gtfVvpbNWiUs9VUsNS6n/865036045485586/images/latest"
+    refresh_sec: 600
+    page_url: "https://shigakogen.co.jp/livecam/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST 画像Exif時刻 2026-12-03 12:00 を確認"
+
+  - id: curated-wn-s-9310da45
+    name: "湯の丸スキー場 ゲレンデ状況カメラ"
+    operator: "湯の丸観光開発株式会社（湯の丸スキー場）"
+    category: scenic
+    prefecture: "20"
+    lat: 36.424
+    lng: 138.42
+    image_url: "https://skiday.app/v5XpDAiHz0PL2Cp8ADxt/860728064758233/images/latest"
+    refresh_sec: 600
+    page_url: "https://yunomaru.co.jp/live-camera/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST 画像の更新を確認(2026-12-03 12:06)"
+
+  - id: curated-wn-s-bb19cc22
+    name: "白樺高原国際 メインコース山麓"
+    operator: "しらかば高原株式会社"
+    category: scenic
+    prefecture: "20"
+    lat: 36.1269
+    lng: 138.2806
+    image_url: "https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036045460456/images/latest"
+    refresh_sec: 600
+    page_url: "https://whitebirch.co.jp/winter-season/live-camera/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST images/latest の302先ファイル名で更新を確認"
+
+  - id: curated-wn-s-6fbe658a
+    name: "しらかば2in1 プレジャーコース上部"
+    operator: "しらかば高原株式会社"
+    category: scenic
+    prefecture: "20"
+    lat: 36.118
+    lng: 138.28
+    image_url: "https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036042047959/images/latest"
+    refresh_sec: 600
+    page_url: "https://whitebirch.co.jp/winter-season/live-camera/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST images/latest の302先ファイル名で更新を確認"
+
+  - id: curated-wn-s-b11b4c6c
+    name: "しらかば2in1 プレジャーコース下部"
+    operator: "しらかば高原株式会社"
+    category: scenic
+    prefecture: "20"
+    lat: 36.117
+    lng: 138.278
+    image_url: "https://skiday.app/7dGYnaLArVRaXUDgvrK7/869223040349274/images/latest"
+    refresh_sec: 600
+    page_url: "https://whitebirch.co.jp/winter-season/live-camera/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST images/latest の302先ファイル名で更新を確認"
+
+  - id: curated-wn-s-fd8a7ae9
+    name: "シャトレーゼスキーバレー小海 ライブカメラ"
+    operator: "シャトレーゼスキーバレー小海（シャトレーゼ）"
+    category: scenic
+    prefecture: "20"
+    lat: 36.054
+    lng: 138.4073
+    image_url: "https://skiday.app/kDbCKYuzEVIb5R1A24Eh/869223047442536/images/latest"
+    refresh_sec: 600
+    page_url: "https://koumi.chateraiseski.jp/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST 画像の更新を確認"
+
+  - id: curated-wn-s-dbb0faca
+    name: "シャトレーゼスキーバレー野辺山 バレー1コース上部"
+    operator: "シャトレーゼスキーバレー野辺山（シャトレーゼ）"
+    category: scenic
+    prefecture: "20"
+    lat: 35.9299
+    lng: 138.4987
+    image_url: "https://skiday.app/kDbCKYuzEVIb5R1A24Eh/869223046911846/images/latest"
+    refresh_sec: 600
+    page_url: "https://nobeyama.chateraiseski.jp"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST 画像の更新を確認"
+
+  - id: curated-wn-s-ec9ac5f0
+    name: "赤倉観光リゾートスキー場 アカカンライブカメラ"
+    operator: "赤倉観光（AKAKAN）"
+    category: scenic
+    prefecture: "15"
+    lat: 36.8903
+    lng: 138.1604
+    image_url: "https://skiday.app/6vI7BEo6SU4xin7VmWA6/865036045473095/images/latest"
+    refresh_sec: 600
+    page_url: "https://akr-ski.com/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST images/latest の 302 先ファイル名（撮影時刻）を確認。2026-12-03 12:00 JST の画像を確認（更新中）"
+
+  - id: curated-wn-s-1fcc640b
+    name: "妙高杉ノ原スキー場 三田原第2高速リフト山頂付近"
+    operator: "西武プリンスホテルズ＆リゾーツ（配信基盤: SKIDAY）"
+    category: scenic
+    prefecture: "15"
+    lat: 36.8633
+    lng: 138.1357
+    image_url: "https://skiday.app/VRS5F9pI34lRb9HUzLBN/869223046915110/images/latest"
+    refresh_sec: 600
+    page_url: "https://www.princehotels.co.jp/ski/myoko/livecamera/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST images/latest の 302 先ファイル名（撮影時刻）を確認。2026-12-03 11:59 JST の画像を確認（更新中）"
+
+  - id: curated-wn-s-57f3e9e5
+    name: "万座温泉スキー場 プリンスゲレンデ"
+    operator: "西武プリンスホテルズ＆リゾーツ（配信基盤: SKIDAY）"
+    category: scenic
+    prefecture: "10"
+    lat: 36.6385
+    lng: 138.5025
+    image_url: "https://skiday.app/1KVGwsB4NrDmJfB2uFAv/869223047443187/images/latest"
+    refresh_sec: 600
+    page_url: "https://www.princehotels.co.jp/ski/manza/livecamera/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST images/latest の 302 先ファイル名（撮影時刻）を確認。2026-12-03 12:00 JST の画像を確認（更新中）"
+
+  - id: curated-wn-s-b29195b6
+    name: "アルペンブリックスキー場 ライブカメラ"
+    operator: "アルペンブリックリゾート（池の平温泉アルペンブリックスキー場）"
+    category: scenic
+    prefecture: "15"
+    lat: 36.8733
+    lng: 138.1584
+    image_url: "https://skiday.app/wpye7B2O6U90oNsX2gGO/869223040349050/images/latest"
+    refresh_sec: 600
+    page_url: "https://alpenblick-resort.com/livecam"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST images/latest の 302 先ファイル名（撮影時刻）を確認。2026-12-03 11:57 JST の画像を確認（更新中）"
+
+  - id: curated-wn-s-35a137d6
+    name: "裏磐梯スキー場 ゲレンデ"
+    operator: "株式会社DMC Aizu（運営会社、ISホールディングスグループ）"
+    category: scenic
+    prefecture: "07"
+    lat: 37.629
+    lng: 140.0683
+    image_url: "https://www.urabandai-ski.jp/liveCam/live_camera.jpg"
+    refresh_sec: 600
+    page_url: "https://www.urabandai-ski.jp/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST Last-Modified: Thu, 03 Dec 2026 03:15:10 GMT（12:15 JST）、トップページはキャッシュ回避の ?202612031218 付きで読み込み"
+
+  - id: curated-wn-s-40e680c7
+    name: "水上高原スキーリゾート ライブカメラ1（ゲレンデ）"
+    operator: "水上高原ホテル200（水上高原スキーリゾート）"
+    category: scenic
+    prefecture: "10"
+    lat: 36.8572
+    lng: 139.0807
+    image_url: "https://www.minakamikogen200.jp/live_camera/image.php"
+    refresh_sec: 600
+    page_url: "https://www.minakami-ski.jp/information/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST 実取得して画像を目視。冬枯れの斜面と山並みが写る（まだ雪なし、オープン前）。Last-Modified ヘッダーなし（PHP の動的画像）"
+
+  - id: curated-wn-s-5fda9262
+    name: "水上高原スキーリゾート ライブカメラ2（ホテル前）"
+    operator: "水上高原ホテル200（水上高原スキーリゾート）"
+    category: scenic
+    prefecture: "10"
+    lat: 36.8572
+    lng: 139.0807
+    image_url: "https://www.minakamikogen200.jp/live_camera2/image.php"
+    refresh_sec: 600
+    page_url: "https://www.minakami-ski.jp/information/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00-12:30 JST 実取得して画像を目視。画像内に『Dec/03/2026 12:22:55』の時刻（実取得時刻と一致）。ホテル棟と芝地が写る"
+
+  - id: curated-wn-w-83c9a3a0
+    name: "湯殿山スキー場 ウェブカメラ"
+    operator: "株式会社月山あさひ振興公社 湯殿山事業所"
+    category: scenic
+    prefecture: "06"
+    lat: 38.569
+    lng: 139.9439
+    feed_type: web_page
+    feed_url: "https://yudonosan.com/"
+    image_url: "https://yudonosan.com/"
+    page_url: "https://yudonosan.com/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 13:00 JST ビューアのHTMLが応答することのみ確認（映像が流れているかは未確認、ストリームURLは取り出していない）"
+
+  - id: curated-wn-w-23d3a358
+    name: "たざわ湖スキー場 管理センター前"
+    operator: "たざわ湖スキー場（公式サイト。運営会社名はページ上に記載なし）"
+    category: scenic
+    prefecture: "05"
+    lat: 39.7622
+    lng: 140.7661
+    feed_type: web_page
+    feed_url: "https://www.tazawako-ski.com/"
+    image_url: "https://www.tazawako-ski.com/"
+    page_url: "https://www.tazawako-ski.com/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 13:15 JST ビューアのHTMLが応答することのみ確認。映像の有無は未確認、ストリームURLは取り出していない"
+
+  - id: curated-wn-w-986c73bb
+    name: "青森スプリング・スキーリゾート ライブカメラ"
+    operator: "青森スプリング・スキーリゾート（aomorispring.com。会社名はページ上で未確認）"
+    category: scenic
+    prefecture: "02"
+    lat: 40.69
+    lng: 140.16
+    feed_type: web_page
+    feed_url: "https://aomorispring.com/ski/live-camera"
+    image_url: "https://aomorispring.com/ski/live-camera"
+    page_url: "https://aomorispring.com/ski/live-camera"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:20 JST ページに外部サービス SKIDAY (skiday.app) の埋め込みがあることを確認。映像内容は未確認"
+
+  - id: curated-wn-w-6352d188
+    name: "国見平スキー場 ライブカメラ（センターハウス前）"
+    operator: "株式会社 北日本リゾート"
+    category: scenic
+    prefecture: "03"
+    lat: 39.0639
+    lng: 140.9764
+    feed_type: web_page
+    feed_url: "https://kunimidaira.com/"
+    image_url: "https://kunimidaira.com/"
+    page_url: "https://kunimidaira.com/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST 公式ページにカメラ欄があることを確認。映像は SKIDAY の iframe で内容未確認"
+
+  - id: curated-wn-s-0e80a8af
+    name: "ウイングヒルズ白鳥リゾート センターハウス前"
+    operator: "ウイングヒルズ白鳥リゾート（winghills.net 公式）"
+    category: scenic
+    prefecture: "21"
+    lat: 35.9732
+    lng: 136.8092
+    image_url: "https://camesan02.from.tv/icb0501/secure/data-live/live.jpg"
+    refresh_sec: 60
+    page_url: "https://winghills.net/snow/coursemap/#lnk1"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:15 JST HEAD で Last-Modified が数秒前（画像 21KB・現在更新中）"
+
+  - id: curated-wn-s-5aea10ca
+    name: "ウイングヒルズ白鳥リゾート 山頂"
+    operator: "ウイングヒルズ白鳥リゾート（winghills.net 公式）"
+    category: scenic
+    prefecture: "21"
+    lat: 35.9732
+    lng: 136.8092
+    image_url: "https://camesan08.from.tv/omb4511/secure/data-live/live.jpg"
+    refresh_sec: 60
+    page_url: "https://winghills.net/snow/coursemap/#lnk1"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:15 JST HEAD で Last-Modified が数秒前（画像 26KB・現在更新中）"
+
+  - id: curated-wn-w-a0653d25
+    name: "飛騨ほおのき平スキー場 ゲレンデライブカメラ（スキーセンターから）"
+    operator: "飛騨ほおのき平スキー場（運営会社情報 https://hounoki-daira.com/company/）"
+    category: scenic
+    prefecture: "21"
+    lat: 36.1758
+    lng: 137.491
+    feed_type: web_page
+    feed_url: "https://hounoki-daira.com/livecam/"
+    image_url: "https://hounoki-daira.com/livecam/"
+    page_url: "https://hounoki-daira.com/livecam/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:20 JST 公式ページと camera.hounoki-daira.com を取得。ビューアは動作する Panasonic i-PRO WV-U1533A の画面で、静止画URLやストリームURLは取り出してい"
+
+  - id: curated-wn-s-043e617d
+    name: "万場スキー場 ゲレンデ（公式ライブカメラ画像）"
+    operator: "神鍋高原万場スキー場（manba-ski.jp 公式）"
+    category: scenic
+    prefecture: "28"
+    lat: 35.4943
+    lng: 134.6637
+    image_url: "https://www.manba-ski.jp/livecamera/livecamera.jpg"
+    refresh_sec: 600
+    page_url: "https://www.manba-ski.jp/information/"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:30 JST HEAD で Last-Modified 12:26 JST（現在、約10分以内に更新）。8分間の観察では更新なし"
+
+  - id: curated-wn-s-7b8848ef
+    name: "和賀仙人 国道107号"
+    operator: "岩手県 北上土木センター"
+    category: road
+    prefecture: "03"
+    lat: 39.30214
+    lng: 140.90056
+    accuracy: exact
+    image_url: "https://www.douro.com/kitakamidoboku/camera_img/wagasen_nin_s.jpg"
+    refresh_sec: 600
+    page_url: "https://www.douro.com/allcamera.shtml"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:04 JST Last-Modified 11:59 JST"
+
+  - id: curated-wn-s-47b8cba6
+    name: "和賀仙人② 国道107号"
+    operator: "岩手県 北上土木センター"
+    category: road
+    prefecture: "03"
+    lat: 39.30369
+    lng: 140.90046
+    accuracy: exact
+    image_url: "https://www.douro.com/kitakamidoboku/camera_img/wagasen_nin2_s.jpg"
+    refresh_sec: 600
+    page_url: "https://www.douro.com/allcamera.shtml"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:04 JST Last-Modified 12:02 JST"
+
+  - id: curated-wn-s-cfaec15e
+    name: "大石トンネル（北上側） 国道107号"
+    operator: "岩手県 北上土木センター"
+    category: road
+    prefecture: "03"
+    lat: 39.30885
+    lng: 140.84677
+    accuracy: exact
+    image_url: "https://www.douro.com/kitakamidoboku/camera_img/oishi_tunnel_kitakami_s.jpg"
+    refresh_sec: 600
+    page_url: "https://www.douro.com/allcamera.shtml"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:04 JST Last-Modified 11:55 JST"
+
+  - id: curated-wn-s-9225dafb
+    name: "大石トンネル（西和賀側） 国道107号"
+    operator: "岩手県 北上土木センター"
+    category: road
+    prefecture: "03"
+    lat: 39.30438
+    lng: 140.82354
+    accuracy: exact
+    image_url: "https://www.douro.com/kitakamidoboku/camera_img/oishi_tunnel_nishiwaga_s.jpg"
+    refresh_sec: 600
+    page_url: "https://www.douro.com/allcamera.shtml"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:04 JST Last-Modified 11:59 JST"
+
+  - id: curated-wn-s-db980044
+    name: "鶴居・伊藤タンチョウサンクチュアリ 給餌場"
+    operator: "公益財団法人 日本野鳥の会 鶴居・伊藤タンチョウサンクチュアリ"
+    category: healing
+    prefecture: "01"
+    lat: 43.22
+    lng: 144.31
+    image_url: "http://www.marimo.jp/tsurui/t-sanc_fg000M.jpg"
+    refresh_sec: 300
+    page_url: "https://tancho.marimo.jp/sizensaisyokuti.html"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:15 JST 画像内時刻 2026/12/03 12:11:19・Last-Modified 03:11:18 GMT（約5分間隔と公式表記）"
+
+  - id: curated-wn-s-5ccd2609
+    name: "鶴居・伊藤タンチョウサンクチュアリ 自然採食地"
+    operator: "公益財団法人 日本野鳥の会 鶴居・伊藤タンチョウサンクチュアリ"
+    category: healing
+    prefecture: "01"
+    lat: 43.22
+    lng: 144.3105
+    image_url: "http://www.marimo.jp/tsurui/t-sanc_nfg000M.jpg"
+    refresh_sec: 600
+    page_url: "https://tancho.marimo.jp/sizensaisyokuti.html"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:15 JST Last-Modified 03:08:41 GMT（約10分間隔と公式表記）"
+
+  - id: curated-wn-s-8646a791
+    name: "上高地ステーション 明神岳方面"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2467
+    lng: 137.6339
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/kmkcst/Dir2.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（03:21 GMT）"
+
+  - id: curated-wn-s-d286ec30
+    name: "上高地ステーション 施設裏の小川"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2467
+    lng: 137.6339
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/kmkcst/Dir3.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（03:21 GMT）"
+
+  - id: curated-wn-s-714893e6
+    name: "上高地ステーション 旧養魚槽"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2467
+    lng: 137.6339
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/kmkcst/Dir4.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（03:21 GMT）"
+
+  - id: curated-wn-s-62d45ba6
+    name: "上高地ステーション 施設裏の林"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2467
+    lng: 137.6339
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/kmkcst/Dir1.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（03:21 GMT）"
+
+  - id: curated-wn-s-f85c1b6a
+    name: "蝶ヶ岳ヒュッテ NO.1"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2617
+    lng: 137.7161
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/cugtk/Dir2.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（03:08 GMT）"
+
+  - id: curated-wn-s-d6466a85
+    name: "蝶ヶ岳ヒュッテ NO.2"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2617
+    lng: 137.7161
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/cugtk/Dir3.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（03:08 GMT）"
+
+  - id: curated-wn-s-9852fd21
+    name: "蝶ヶ岳ヒュッテ NO.3"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2617
+    lng: 137.7161
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/cugtk/Dir4.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（03:08 GMT）"
+
+  - id: curated-wn-s-1485075b
+    name: "蝶ヶ岳ヒュッテ NO.4"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.2617
+    lng: 137.7161
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/cugtk/Dir1.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（03:08 GMT）"
+
+  - id: curated-wn-s-1b26c955
+    name: "霧ヶ峰高原 車山"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.1058
+    lng: 138.1953
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/krgmn/Dir1.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（02:36 GMT（11:36 JST））"
+
+  - id: curated-wn-s-8cbc368b
+    name: "霧ヶ峰高原 富士山方面"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.1058
+    lng: 138.1953
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/krgmn/Dir2.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（02:36 GMT（11:36 JST））"
+
+  - id: curated-wn-s-48fea91d
+    name: "霧ヶ峰高原 南アルプス方面"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.1058
+    lng: 138.1953
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/krgmn/Dir3.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（02:36 GMT（11:36 JST））"
+
+  - id: curated-wn-s-59dc12f1
+    name: "霧ヶ峰高原 北アルプス方面"
+    operator: "信州大学 信州山の環境研究センター"
+    category: scenic
+    prefecture: "20"
+    lat: 36.1058
+    lng: 138.1953
+    image_url: "https://ims.shinshu-u.ac.jp/~metims_web/jpg-box/krgmn/Dir4.jpg"
+    refresh_sec: 600
+    page_url: "https://ims.shinshu-u.ac.jp/index.php?%E3%83%A9%E3%82%A4%E3%83%96%E6%98%A0%E5%83%8F"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:25 JST Last-Modified 当日（02:36 GMT（11:36 JST））"
+
+  - id: curated-still-nagano-road-iida-0008
+    name: "国道152号 押出トンネル2"
+    operator: "飯田建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 35.335
+    lng: 137.936
+    image_url: http://iida.pref-nagano-roadcamera.jp/CAM_SIMG_0008.jpg
+    page_url: http://iida.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-iida-0009
+    name: "国道152号 押出トンネル3"
+    operator: "飯田建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 35.335
+    lng: 137.936
+    image_url: http://iida.pref-nagano-roadcamera.jp/CAM_SIMG_0009.jpg
+    page_url: http://iida.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-iida-0010
+    name: "国道152号 押出トンネル4"
+    operator: "飯田建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 35.335
+    lng: 137.936
+    image_url: http://iida.pref-nagano-roadcamera.jp/CAM_SIMG_0010.jpg
+    page_url: http://iida.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-iida-0011
+    name: "国道152号 押出トンネル5"
+    operator: "飯田建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 35.335
+    lng: 137.936
+    image_url: http://iida.pref-nagano-roadcamera.jp/CAM_SIMG_0011.jpg
+    page_url: http://iida.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-iida-0014
+    name: "国道152号 道の駅遠山郷"
+    operator: "飯田建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 35.3233
+    lng: 137.9326
+    image_url: http://iida.pref-nagano-roadcamera.jp/CAM_SIMG_0014.jpg
+    page_url: http://iida.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-iida-0025
+    name: "国道418号 平谷交差点"
+    operator: "飯田建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 35.3233
+    lng: 137.6303
+    image_url: http://iida.pref-nagano-roadcamera.jp/CAM_SIMG_0025.jpg
+    page_url: http://iida.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-iida-0029
+    name: "三遠南信自動車道 川路A"
+    operator: "飯田建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 35.4463
+    lng: 137.8092
+    image_url: http://iida.pref-nagano-roadcamera.jp/CAM_SIMG_0029.jpg
+    page_url: http://iida.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-iida-0030
+    name: "国道151号 川路B"
+    operator: "飯田建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 35.4463
+    lng: 137.8092
+    image_url: http://iida.pref-nagano-roadcamera.jp/CAM_SIMG_0030.jpg
+    page_url: http://iida.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-hokushin-0011
+    name: "国道117号 東大滝"
+    operator: "北信建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 36.978627
+    lng: 138.491421
+    image_url: http://hokushin.pref-nagano-roadcamera.jp/CAM_SIMG_0011.jpg
+    page_url: http://hokushin.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-hokushin-0013
+    name: "国道117号 森"
+    operator: "北信建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 36.9885
+    lng: 138.575492
+    image_url: http://hokushin.pref-nagano-roadcamera.jp/CAM_SIMG_0013.jpg
+    page_url: http://hokushin.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-hokushin-0014
+    name: "県道奥志賀公園線 志賀1号トンネル 一ノ瀬側"
+    operator: "北信建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 36.712677
+    lng: 138.500634
+    image_url: http://hokushin.pref-nagano-roadcamera.jp/CAM_SIMG_0014.jpg
+    page_url: http://hokushin.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-nagano-road-hokushin-0016
+    name: "県道奥志賀公園線 志賀3号トンネル 一ノ瀬側"
+    operator: "北信建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 36.712677
+    lng: 138.500634
+    image_url: http://hokushin.pref-nagano-roadcamera.jp/CAM_SIMG_0016.jpg
+    page_url: http://hokushin.pref-nagano-roadcamera.jp/
+    note: "2026-12-03 追加。復旧後の一覧（CameraDef.js）にあり台帳に無かった地点。2026-12-03 14:05 更新を確認。座標は地名からの概略"
+
+  - id: curated-still-iwate-road-wagasen-nin
+    name: "和賀仙人 国道107号"
+    operator: "岩手県"
+    category: road
+    prefecture: "03"
+    lat: 39.30214
+    lng: 140.90056
+    accuracy: exact
+    image_url: https://www.douro.com/kitakamidoboku/camera_img/wagasen_nin_s.jpg
+    page_url: https://www.douro.com/allcamera.shtml
+    note: "2026-12-03 追加。いわて道路情報提供サービスの一覧 XML にあり台帳に無かった北上土木センター分。座標は XML の値"
+
+  - id: curated-still-iwate-road-wagasen-nin2
+    name: "和賀仙人② 国道107号"
+    operator: "岩手県"
+    category: road
+    prefecture: "03"
+    lat: 39.30369
+    lng: 140.90046
+    accuracy: exact
+    image_url: https://www.douro.com/kitakamidoboku/camera_img/wagasen_nin2_s.jpg
+    page_url: https://www.douro.com/allcamera.shtml
+    note: "2026-12-03 追加。いわて道路情報提供サービスの一覧 XML にあり台帳に無かった北上土木センター分。座標は XML の値"
+
+  - id: curated-still-iwate-road-oishi-tunnel-kitakami
+    name: "大石トンネル（北上側） 国道107号"
+    operator: "岩手県"
+    category: road
+    prefecture: "03"
+    lat: 39.30885
+    lng: 140.84677
+    accuracy: exact
+    image_url: https://www.douro.com/kitakamidoboku/camera_img/oishi_tunnel_kitakami_s.jpg
+    page_url: https://www.douro.com/allcamera.shtml
+    note: "2026-12-03 追加。いわて道路情報提供サービスの一覧 XML にあり台帳に無かった北上土木センター分。座標は XML の値"
+
+  - id: curated-still-iwate-road-oishi-tunnel-nishiwaga
+    name: "大石トンネル（西和賀側） 国道107号"
+    operator: "岩手県"
+    category: road
+    prefecture: "03"
+    lat: 39.30438
+    lng: 140.82354
+    accuracy: exact
+    image_url: https://www.douro.com/kitakamidoboku/camera_img/oishi_tunnel_nishiwaga_s.jpg
+    page_url: https://www.douro.com/allcamera.shtml
+    note: "2026-12-03 追加。いわて道路情報提供サービスの一覧 XML にあり台帳に無かった北上土木センター分。座標は XML の値"

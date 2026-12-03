@@ -97,6 +97,16 @@ python site/build.py                            # 配信ファイル生成
 - **初回起動で地図が空のままになる不具合（2026-11-24、レビュー「何も表示されない」の有力な原因）**: cameras.json は転送 1.5MB（展開 16.5MB）で、`ApiClient.getJson` の 15 秒（本文の受信完了まで）に収まるには約 800kbps が要る。速度制限中の回線ではキャッシュの無い初回に必ず失敗し、案内も再試行も無かった。対処: cameras は 120 秒・status は 45 秒（`CameraRepository.catalogTimeout` / `statusTimeout`）、台帳が空の間は `CatalogLoadBanner`（取得中の表示／失敗時の文と再試行。`home_shell.dart` の最上部）を出す
 - Crashlytics の「Fatal Exception: FlutterError」は main.dart の `PlatformDispatcher.onError` が未処理の Dart エラーを fatal として記録しているもので、アプリは落ちていない。ストリームの `listen` には必ず `onError` を付ける
 
+## 冬のカメラ調査の知見（2026-12-03追記）
+
+- スキー場・道路・冬の景色・お天気カメラ・社寺を 9 班で調べ、**171 台をユーザー判断で採用**（24,168→24,339）し、**33 台の配信枠を付け替えた**。内訳は静止画 59（うち長野県 12・岩手県 4 の道路）、YouTube 95、誘導型 17。ID は `curated-wn-y-*` / `curated-wn-s-*` / `curated-wn-w-*` と `curated-still-nagano-road-<事務所>-NNNN` / `curated-still-iwate-road-<名>`
+- **新規のつもりの候補が、台帳にある停止中カメラの後継であることが多い**（同じ運営者が別チャンネルや新しい枠で配信し直している。草津温泉 湯畑・渋谷 ANN・郡上八幡・丸沼高原 天空テラスなど 7 件）。追加の前に、候補の近く（約 400m）にある承認済みカメラの動画を watch ページで確かめ、止まっていれば新規ではなく付け替えにする
+- **SKIDAY（skiday.app）の静止画はカメラ ID だけで画像が決まり、URL の組織 ID は見ていない**。他のスキー場のページに同じ ID が貼られている例があるので、採用前に画像を目で見て場所を確かめる（壁や沢が写っていて外したものが 3 台、場所を決められず保留が 2 台）
+- 利用者の判断で、転載・直リンク・無断転用を断る表記のあるサイトと、robots.txt が全面禁止のサイトに画像を置くカメラは、誘導型でも載せない
+- 長野県 `pref-nagano-roadcamera.jp` は復旧後に地点が増えていた。北信は `CameraDef.js` の `cameraitem` の 3・4 番目の引数が経度・緯度、飯田は 0 のままなので地名から置いた（approx）
+- 岩手県 `douro.com` の国道 107 号 4 台（北上土木センター）は画像の置き場が `kitakamidoboku/camera_img/<名>_s.jpg` で、`iwate_road` パーサの URL 規則に乗らないため curated_still.yaml に置いた
+- 開業前で配信が止まっているスキー場 35 件と、年末年始・雪まつりの限定配信は再確認が要る（一覧はメモリ winter-camera-survey-2026-12-03）
+
 ## 国内からしか届かないサイトの監視（2026-11-22追記）
 
 - **GitHub Actions のランナー（海外 IP）からだけ接続失敗・403 になるサイトが 33 ホスト・617 台あり、全台が error で地図から消えていた**（岐阜県道路 200、福岡県河川 195、岩手県道路 75、CCN 41、三重県道路 35 など。last_ok_at は 2026-10-21〜22 に集中。その日に監視の設定は変えておらず、原因は未特定）。対処: `monitor/domestic.py` の `DOMESTIC_ONLY_HOSTS` に挙げたホストは GitHub 側で確認せず、国内で `python -m monitor.main --domestic [--shard N/10]` を回した結果（`data/status_domestic.json`、状態は `monitor/.state/hashes_domestic.json`）を `merge_domestic` で合成する（monitor/main.py と site/build.py の両方。SPEC 5.2）
