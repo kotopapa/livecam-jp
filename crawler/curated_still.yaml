@@ -50162,3 +50162,17 @@ cameras:
     image_url: https://www.douro.com/kitakamidoboku/camera_img/oishi_tunnel_nishiwaga_s.jpg
     page_url: https://www.douro.com/allcamera.shtml
     note: "2026-12-03 追加。いわて道路情報提供サービスの一覧 XML にあり台帳に無かった北上土木センター分。座標は XML の値"
+
+  # ---- 2026-12-03 白川郷 駐車場（ユーザー判断で採用。公式ページへの誘導型） ----
+  - id: curated-wn-w-a645a812
+    name: "白川郷 駐車場ライブカメラ（せせらぎ公園・みだしま公園・荻町・鳩谷・飯島）"
+    operator: "白川村（シラカワ・ゴーイング）"
+    category: scenic
+    prefecture: "21"
+    lat: 36.2568
+    lng: 136.906
+    feed_type: web_page
+    feed_url: "https://shirakawa-going.jp/index.html#live"
+    image_url: "https://shirakawa-going.jp/index.html#live"
+    page_url: "https://shirakawa-going.jp/index.html#live"
+    note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 JST ページが応答することを確認。画像のファイル名は毎回変わるため誘導型"

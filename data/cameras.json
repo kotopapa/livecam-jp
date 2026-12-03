@@ -1,5 +1,5 @@
 {
- "version": "2026-12-03T07:56:34Z",
+ "version": "2026-12-03T07:57:48Z",
  "urgent_version": "2026-11-25T10:27:32Z",
  "cameras": [
   {
@@ -952777,6 +952777,44 @@
     "status": "approved",
     "reviewed_at": "2026-12-03",
     "note": "2026-12-03 ユーザー判断で採用（冬のカメラ調査: 群馬県の道路ライブカメラ。埋め込み不可のため YouTube へ誘導。license=unknown・削除依頼即応）"
+   },
+   "first_seen": "2026-12-03",
+   "last_updated": "2026-12-03"
+  },
+  {
+   "id": "curated-wn-w-a645a812",
+   "name": "白川郷 駐車場ライブカメラ（せせらぎ公園・みだしま公園・荻町・鳩谷・飯島）",
+   "name_kana": null,
+   "lat": 36.2568,
+   "lng": 136.906,
+   "coord_accuracy": "approx",
+   "category": "scenic",
+   "prefecture": "21",
+   "country": null,
+   "municipality": "21604",
+   "river_or_route": null,
+   "feed": {
+    "type": "web_page",
+    "url": "https://shirakawa-going.jp/index.html#live",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://shirakawa-going.jp/index.html#live"
+   },
+   "operator": "白川村（シラカワ・ゴーイング）",
+   "source": {
+    "page_url": "https://shirakawa-going.jp/index.html#live",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：白川村（シラカワ・ゴーイング）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-03",
+    "note": "2026-12-03 ユーザー判断で採用（冬のカメラ調査: 白川郷の駐車場カメラ。公式ページへ誘導。license=unknown・削除依頼即応）"
    },
    "first_seen": "2026-12-03",
    "last_updated": "2026-12-03"
