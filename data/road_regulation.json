@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09T13:47:32Z",
+ "version": "2026-12-09T14:07:07Z",
  "sources": [
   {
    "id": "mlit",
@@ -7,7 +7,7 @@
    "operator": "国土交通省",
    "url": "https://www.road-info-prvs.mlit.go.jp/roadinfo/",
    "attribution": "出典：国土交通省 道路情報提供システム",
-   "fetched_at": "2026-12-09T13:47:32Z",
+   "fetched_at": "2026-12-09T14:07:07Z",
    "items": [
     {
      "id": "243cfddc20b23f3f",
@@ -38884,6 +38884,28 @@
    "content": "片側交互通行",
    "cause": "その他",
    "start": "2026年12月09日 22:00",
+   "status": "実施中"
+  },
+  "2440040c8fa8a37e": {
+   "kind": "規制無し（高速（国交省））",
+   "route": "E54松江自動車道",
+   "direction": "下り",
+   "from": "-",
+   "to": "-",
+   "content": "規制無し",
+   "cause": "事故",
+   "start": "2026年12月09日 22:20",
+   "status": "実施中"
+  },
+  "244004091065a026": {
+   "kind": "車線規制（国道）",
+   "route": "国道302号",
+   "direction": "下り",
+   "from": "名古屋市西区玉池町",
+   "to": "春日井市勝川町４丁目",
+   "content": "１車線規制",
+   "cause": "その他",
+   "start": "",
    "status": "実施中"
   }
  }
