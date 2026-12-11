@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T15:23:40Z",
+ "version": "2026-12-11T16:01:21Z",
  "sources": [
   {
    "id": "mlit",
@@ -7,7 +7,7 @@
    "operator": "国土交通省",
    "url": "https://www.road-info-prvs.mlit.go.jp/roadinfo/",
    "attribution": "出典：国土交通省 道路情報提供システム",
-   "fetched_at": "2026-12-11T15:23:40Z",
+   "fetched_at": "2026-12-11T16:01:21Z",
    "items": [
     {
      "id": "243cfddc20b23f3f",
@@ -23968,7 +23968,7 @@
      ]
     },
     {
-     "id": "243cfddc2019b0fa",
+     "id": "24401d52eaf368dc",
      "name": "E41能越自動車道",
      "section": "のと三井ＩＣ～穴水ＩＣ",
      "kind": "速度規制（国道）",
@@ -36475,17 +36475,6 @@
    "start": "2026年05月24日 12:00",
    "status": "実施中"
   },
-  "243cfddc2019b0fa": {
-   "kind": "速度規制（国道）",
-   "route": "E41能越自動車道",
-   "direction": "上下",
-   "from": "のと三井ＩＣ",
-   "to": "穴水ＩＣ",
-   "content": "６０キロ規制",
-   "cause": "地震",
-   "start": "2026年03月24日 17:00",
-   "status": "実施中"
-  },
   "243cfddc2019ace5": {
    "kind": "片側規制（国道）",
    "route": "国道471号",
@@ -38376,6 +38365,17 @@
    "content": "路肩規制",
    "cause": "故障車",
    "start": "2026年12月11日 23:34",
+   "status": "実施中"
+  },
+  "24401d52eaf368dc": {
+   "kind": "速度規制（国道）",
+   "route": "E41能越自動車道",
+   "direction": "上下",
+   "from": "のと三井ＩＣ",
+   "to": "穴水ＩＣ",
+   "content": "６０キロ規制",
+   "cause": "地震",
+   "start": "2026年03月24日 17:00",
    "status": "実施中"
   }
  }
