@@ -92,8 +92,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get onboardingTitle1 => '지도에서 바로 찾기';
 
   @override
-  String get onboardingBody1 =>
-      '전국 1만 대 이상의 라이브 카메라를 지도에 표시합니다. 하천·도로·해안 등 카테고리별로 색을 구분했습니다.';
+  String onboardingBody1(String count) {
+    return '전국 $count대 이상의 라이브 카메라를 지도에 표시합니다. 하천·도로·해안 등 카테고리별로 색을 구분했습니다.';
+  }
 
   @override
   String get onboardingTitle2 => '작동하지 않는 카메라는 자동 숨김';

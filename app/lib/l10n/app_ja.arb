@@ -59,7 +59,11 @@
   },
   "tabSettings": "設定",
   "onboardingTitle1": "地図からすぐに探せる",
-  "onboardingBody1": "全国1万台以上のライブカメラを地図に表示。河川・道路・海岸などカテゴリ別に色分けされています。",
+  "onboardingBody1": "全国{count}台以上のライブカメラを地図に表示。河川・道路・海岸などカテゴリ別に色分けされています。",
+  "@onboardingBody1": {
+    "description": "count は配信中のカメラ台数を千台単位に切り捨てて桁区切りした文字列（例 23,000）",
+    "placeholders": {"count": {"type": "String"}}
+  },
   "onboardingTitle2": "映らないカメラは自動で非表示",
   "onboardingBody2": "定期的に自動確認し、取得できないカメラは地図から外れます。取得時刻を必ず表示します。",
   "onboardingTitle3": "出典・ライセンスを明示",

@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../app_state.dart';
 import '../data/locale_controller.dart';
 import '../data/notification_settings.dart';
 import '../l10n/l10n.dart';
@@ -18,7 +20,23 @@ class OnboardingScreen extends StatefulWidget {
     super.key,
     required this.onDone,
     required this.localeController,
+    this.app,
   });
+
+  /// 配信中のカメラ台数（manifest）を 1 ページ目の文言に出すために受け取る。
+  /// 初回起動では manifest が届く前に画面が出るので、届いたら文言を差し替える
+  final AppState? app;
+
+  /// manifest がまだ無いとき（初回起動の通信前・オフライン）に出す台数。
+  /// リリースのたびに実数へ合わせる必要はない（届けば実数に替わる）
+  static const fallbackCameraCount = 23000;
+
+  /// 台数を千台単位に切り捨て、表示言語の桁区切りで返す（23,616 → 23,000）
+  static String cameraCountLabel(int? count, String localeName) {
+    final n = (count == null || count < 1000) ? fallbackCameraCount : count;
+    return NumberFormat.decimalPattern(localeName.startsWith('vi') ? 'vi' : 'en')
+        .format(n ~/ 1000 * 1000);
+  }
 
   static const prefsKey = 'onboarding_done_v1';
 
@@ -51,7 +69,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     (
       image: 'assets/images/onboarding_map.webp',
       title: l10n.onboardingTitle1,
-      body: l10n.onboardingBody1,
+      body: l10n.onboardingBody1(OnboardingScreen.cameraCountLabel(
+          widget.app?.repository.manifest?.camerasCount, l10n.localeName)),
     ),
     (
       image: 'assets/images/onboarding_monitor.webp',
@@ -67,8 +86,25 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
 
   bool get _isLast => _page == _pageCount; // 最終=免責ページ
 
+  /// 直近に描いた台数（manifest）。変わったときだけ描き直す
+  int? _shownCount;
+
+  @override
+  void initState() {
+    super.initState();
+    _shownCount = widget.app?.repository.manifest?.camerasCount;
+    widget.app?.addListener(_onAppChanged);
+  }
+
+  void _onAppChanged() {
+    final n = widget.app?.repository.manifest?.camerasCount;
+    if (n == _shownCount || !mounted) return;
+    setState(() => _shownCount = n);
+  }
+
   @override
   void dispose() {
+    widget.app?.removeListener(_onAppChanged);
     _controller.dispose();
     super.dispose();
   }

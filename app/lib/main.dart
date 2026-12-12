@@ -189,6 +189,7 @@ class _LiveCamAppState extends State<LiveCamApp>
             ? HomeShell(
                 app: widget.app, localeController: widget.localeController)
             : OnboardingScreen(
+                app: widget.app,
                 localeController: widget.localeController,
                 onDone: () => setState(() => _onboardingDone = true)),
       ),

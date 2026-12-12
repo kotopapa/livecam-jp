@@ -93,8 +93,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get onboardingTitle1 => 'Find cameras on the map';
 
   @override
-  String get onboardingBody1 =>
-      'Over 10,000 live cameras across Japan are shown on the map, colour-coded by type (rivers, roads, coasts and more).';
+  String onboardingBody1(String count) {
+    return 'Over $count live cameras across Japan are shown on the map, colour-coded by type (rivers, roads, coasts and more).';
+  }
 
   @override
   String get onboardingTitle2 => 'Cameras that are down are hidden';

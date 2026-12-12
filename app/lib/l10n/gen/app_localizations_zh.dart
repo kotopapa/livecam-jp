@@ -92,7 +92,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboardingTitle1 => '在地图上快速查找';
 
   @override
-  String get onboardingBody1 => '全国超过1万台实时摄像头显示在地图上，按河川、道路、海岸等类别用颜色区分。';
+  String onboardingBody1(String count) {
+    return '全国超过$count台实时摄像头显示在地图上，按河川、道路、海岸等类别用颜色区分。';
+  }
 
   @override
   String get onboardingTitle2 => '无法显示的摄像头自动隐藏';
@@ -3261,7 +3263,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get onboardingTitle1 => '從地圖立即找到';
 
   @override
-  String get onboardingBody1 => '地圖上顯示全日本超過 1 萬台即時攝影機，並依河川、道路、海岸等類別以顏色區分。';
+  String onboardingBody1(String count) {
+    return '地圖上顯示全日本超過 $count 台即時攝影機，並依河川、道路、海岸等類別以顏色區分。';
+  }
 
   @override
   String get onboardingTitle2 => '無法顯示的攝影機會自動隱藏';

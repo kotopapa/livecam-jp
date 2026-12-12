@@ -268,11 +268,11 @@ abstract class AppLocalizations {
   /// **'地図からすぐに探せる'**
   String get onboardingTitle1;
 
-  /// No description provided for @onboardingBody1.
+  /// count は配信中のカメラ台数を千台単位に切り捨てて桁区切りした文字列（例 23,000）
   ///
   /// In ja, this message translates to:
-  /// **'全国1万台以上のライブカメラを地図に表示。河川・道路・海岸などカテゴリ別に色分けされています。'**
-  String get onboardingBody1;
+  /// **'全国{count}台以上のライブカメラを地図に表示。河川・道路・海岸などカテゴリ別に色分けされています。'**
+  String onboardingBody1(String count);
 
   /// No description provided for @onboardingTitle2.
   ///

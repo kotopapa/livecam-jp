@@ -92,8 +92,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get onboardingTitle1 => '地図からすぐに探せる';
 
   @override
-  String get onboardingBody1 =>
-      '全国1万台以上のライブカメラを地図に表示。河川・道路・海岸などカテゴリ別に色分けされています。';
+  String onboardingBody1(String count) {
+    return '全国$count台以上のライブカメラを地図に表示。河川・道路・海岸などカテゴリ別に色分けされています。';
+  }
 
   @override
   String get onboardingTitle2 => '映らないカメラは自動で非表示';
@@ -3277,8 +3278,9 @@ class AppLocalizationsJaHira extends AppLocalizationsJa {
   String get onboardingTitle1 => 'ちずから すぐに さがせます';
 
   @override
-  String get onboardingBody1 =>
-      '日本ぜんこくの ライブカメラを ちずに ならべます。かわ・どうろ・うみ など しゅるいごとに いろが ちがいます。';
+  String onboardingBody1(String count) {
+    return '日本ぜんこくの $countだい いじょうの ライブカメラを ちずに ならべます。かわ・どうろ・うみ など しゅるいごとに いろが ちがいます。';
+  }
 
   @override
   String get onboardingTitle2 => 'うつらない カメラは じどうで きえます';

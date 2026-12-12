@@ -93,8 +93,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get onboardingTitle1 => 'Tìm ngay trên bản đồ';
 
   @override
-  String get onboardingBody1 =>
-      'Hơn 10.000 camera trực tiếp trên khắp Nhật Bản được hiển thị trên bản đồ, phân màu theo loại: sông ngòi, đường bộ, bờ biển và nhiều loại khác.';
+  String onboardingBody1(String count) {
+    return 'Hơn $count camera trực tiếp trên khắp Nhật Bản được hiển thị trên bản đồ, phân màu theo loại: sông ngòi, đường bộ, bờ biển và nhiều loại khác.';
+  }
 
   @override
   String get onboardingTitle2 => 'Tự động ẩn camera không hoạt động';

@@ -30,6 +30,8 @@ void main() {
     // 1ページ目に「はじめる」はない（免責は飛ばせない）
     expect(find.text('同意してはじめる'), findsNothing);
     expect(find.text('地図からすぐに探せる'), findsOneWidget);
+    // 台数は manifest が無い間は既定値（千台単位）で出す
+    expect(find.textContaining('全国23,000台以上'), findsOneWidget);
 
     // スキップ → 免責ページへ
     await tester.tap(find.text('スキップ'));
@@ -104,6 +106,14 @@ void main() {
     final size = tester.getSize(find.byType(FilledButton));
     // ボタンが文字幅ぶん確保できている（半分に制限されると省略される）
     expect(size.width, greaterThan(150));
+  });
+  test('台数は千台単位に切り捨て、言語に合った桁区切りで出す', () {
+    expect(OnboardingScreen.cameraCountLabel(23616, 'ja'), '23,000');
+    expect(OnboardingScreen.cameraCountLabel(24000, 'en'), '24,000');
+    expect(OnboardingScreen.cameraCountLabel(23616, 'vi'), '23.000');
+    // manifest が無い・壊れている（0）ときは既定値
+    expect(OnboardingScreen.cameraCountLabel(null, 'ja'), '23,000');
+    expect(OnboardingScreen.cameraCountLabel(0, 'ja'), '23,000');
   });
 }
 
