@@ -11,7 +11,6 @@
   "curated-karuizawa-birds": {
    "total": 85,
    "days": {
-    "20261210": 3,
     "20261211": 1,
     "20261212": 1,
     "20261213": 1,
@@ -72,7 +71,6 @@
   "curated-r2-9895fb0c": {
    "total": 83,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261214": 1,
     "20261216": 3
@@ -277,7 +275,6 @@
   "curated-mable-kunibiki": {
    "total": 9,
    "days": {
-    "20261210": 3,
     "20261214": 1
    }
   },
@@ -294,8 +291,10 @@
    "days": {}
   },
   "shimane-road-0110": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "world-e8287128": {
    "total": 5,
@@ -352,21 +351,20 @@
    "days": {}
   },
   "curated-mable-kasugakita": {
-   "total": 19,
+   "total": 20,
    "days": {
-    "20261210": 7,
     "20261211": 1,
     "20261212": 1,
     "20261213": 2,
     "20261214": 1,
     "20261215": 1,
-    "20261216": 4
+    "20261216": 4,
+    "20261217": 1
    }
   },
   "curated-mable-shinjiko-ohashi": {
    "total": 6,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261214": 1
    }
@@ -475,7 +473,6 @@
   "curated-shibuya-fnn": {
    "total": 125,
    "days": {
-    "20261210": 3,
     "20261211": 2,
     "20261212": 2,
     "20261214": 4,
@@ -669,34 +666,35 @@
    "days": {}
   },
   "curated-giken-minami1": {
-   "total": 29,
+   "total": 36,
    "days": {
     "20261211": 1,
     "20261213": 1,
     "20261214": 3,
     "20261215": 2,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 7
    }
   },
   "curated-giken-r36": {
-   "total": 51,
+   "total": 55,
    "days": {
-    "20261210": 1,
     "20261213": 1,
     "20261214": 5,
     "20261215": 10,
-    "20261216": 3
+    "20261216": 3,
+    "20261217": 4
    }
   },
   "curated-giken-tongu": {
-   "total": 88,
+   "total": 90,
    "days": {
-    "20261210": 3,
     "20261211": 1,
     "20261212": 3,
     "20261213": 1,
     "20261214": 3,
-    "20261215": 2
+    "20261215": 2,
+    "20261217": 2
    }
   },
   "curated-ginowan-r58": {
@@ -716,11 +714,12 @@
    "days": {}
   },
   "curated-hakodateyama": {
-   "total": 83,
+   "total": 86,
    "days": {
     "20261212": 1,
     "20261215": 2,
-    "20261216": 5
+    "20261216": 5,
+    "20261217": 3
    }
   },
   "curated-hiroshima-hondori": {
@@ -944,7 +943,6 @@
   "curated-r2-42fcf67b": {
    "total": 78,
    "days": {
-    "20261210": 3,
     "20261211": 3,
     "20261212": 1,
     "20261213": 1,
@@ -1005,10 +1003,11 @@
    "days": {}
   },
   "curated-r2-c2cddf33": {
-   "total": 17,
+   "total": 19,
    "days": {
     "20261212": 5,
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 2
    }
   },
   "curated-r2-ce64e179": {
@@ -1020,9 +1019,10 @@
    "days": {}
   },
   "curated-r2-ddfe315c": {
-   "total": 19,
+   "total": 20,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "curated-r2-f7942f45": {
@@ -1066,8 +1066,10 @@
    "days": {}
   },
   "curated-satta-kotsu": {
-   "total": 41,
-   "days": {}
+   "total": 42,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-scenic-asahi-miyazaki-oyodogawa": {
    "total": 23,
@@ -1172,9 +1174,7 @@
   },
   "curated-still-ihighway-951511100080": {
    "total": 20,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-ihighway-951511100255": {
    "total": 4,
@@ -1344,9 +1344,7 @@
   },
   "curated-still-osaka-kasen05": {
    "total": 5,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-port-inage-yacht-harbor": {
    "total": 37,
@@ -1398,9 +1396,7 @@
   },
   "curated-still-usuki-shiyakusyo": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-yokohama-546613": {
    "total": 4,
@@ -1439,7 +1435,6 @@
   "curated-street-kabukicho-godzilla": {
    "total": 44,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261214": 1
    }
@@ -1460,12 +1455,13 @@
    }
   },
   "curated-street-tanukikoji-4": {
-   "total": 41,
+   "total": 46,
    "days": {
     "20261213": 2,
     "20261214": 2,
     "20261215": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 5
    }
   },
   "curated-suzu-coast": {
@@ -1473,8 +1469,10 @@
    "days": {}
   },
   "curated-taxi-awaraonsen-station-1": {
-   "total": 9,
-   "days": {}
+   "total": 10,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-temple-honkoji-ichikawa": {
    "total": 2,
@@ -1533,7 +1531,6 @@
   "hbc-sapporohd": {
    "total": 46,
    "days": {
-    "20261210": 1,
     "20261215": 1,
     "20261216": 2
    }
@@ -2131,8 +2128,10 @@
    "days": {}
   },
   "kawabou-103841127": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-103841133": {
    "total": 3,
@@ -3542,14 +3541,11 @@
   },
   "kawabou-304353004": {
    "total": 6,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-304353005": {
    "total": 19,
    "days": {
-    "20261210": 1,
     "20261215": 2
    }
   },
@@ -3791,9 +3787,7 @@
   },
   "mlit-hrr-road-761158": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-hrr-road-761173": {
    "total": 5,
@@ -3994,9 +3988,7 @@
   },
   "tokyo-suibo-079": {
    "total": 32,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "tokyo-suibo-080": {
    "total": 14,
@@ -4346,15 +4338,17 @@
    "days": {}
   },
   "curated-castle-sendai-castle-site": {
-   "total": 10,
+   "total": 11,
    "days": {
-    "20261215": 3
+    "20261215": 3,
+    "20261217": 1
    }
   },
   "curated-castle-sendai-ohashi": {
-   "total": 12,
+   "total": 13,
    "days": {
-    "20261215": 2
+    "20261215": 2,
+    "20261217": 1
    }
   },
   "curated-coast-horie-marinehouse": {
@@ -4366,9 +4360,10 @@
    "days": {}
   },
   "curated-farm-adachi-bokujo-niikappu": {
-   "total": 2,
+   "total": 4,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 2
    }
   },
   "curated-fctv-fukui-nishi": {
@@ -4401,12 +4396,13 @@
    }
   },
   "curated-grinpa-fujisan-live": {
-   "total": 35,
+   "total": 36,
    "days": {
     "20261213": 6,
     "20261214": 2,
     "20261215": 1,
-    "20261216": 4
+    "20261216": 4,
+    "20261217": 1
    }
   },
   "curated-haneda-t1-tbs": {
@@ -4457,9 +4453,10 @@
    }
   },
   "curated-kyoto-jonangu": {
-   "total": 6,
+   "total": 7,
    "days": {
-    "20261212": 3
+    "20261212": 3,
+    "20261217": 1
    }
   },
   "curated-kyoto-tetsugaku": {
@@ -4543,7 +4540,6 @@
   "curated-marina-ohmi-biwako": {
    "total": 13,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261214": 1
    }
@@ -4569,8 +4565,10 @@
    "days": {}
   },
   "curated-mountain-jukkoku-toge-fuji": {
-   "total": 15,
-   "days": {}
+   "total": 16,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-mountain-kurodake-rinyu": {
    "total": 10,
@@ -4659,7 +4657,6 @@
   "curated-shinjuku-kuyakusho": {
    "total": 15,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
@@ -4835,19 +4832,21 @@
    }
   },
   "curated-stv-sapporo": {
-   "total": 87,
+   "total": 96,
    "days": {
     "20261212": 1,
     "20261213": 1,
     "20261214": 2,
     "20261215": 1,
-    "20261216": 8
+    "20261216": 8,
+    "20261217": 9
    }
   },
   "curated-temple-higashihonganji-westsky": {
-   "total": 14,
+   "total": 15,
    "days": {
-    "20261212": 2
+    "20261212": 2,
+    "20261217": 1
    }
   },
   "curated-togetsukyo": {
@@ -4855,9 +4854,10 @@
    "days": {}
   },
   "curated-transport-airport-chitose-stv-2026": {
-   "total": 9,
+   "total": 10,
    "days": {
-    "20261216": 4
+    "20261216": 4,
+    "20261217": 1
    }
   },
   "curated-transport-airport-fukuoka-kbc": {
@@ -4970,9 +4970,7 @@
   },
   "kawabou-101281008": {
    "total": 4,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-101537040": {
    "total": 2,
@@ -5118,9 +5116,7 @@
   },
   "kawabou-122097012": {
    "total": 24,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-122107034": {
    "total": 1,
@@ -5193,8 +5189,10 @@
    "days": {}
   },
   "kawabou-221782031": {
-   "total": 23,
-   "days": {}
+   "total": 24,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-221811039": {
    "total": 2,
@@ -5246,9 +5244,7 @@
   },
   "kawabou-222097032": {
    "total": 14,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222097036": {
    "total": 14,
@@ -5546,9 +5542,7 @@
   },
   "curated-dojocco-ekimae": {
    "total": 9,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-dojocco-kenzakai": {
    "total": 5,
@@ -5581,9 +5575,10 @@
    "days": {}
   },
   "curated-kyoto-gion": {
-   "total": 14,
+   "total": 15,
    "days": {
-    "20261212": 3
+    "20261212": 3,
+    "20261217": 1
    }
   },
   "curated-lcdb-01254b7b": {
@@ -5591,9 +5586,10 @@
    "days": {}
   },
   "curated-lcdb-06a3738a": {
-   "total": 17,
+   "total": 18,
    "days": {
-    "20261213": 4
+    "20261213": 4,
+    "20261217": 1
    }
   },
   "curated-lcdb-07ef4213": {
@@ -5694,7 +5690,6 @@
   "curated-lcdb-55eda9b5": {
    "total": 13,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261213": 1
    }
@@ -5920,7 +5915,6 @@
   "curated-r2-0c80d3a2": {
    "total": 109,
    "days": {
-    "20261210": 1,
     "20261213": 28
    }
   },
@@ -6056,8 +6050,10 @@
    "days": {}
   },
   "curated-still-lcdb-b297ecba": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-lcdb-b3ce7a16": {
    "total": 1,
@@ -6119,9 +6115,10 @@
    "days": {}
   },
   "curated-street-kasumigaseki-tokyoshimbun": {
-   "total": 21,
+   "total": 22,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "curated-street-kokubuncho-sendai": {
@@ -6641,9 +6638,7 @@
   },
   "ishikawa-road-15": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "ishikawa-road-154": {
    "total": 1,
@@ -6767,9 +6762,7 @@
   },
   "kawabou-105889028": {
    "total": 9,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-106401014": {
    "total": 1,
@@ -6800,8 +6793,10 @@
    "days": {}
   },
   "kawabou-106913119": {
-   "total": 34,
-   "days": {}
+   "total": 35,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-107425030": {
    "total": 2,
@@ -6984,14 +6979,17 @@
    "days": {}
   },
   "kawabou-222068017": {
-   "total": 11,
+   "total": 12,
    "days": {
-    "20261215": 8
+    "20261215": 8,
+    "20261217": 1
    }
   },
   "kawabou-222068019": {
-   "total": 6,
-   "days": {}
+   "total": 7,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-222068024": {
    "total": 2,
@@ -7090,8 +7088,10 @@
    "days": {}
   },
   "kawabou-222097027": {
-   "total": 5,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-222097029": {
    "total": 15,
@@ -7231,9 +7231,7 @@
   },
   "mlit-ktr-221320030": {
    "total": 18,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-ktr-221320033": {
    "total": 33,
@@ -7289,9 +7287,7 @@
   },
   "shimane-suibo-8193-90-32": {
    "total": 5,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "shimane-suibo-8193-90-9": {
    "total": 1,
@@ -7475,8 +7471,10 @@
    "days": {}
   },
   "curated-r2-dc8ba17c": {
-   "total": 16,
-   "days": {}
+   "total": 17,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-coast-kaike-hinogawakakou": {
    "total": 2,
@@ -7518,17 +7516,17 @@
   },
   "curated-still-road-tottori-yukinavi-219": {
    "total": 5,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-road-tottori-yukinavi-220": {
    "total": 2,
    "days": {}
   },
   "curated-still-road-tottori-yukinavi-223": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-road-tottori-yukinavi-225": {
    "total": 1,
@@ -7537,7 +7535,6 @@
   "ehime-road-6-47": {
    "total": 19,
    "days": {
-    "20261210": 1,
     "20261214": 1,
     "20261216": 1
    }
@@ -7661,9 +7658,7 @@
   },
   "kawabou-222570023": {
    "total": 10,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222570024": {
    "total": 9,
@@ -7703,9 +7698,7 @@
   },
   "mlit-roadinfo-82a30101": {
    "total": 9,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "tochigi-road-022": {
    "total": 2,
@@ -7790,9 +7783,10 @@
    "days": {}
   },
   "curated-lcdb-d123472d": {
-   "total": 7,
+   "total": 8,
    "days": {
-    "20261212": 1
+    "20261212": 1,
+    "20261217": 1
    }
   },
   "curated-lcdb-ddadb15a": {
@@ -7947,8 +7941,10 @@
    "days": {}
   },
   "kawabou-221281009": {
-   "total": 6,
-   "days": {}
+   "total": 7,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-221555026": {
    "total": 1,
@@ -7985,7 +7981,6 @@
   "kawabou-222570003": {
    "total": 46,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261214": 1
    }
@@ -7998,9 +7993,7 @@
   },
   "kawabou-222570012": {
    "total": 8,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222570021": {
    "total": 19,
@@ -8011,7 +8004,6 @@
   "kawabou-222570022": {
    "total": 8,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261216": 1
    }
@@ -8073,8 +8065,10 @@
    "days": {}
   },
   "tokyo-suibo-087": {
-   "total": 14,
-   "days": {}
+   "total": 16,
+   "days": {
+    "20261217": 2
+   }
   },
   "toyama-road-220": {
    "total": 3,
@@ -8137,13 +8131,14 @@
    "days": {}
   },
   "curated-giken-nakajima": {
-   "total": 54,
+   "total": 60,
    "days": {
     "20261212": 1,
     "20261213": 2,
     "20261214": 1,
     "20261215": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 6
    }
   },
   "curated-hakone-turnpike": {
@@ -8378,11 +8373,12 @@
    }
   },
   "curated-stv-sapporo-sta": {
-   "total": 46,
+   "total": 47,
    "days": {
     "20261214": 10,
     "20261215": 2,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-surf-otake-wavegarage": {
@@ -8409,7 +8405,6 @@
   "jma-volcam-20302": {
    "total": 29,
    "days": {
-    "20261210": 3,
     "20261211": 1,
     "20261213": 3,
     "20261214": 3,
@@ -8701,9 +8696,9 @@
    }
   },
   "mlit-roadinfo-82c06045": {
-   "total": 7,
+   "total": 8,
    "days": {
-    "20261210": 1
+    "20261217": 1
    }
   },
   "tochigi-road-035": {
@@ -8743,7 +8738,6 @@
   "curated-kobe-meriken": {
    "total": 88,
    "days": {
-    "20261210": 3,
     "20261211": 1,
     "20261212": 1,
     "20261213": 2
@@ -8822,10 +8816,11 @@
    "days": {}
   },
   "curated-r2-dc16c466": {
-   "total": 9,
+   "total": 10,
    "days": {
     "20261214": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-shimoda-tsumekizaki": {
@@ -8847,10 +8842,11 @@
    "days": {}
   },
   "curated-still-ihighway-950511000150": {
-   "total": 12,
+   "total": 13,
    "days": {
     "20261211": 2,
-    "20261212": 5
+    "20261212": 5,
+    "20261217": 1
    }
   },
   "curated-still-ihighway-951511100350": {
@@ -9021,9 +9017,7 @@
   },
   "kawabou-106913019": {
    "total": 9,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-106913076": {
    "total": 1,
@@ -9278,11 +9272,12 @@
    "days": {}
   },
   "curated-giken-ezorisu": {
-   "total": 14,
+   "total": 16,
    "days": {
     "20261213": 1,
     "20261215": 1,
-    "20261216": 4
+    "20261216": 4,
+    "20261217": 2
    }
   },
   "curated-lcdb-038ef609": {
@@ -9310,11 +9305,12 @@
    "days": {}
   },
   "curated-lcdb-3d3718ba": {
-   "total": 41,
+   "total": 45,
    "days": {
     "20261214": 2,
     "20261215": 7,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 4
    }
   },
   "curated-lcdb-49c67661": {
@@ -9330,8 +9326,10 @@
    "days": {}
   },
   "curated-lcdb-5c4bcbaa": {
-   "total": 20,
-   "days": {}
+   "total": 21,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-6b040258": {
    "total": 1,
@@ -9360,10 +9358,11 @@
    }
   },
   "curated-lcdb-aa88e438": {
-   "total": 7,
+   "total": 11,
    "days": {
     "20261215": 1,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 4
    }
   },
   "curated-lcdb-c9079d18": {
@@ -9379,8 +9378,10 @@
    "days": {}
   },
   "curated-lcdb-d68abccd": {
-   "total": 4,
-   "days": {}
+   "total": 5,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-d7a000ec": {
    "total": 3,
@@ -9428,9 +9429,7 @@
   },
   "curated-link-river-tokushima-11": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-mountain-moiwayama-ropeway": {
    "total": 8,
@@ -9445,12 +9444,13 @@
    "days": {}
   },
   "curated-r2-1d6af559": {
-   "total": 76,
+   "total": 82,
    "days": {
     "20261212": 1,
     "20261214": 2,
     "20261215": 3,
-    "20261216": 8
+    "20261216": 8,
+    "20261217": 6
    }
   },
   "curated-r2-2a8dc4de": {
@@ -9464,17 +9464,17 @@
    }
   },
   "curated-r2-bbbd5737": {
-   "total": 25,
+   "total": 28,
    "days": {
     "20261214": 1,
     "20261215": 1,
-    "20261216": 4
+    "20261216": 4,
+    "20261217": 3
    }
   },
   "curated-r2-e2db3f9c": {
    "total": 36,
    "days": {
-    "20261210": 2,
     "20261213": 1,
     "20261214": 3,
     "20261215": 1,
@@ -9503,9 +9503,7 @@
   },
   "curated-shinjiko-nkt": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-station-motoyawata-north": {
    "total": 22,
@@ -9543,9 +9541,10 @@
    }
   },
   "curated-still-izumo-shinmondori": {
-   "total": 5,
+   "total": 6,
    "days": {
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 1
    }
   },
   "curated-still-jcg-toimisaki-lighthouse-miyazaki": {
@@ -9581,8 +9580,10 @@
    "days": {}
   },
   "curated-still-lcdb-66f21622": {
-   "total": 5,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-lcdb-880d5edf": {
    "total": 3,
@@ -9645,11 +9646,12 @@
    "days": {}
   },
   "curated-street-hakodate-sta-1": {
-   "total": 47,
+   "total": 49,
    "days": {
     "20261212": 1,
     "20261215": 1,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 2
    }
   },
   "curated-tateyama-hojo": {
@@ -9667,7 +9669,6 @@
   "curated-towadako": {
    "total": 62,
    "days": {
-    "20261210": 1,
     "20261211": 2,
     "20261215": 3
    }
@@ -9699,17 +9700,19 @@
    "days": {}
   },
   "hbc-hakodatebayhd": {
-   "total": 41,
+   "total": 43,
    "days": {
     "20261215": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 2
    }
   },
   "hbc-hakodatehd": {
-   "total": 15,
+   "total": 18,
    "days": {
     "20261213": 1,
-    "20261215": 2
+    "20261215": 2,
+    "20261217": 3
    }
   },
   "ishikawa-road-96": {
@@ -9759,9 +9762,10 @@
    "days": {}
   },
   "kawabou-102561135": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "kawabou-103073073": {
@@ -10011,7 +10015,6 @@
   "kawabou-222570001": {
    "total": 15,
    "days": {
-    "20261210": 2,
     "20261214": 1,
     "20261216": 1
    }
@@ -10267,10 +10270,10 @@
    "days": {}
   },
   "curated-lcdb-58cea123": {
-   "total": 19,
+   "total": 20,
    "days": {
-    "20261210": 1,
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 1
    }
   },
   "curated-lcdb-66b5bec0": {
@@ -10287,9 +10290,7 @@
   },
   "curated-lcdb-6f1dd9eb": {
    "total": 13,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-lcdb-712dd73c": {
    "total": 4,
@@ -10783,9 +10784,7 @@
   },
   "curated-ichinomiya-city-station-rotary": {
    "total": 31,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-ishigaki-730": {
    "total": 6,
@@ -10793,13 +10792,13 @@
   },
   "curated-karuizawa-prince": {
    "total": 11,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-karuizawa-shinkaru": {
-   "total": 3,
-   "days": {}
+   "total": 4,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-kintaka-tomari-ohashi": {
    "total": 1,
@@ -10917,8 +10916,10 @@
    "days": {}
   },
   "curated-lcdb-71ff9032": {
-   "total": 6,
-   "days": {}
+   "total": 7,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-7331ffb4": {
    "total": 14,
@@ -10941,8 +10942,10 @@
    "days": {}
   },
   "curated-lcdb-878ace92": {
-   "total": 21,
-   "days": {}
+   "total": 22,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-8e49a31f": {
    "total": 20,
@@ -11001,7 +11004,6 @@
   "curated-lcdb-c903e896": {
    "total": 22,
    "days": {
-    "20261210": 1,
     "20261211": 3,
     "20261214": 2
    }
@@ -11016,9 +11018,7 @@
   },
   "curated-lcdb-d0bb36c2": {
    "total": 61,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-lcdb-d44c2092": {
    "total": 13,
@@ -11036,8 +11036,10 @@
    "days": {}
   },
   "curated-lcdb-d7784971": {
-   "total": 10,
-   "days": {}
+   "total": 11,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-d78d3d0a": {
    "total": 5,
@@ -11059,8 +11061,10 @@
    }
   },
   "curated-lcdb-eac56e56": {
-   "total": 4,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 2
+   }
   },
   "curated-lcdb-ebb96a4e": {
    "total": 10,
@@ -11171,7 +11175,6 @@
   "curated-sendai-mmt": {
    "total": 23,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261213": 1,
     "20261215": 2
@@ -11214,11 +11217,12 @@
    "days": {}
   },
   "curated-still-ihighway-954525700010": {
-   "total": 13,
+   "total": 14,
    "days": {
     "20261211": 3,
     "20261212": 1,
-    "20261214": 3
+    "20261214": 3,
+    "20261217": 1
    }
   },
   "curated-still-jcg-irosaki-lighthouse-shizuoka": {
@@ -12229,7 +12233,6 @@
   "curated-lcdb-3f8e22d2": {
    "total": 18,
    "days": {
-    "20261210": 1,
     "20261211": 1
    }
   },
@@ -12395,8 +12398,10 @@
    "days": {}
   },
   "curated-other-la-dogsports-sammu": {
-   "total": 5,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-parking-narita-superparking-2": {
    "total": 4,
@@ -12425,9 +12430,9 @@
    "days": {}
   },
   "curated-satta-hiroshige": {
-   "total": 41,
+   "total": 42,
    "days": {
-    "20261210": 1
+    "20261217": 1
    }
   },
   "curated-sbs-shimizu-yui": {
@@ -12659,7 +12664,6 @@
   "jma-volcam-20301": {
    "total": 13,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
@@ -13388,9 +13392,10 @@
    "days": {}
   },
   "kawabou-221826017": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "kawabou-222057044": {
@@ -13551,9 +13556,7 @@
   },
   "mlit-ktr-221320020": {
    "total": 20,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-ktr-221320021": {
    "total": 9,
@@ -13668,9 +13671,10 @@
    "days": {}
   },
   "shizuoka-doboku-atami-06-izukougen": {
-   "total": 7,
+   "total": 9,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 2
    }
   },
   "tokyo-suibo-016": {
@@ -13776,7 +13780,6 @@
   "world-c0cd7fbd": {
    "total": 22,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
@@ -14030,7 +14033,6 @@
   "curated-lcdb-d2870f23": {
    "total": 23,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
@@ -14247,10 +14249,10 @@
    "days": {}
   },
   "curated-still-kaiho-kohirasehana-lt": {
-   "total": 7,
+   "total": 8,
    "days": {
-    "20261210": 2,
-    "20261212": 1
+    "20261212": 1,
+    "20261217": 1
    }
   },
   "curated-still-kyoto-kosha-daishiyama": {
@@ -14318,12 +14320,16 @@
    "days": {}
   },
   "curated-still-lcdb-9b77e1a4": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-lcdb-a4476537": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-lcdb-a77ab097": {
    "total": 1,
@@ -15750,12 +15756,16 @@
    "days": {}
   },
   "mlit-cbr-road-019-019": {
-   "total": 2,
-   "days": {}
+   "total": 4,
+   "days": {
+    "20261217": 2
+   }
   },
   "mlit-cbr-road-019-021": {
-   "total": 9,
-   "days": {}
+   "total": 12,
+   "days": {
+    "20261217": 3
+   }
   },
   "mlit-cbr-road-019-022": {
    "total": 7,
@@ -15786,8 +15796,10 @@
    "days": {}
   },
   "mlit-cbr-road-023-034": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "mlit-cbr-road-023-045": {
    "total": 6,
@@ -15928,15 +15940,11 @@
   },
   "mlit-ktr-road-oomiya-60a": {
    "total": 15,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-ktr-road-oomiya-83a": {
    "total": 12,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-ktr-road-oomiya-95a": {
    "total": 2,
@@ -16003,12 +16011,13 @@
    "days": {}
   },
   "shizuoka-doboku-fuji-02-mizugazuka": {
-   "total": 11,
+   "total": 12,
    "days": {
     "20261212": 1,
     "20261213": 1,
     "20261215": 1,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 1
    }
   },
   "shizuoka-doboku-fuji-03-fujinomiya": {
@@ -16189,9 +16198,10 @@
    "days": {}
   },
   "curated-karuizawa-kyukaru": {
-   "total": 10,
+   "total": 13,
    "days": {
-    "20261213": 1
+    "20261213": 1,
+    "20261217": 3
    }
   },
   "curated-kyoto-chikurin": {
@@ -16277,9 +16287,7 @@
   },
   "curated-lcdb-7767d5dc": {
    "total": 5,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-lcdb-7b9ae89a": {
    "total": 1,
@@ -16377,7 +16385,6 @@
   "curated-lcdb-d5c8a6dc": {
    "total": 12,
    "days": {
-    "20261210": 1,
     "20261212": 1
    }
   },
@@ -16386,8 +16393,10 @@
    "days": {}
   },
   "curated-lcdb-d965e5e3": {
-   "total": 4,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 2
+   }
   },
   "curated-lcdb-dc2113b4": {
    "total": 7,
@@ -16404,8 +16413,10 @@
    "days": {}
   },
   "curated-lcdb-f2d2887a": {
-   "total": 6,
-   "days": {}
+   "total": 7,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-f75ec576": {
    "total": 7,
@@ -16501,8 +16512,10 @@
    "days": {}
   },
   "curated-r2-05f6e2fa": {
-   "total": 6,
-   "days": {}
+   "total": 7,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-r2-0dd2f850": {
    "total": 11,
@@ -16577,10 +16590,11 @@
    "days": {}
   },
   "curated-still-lcdb-28de516f": {
-   "total": 11,
+   "total": 14,
    "days": {
     "20261211": 1,
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 3
    }
   },
   "curated-still-lcdb-2fcf6f13": {
@@ -16646,7 +16660,6 @@
   "curated-still-mountain-ikedaonsen-ikedayama": {
    "total": 4,
    "days": {
-    "20261210": 1,
     "20261215": 1
    }
   },
@@ -16707,13 +16720,14 @@
   "curated-street-zazacity-hamamatsu": {
    "total": 55,
    "days": {
-    "20261210": 1,
     "20261212": 1
    }
   },
   "curated-takayama-koku-koen-2": {
-   "total": 4,
-   "days": {}
+   "total": 5,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-temple-toyokawa-inari-somon": {
    "total": 4,
@@ -16835,9 +16849,7 @@
   },
   "jwa-river-saitama-55201101045": {
    "total": 8,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "jwa-river-wakayama-c02300": {
    "total": 1,
@@ -17043,8 +17055,10 @@
    "days": {}
   },
   "kawabou-105377072": {
-   "total": 3,
-   "days": {}
+   "total": 4,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-106145061": {
    "total": 1,
@@ -17401,8 +17415,10 @@
    "days": {}
   },
   "kawabou-222846006": {
-   "total": 1,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 2
+   }
   },
   "kawabou-302049004": {
    "total": 3,
@@ -17430,9 +17446,7 @@
   },
   "kawabou-303585061": {
    "total": 5,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-307425005": {
    "total": 1,
@@ -17478,9 +17492,7 @@
   },
   "mlit-roadinfo-86c00453": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-89c00874": {
    "total": 3,
@@ -17524,9 +17536,7 @@
   },
   "shizukawa-coast-suruga-sumiyoshi": {
    "total": 5,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "shizuoka-doboku-fuji-01-nehara": {
    "total": 2,
@@ -17637,10 +17647,11 @@
    "days": {}
   },
   "curated-lcdb-2dcc3ea5": {
-   "total": 17,
+   "total": 18,
    "days": {
     "20261214": 3,
-    "20261216": 3
+    "20261216": 3,
+    "20261217": 1
    }
   },
   "curated-lcdb-5cbe4b95": {
@@ -17668,12 +17679,13 @@
    "days": {}
   },
   "curated-lcdb-cd39b3b5": {
-   "total": 24,
+   "total": 28,
    "days": {
     "20261213": 1,
     "20261214": 2,
     "20261215": 4,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 4
    }
   },
   "curated-lcdb-d884f664": {
@@ -17707,7 +17719,6 @@
   "curated-r2-52b3bc1a": {
    "total": 30,
    "days": {
-    "20261210": 1,
     "20261213": 1,
     "20261215": 1
    }
@@ -17991,17 +18002,19 @@
    "days": {}
   },
   "mlit-roadinfo-8115200101": {
-   "total": 4,
+   "total": 5,
    "days": {
     "20261211": 1,
-    "20261212": 1
+    "20261212": 1,
+    "20261217": 1
    }
   },
   "mlit-roadinfo-8115200102": {
-   "total": 6,
+   "total": 7,
    "days": {
     "20261211": 1,
-    "20261212": 2
+    "20261212": 2,
+    "20261217": 1
    }
   },
   "mlit-roadinfo-8118200106": {
@@ -18075,8 +18088,10 @@
    "days": {}
   },
   "curated-lcdb-3d649909": {
-   "total": 6,
-   "days": {}
+   "total": 8,
+   "days": {
+    "20261217": 2
+   }
   },
   "curated-lcdb-442fbc17": {
    "total": 1,
@@ -18466,9 +18481,7 @@
   },
   "world-fc257506": {
    "total": 4,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-camp-marunuma-camping-valley": {
    "total": 5,
@@ -18499,12 +18512,13 @@
    }
   },
   "curated-lcdb-0038e62e": {
-   "total": 6,
+   "total": 7,
    "days": {
     "20261211": 1,
     "20261212": 1,
     "20261213": 1,
-    "20261215": 2
+    "20261215": 2,
+    "20261217": 1
    }
   },
   "curated-lcdb-06e1c0d9": {
@@ -18548,8 +18562,10 @@
    }
   },
   "curated-lcdb-7d3467fb": {
-   "total": 3,
-   "days": {}
+   "total": 4,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-92d3ebf9": {
    "total": 1,
@@ -18578,8 +18594,10 @@
    "days": {}
   },
   "curated-lcdb-fb13abdd": {
-   "total": 7,
-   "days": {}
+   "total": 8,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-link-lcdb-ad97b331": {
    "total": 1,
@@ -18588,7 +18606,6 @@
   "curated-link-other-hamamatsu-sta-south": {
    "total": 8,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
@@ -18936,14 +18953,14 @@
    }
   },
   "curated-lcdb-f26f5105": {
-   "total": 4,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 2
+   }
   },
   "curated-lcdb-fb2823de": {
    "total": 9,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "curated-link-river-tokushima-05": {
    "total": 2,
@@ -18981,14 +18998,17 @@
    "days": {}
   },
   "curated-road-asahikawa-autobahn-nagayama": {
-   "total": 13,
+   "total": 15,
    "days": {
-    "20261216": 4
+    "20261216": 4,
+    "20261217": 2
    }
   },
   "curated-sbs-gotemba": {
-   "total": 9,
-   "days": {}
+   "total": 10,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-sbs-nihondaira": {
    "total": 4,
@@ -19046,9 +19066,10 @@
    "days": {}
   },
   "curated-still-scenic-izu-panorama-park": {
-   "total": 4,
+   "total": 5,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-still-wn-hiwasa-ohama": {
@@ -19064,18 +19085,20 @@
    "days": {}
   },
   "curated-stv-okurayama": {
-   "total": 21,
+   "total": 23,
    "days": {
     "20261214": 1,
     "20261215": 1,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 2
    }
   },
   "curated-transport-airport-obihiro-kachimai": {
-   "total": 12,
+   "total": 14,
    "days": {
     "20261213": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 2
    }
   },
   "hbc-obihirohd": {
@@ -19181,9 +19204,10 @@
    "days": {}
   },
   "mlit-roadinfo-811d40fe0b": {
-   "total": 5,
+   "total": 6,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "mlit-roadinfo-86c00136": {
@@ -19220,9 +19244,7 @@
   },
   "shimane-suibo-8193-90-30": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "shimane-suibo-8193-90-50": {
    "total": 2,
@@ -19606,9 +19628,7 @@
   },
   "shimane-road-0102": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "tokyo-suibo-095": {
    "total": 2,
@@ -19620,9 +19640,7 @@
   },
   "world-8587fae9": {
    "total": 6,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "world-a50e4f9c": {
    "total": 5,
@@ -19663,8 +19681,10 @@
    "days": {}
   },
   "curated-muni-funagata-nagaobashi": {
-   "total": 5,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-r2-2bbff466": {
    "total": 38,
@@ -19922,7 +19942,6 @@
   "kawabou-102561148": {
    "total": 9,
    "days": {
-    "20261210": 1,
     "20261216": 1
    }
   },
@@ -20061,9 +20080,10 @@
    "days": {}
   },
   "kawabou-104865038": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261213": 1
+    "20261213": 1,
+    "20261217": 1
    }
   },
   "kawabou-104865052": {
@@ -20283,7 +20303,6 @@
   "curated-kanmon-bridge": {
    "total": 20,
    "days": {
-    "20261210": 1,
     "20261212": 1
    }
   },
@@ -20310,7 +20329,6 @@
   "curated-lcdb-aa22d87e": {
    "total": 12,
    "days": {
-    "20261210": 1,
     "20261214": 1,
     "20261215": 2
    }
@@ -20326,7 +20344,6 @@
   "curated-mountain-shigakogen-yamanoeki": {
    "total": 18,
    "days": {
-    "20261210": 1,
     "20261215": 2
    }
   },
@@ -20348,9 +20365,7 @@
   },
   "curated-still-ihighway-952515200210": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-lcdb-7cdcb75e": {
    "total": 2,
@@ -20562,9 +20577,7 @@
   },
   "curated-lcdb-47e5110e": {
    "total": 10,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "curated-lcdb-5e1fd762": {
    "total": 5,
@@ -20575,9 +20588,10 @@
    "days": {}
   },
   "curated-lcdb-8754af09": {
-   "total": 11,
+   "total": 13,
    "days": {
-    "20261213": 1
+    "20261213": 1,
+    "20261217": 2
    }
   },
   "curated-lcdb-8eb26476": {
@@ -20593,9 +20607,10 @@
    "days": {}
   },
   "curated-lcdb-c6ecc2b9": {
-   "total": 7,
+   "total": 8,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-lcdb-c7a19760": {
@@ -20609,9 +20624,10 @@
    }
   },
   "curated-lcdb-d0fe0348": {
-   "total": 5,
+   "total": 6,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "curated-link-lcdb-084ba111": {
@@ -20667,8 +20683,10 @@
    "days": {}
   },
   "curated-still-ihighway-952515200230": {
-   "total": 4,
-   "days": {}
+   "total": 5,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-jcg-nojimasaki-lighthouse-chiba": {
    "total": 11,
@@ -20751,9 +20769,9 @@
    "days": {}
   },
   "jwa-river-saitama-55201100935": {
-   "total": 20,
+   "total": 21,
    "days": {
-    "20261210": 1
+    "20261217": 1
    }
   },
   "kawabou-101025061": {
@@ -20795,7 +20813,6 @@
   "kawabou-103585113": {
    "total": 15,
    "days": {
-    "20261210": 1,
     "20261211": 1
    }
   },
@@ -20824,8 +20841,10 @@
    "days": {}
   },
   "kawabou-221013022": {
-   "total": 5,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-221063061": {
    "total": 1,
@@ -20873,7 +20892,6 @@
   "kawabou-222570006": {
    "total": 4,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
@@ -20917,9 +20935,7 @@
   },
   "kawabou-303585074": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-303585088": {
    "total": 1,
@@ -20935,9 +20951,7 @@
   },
   "kawabou-309729019": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-311009045": {
    "total": 3,
@@ -21146,8 +21160,10 @@
    "days": {}
   },
   "curated-lcdb-8bf39a9a": {
-   "total": 11,
-   "days": {}
+   "total": 12,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-9a277756": {
    "total": 1,
@@ -21177,9 +21193,7 @@
   },
   "curated-lcdb-d4ad043e": {
    "total": 8,
-   "days": {
-    "20261210": 3
-   }
+   "days": {}
   },
   "curated-lcdb-d8f19a68": {
    "total": 3,
@@ -21286,9 +21300,7 @@
   },
   "curated-scenic-maibara-ibuki-greenpark-santo": {
    "total": 17,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-shimoda-ohama": {
    "total": 1,
@@ -21603,9 +21615,7 @@
   },
   "jma-volcam-30102": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "jwa-river-saitama-55201100005": {
    "total": 5,
@@ -22069,9 +22079,7 @@
   },
   "kawabou-106913018": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-107177013": {
    "total": 1,
@@ -22311,9 +22319,7 @@
   },
   "kawabou-221259031": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-221259032": {
    "total": 1,
@@ -22705,9 +22711,7 @@
   },
   "kawabou-222835014": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-302049064": {
    "total": 3,
@@ -22900,9 +22904,10 @@
    "days": {}
   },
   "mlit-roadinfo-811d30fe5b": {
-   "total": 16,
+   "total": 17,
    "days": {
-    "20261212": 1
+    "20261212": 1,
+    "20261217": 1
    }
   },
   "mlit-roadinfo-82110105": {
@@ -22911,9 +22916,7 @@
   },
   "mlit-roadinfo-82c00001": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-82c01924": {
    "total": 1,
@@ -23223,9 +23226,10 @@
    }
   },
   "curated-muni-omachi-kizakiko": {
-   "total": 10,
+   "total": 11,
    "days": {
-    "20261213": 1
+    "20261213": 1,
+    "20261217": 1
    }
   },
   "curated-port-rishiri-oshidomari-ferry-peshi": {
@@ -23235,9 +23239,10 @@
    }
   },
   "curated-r2-40d2fd8d": {
-   "total": 6,
+   "total": 7,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-r2-c00fd35e": {
@@ -23344,8 +23349,10 @@
    "days": {}
   },
   "kawabou-102561083": {
-   "total": 1,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 2
+   }
   },
   "kawabou-102561146": {
    "total": 4,
@@ -23492,8 +23499,10 @@
    "days": {}
   },
   "mlit-ktr-road-c02005": {
-   "total": 4,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 2
+   }
   },
   "mlit-ktr-road-koufu-29": {
    "total": 4,
@@ -23514,15 +23523,17 @@
    "days": {}
   },
   "nagano-road-oomachi-010": {
-   "total": 41,
+   "total": 42,
    "days": {
-    "20261212": 2
+    "20261212": 2,
+    "20261217": 1
    }
   },
   "nagano-road-saku-003": {
-   "total": 11,
+   "total": 14,
    "days": {
-    "20261212": 1
+    "20261212": 1,
+    "20261217": 3
    }
   },
   "tokyo-suibo-071": {
@@ -23734,9 +23745,10 @@
    "days": {}
   },
   "kawabou-100257467": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 1
    }
   },
   "kawabou-102049056": {
@@ -24091,9 +24103,7 @@
   },
   "curated-still-univ-shimane-izumo": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-100257367": {
    "total": 2,
@@ -24148,8 +24158,10 @@
    "days": {}
   },
   "kawabou-221335048": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-222061006": {
    "total": 1,
@@ -24191,9 +24203,7 @@
   },
   "mlit-roadinfo-86c00452": {
    "total": 5,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-87c02187": {
    "total": 1,
@@ -24428,14 +24438,17 @@
    "days": {}
   },
   "curated-karuizawa-oiwake": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-02f06479": {
-   "total": 6,
+   "total": 7,
    "days": {
     "20261214": 1,
-    "20261216": 3
+    "20261216": 3,
+    "20261217": 1
    }
   },
   "curated-lcdb-0f98b33f": {
@@ -24463,10 +24476,11 @@
    "days": {}
   },
   "curated-lcdb-e6f2a439": {
-   "total": 5,
+   "total": 6,
    "days": {
     "20261214": 1,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 1
    }
   },
   "curated-link-lcdb-380cb2e4": {
@@ -24899,16 +24913,18 @@
    }
   },
   "curated-fukutele-mix": {
-   "total": 5,
+   "total": 6,
    "days": {
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 1
    }
   },
   "curated-lcdb-12870fb7": {
-   "total": 6,
+   "total": 7,
    "days": {
     "20261215": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-lcdb-99d3a518": {
@@ -24976,10 +24992,11 @@
    }
   },
   "curated-still-lcdb-652760c1": {
-   "total": 7,
+   "total": 9,
    "days": {
     "20261211": 1,
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 2
    }
   },
   "curated-still-lcdb-864678cd": {
@@ -25143,9 +25160,7 @@
   },
   "shimane-road-0503": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "shimane-road-0507": {
    "total": 1,
@@ -25154,7 +25169,6 @@
   "curated-aikan-kintaikyo": {
    "total": 54,
    "days": {
-    "20261210": 3,
     "20261211": 1,
     "20261212": 2,
     "20261214": 1,
@@ -25233,7 +25247,6 @@
   "curated-still-lcdb-fd99193b": {
    "total": 5,
    "days": {
-    "20261210": 1,
     "20261215": 1
    }
   },
@@ -25368,8 +25381,10 @@
    "days": {}
   },
   "shizuoka-doboku-numadu-02-hiekawa": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-3a052068": {
    "total": 8,
@@ -25550,12 +25565,13 @@
    }
   },
   "curated-town-tokyo-station-marunouchi-omy": {
-   "total": 74,
+   "total": 75,
    "days": {
     "20261212": 2,
     "20261213": 1,
     "20261214": 2,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-vd-port-chichijima-futami-tokyo": {
@@ -25565,9 +25581,10 @@
    }
   },
   "curated-vo-lc24-12-eeadcd3e": {
-   "total": 14,
+   "total": 15,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "curated-vo-lc24-13-c7705e78": {
@@ -25642,9 +25659,10 @@
    "days": {}
   },
   "curated-vo-tv-nbs-nagano-city": {
-   "total": 11,
+   "total": 13,
    "days": {
-    "20261213": 2
+    "20261213": 2,
+    "20261217": 2
    }
   },
   "fukuoka-kasen-162": {
@@ -25769,8 +25787,10 @@
    }
   },
   "curated-vo-lc24-27-213e3eed": {
-   "total": 6,
-   "days": {}
+   "total": 7,
+   "days": {
+    "20261217": 1
+   }
   },
   "jma-volcam-20401": {
    "total": 2,
@@ -25876,7 +25896,6 @@
   "curated-mable-sodeshi": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261216": 1
    }
   },
@@ -25925,8 +25944,10 @@
    "days": {}
   },
   "curated-vo-lc24-13-f0ccc0fa": {
-   "total": 8,
-   "days": {}
+   "total": 9,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-vo-lc24-26-4d666627": {
    "total": 1,
@@ -26168,10 +26189,11 @@
    }
   },
   "curated-r2-149da542": {
-   "total": 8,
+   "total": 10,
    "days": {
     "20261212": 2,
-    "20261213": 1
+    "20261213": 1,
+    "20261217": 2
    }
   },
   "curated-ra-lc24-02-064ea79d": {
@@ -26352,8 +26374,10 @@
    "days": {}
   },
   "curated-vo-lc24-07-ddffd938": {
-   "total": 3,
-   "days": {}
+   "total": 4,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-vo-lc24-12-97f89d1e": {
    "total": 7,
@@ -26378,8 +26402,10 @@
    "days": {}
   },
   "kawabou-100257037": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-100257484": {
    "total": 1,
@@ -26551,9 +26577,10 @@
    "days": {}
   },
   "mlit-ktr-road-c01840": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 1
    }
   },
   "mlit-ktr-road-c01843": {
@@ -26579,13 +26606,16 @@
    "days": {}
   },
   "curated-gutto-bypass": {
-   "total": 5,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-gutto-omotezao": {
-   "total": 9,
+   "total": 10,
    "days": {
-    "20261212": 2
+    "20261212": 2,
+    "20261217": 1
    }
   },
   "curated-lcdb-40d7896f": {
@@ -26732,8 +26762,10 @@
    "days": {}
   },
   "curated-temple-toyokawa-inari": {
-   "total": 3,
-   "days": {}
+   "total": 4,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-town-kita-hokutopia": {
    "total": 2,
@@ -26745,9 +26777,7 @@
   },
   "curated-vo-lc24-11-b1fce737": {
    "total": 17,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-vo-lc24-36-eec14e28": {
    "total": 3,
@@ -26774,8 +26804,10 @@
    "days": {}
   },
   "kawabou-223297010": {
-   "total": 9,
-   "days": {}
+   "total": 10,
+   "days": {
+    "20261217": 1
+   }
   },
   "mbc-ksn107": {
    "total": 2,
@@ -26784,7 +26816,6 @@
   "mlit-roadinfo-8112b00134": {
    "total": 18,
    "days": {
-    "20261210": 2,
     "20261214": 2
    }
   },
@@ -27019,9 +27050,10 @@
    "days": {}
   },
   "shizuoka-doboku-shimoda-04-ena": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "world-40017a2a": {
@@ -27043,7 +27075,6 @@
   "curated-lcdb-22ddcfe4": {
    "total": 13,
    "days": {
-    "20261210": 3,
     "20261213": 3
    }
   },
@@ -27164,9 +27195,7 @@
   },
   "curated-lcdb-253e66ac": {
    "total": 4,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-lcdb-c2cdce45": {
    "total": 1,
@@ -27219,8 +27248,10 @@
    "days": {}
   },
   "mlit-roadinfo-8115300225": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "mlit-roadinfo-8118400108": {
    "total": 2,
@@ -27385,11 +27416,11 @@
    }
   },
   "curated-lcdb-59b08c08": {
-   "total": 15,
+   "total": 16,
    "days": {
-    "20261210": 2,
     "20261211": 1,
-    "20261212": 3
+    "20261212": 3,
+    "20261217": 1
    }
   },
   "curated-lcdb-8411bdbb": {
@@ -27397,8 +27428,10 @@
    "days": {}
   },
   "curated-lcdb-b09e3085": {
-   "total": 3,
-   "days": {}
+   "total": 4,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-bdbe12bf": {
    "total": 7,
@@ -27478,7 +27511,6 @@
   "kawabou-221547012": {
    "total": 15,
    "days": {
-    "20261210": 1,
     "20261213": 1
    }
   },
@@ -27516,18 +27548,17 @@
   },
   "curated-rail-himeji-shinkansen": {
    "total": 7,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "curated-scenic-rishiri-motodomari-rishirizan": {
    "total": 3,
    "days": {}
   },
   "curated-scenic-rishiri-otadomarinuma": {
-   "total": 6,
+   "total": 7,
    "days": {
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 1
    }
   },
   "curated-season-gyokusenin-maru-garden": {
@@ -27723,8 +27754,10 @@
    "days": {}
   },
   "curated-muni-minamimaki-nobeyama": {
-   "total": 3,
-   "days": {}
+   "total": 4,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-muni-minamimaki-umijiri": {
    "total": 1,
@@ -27765,8 +27798,10 @@
    "days": {}
   },
   "curated-vo-lc24-22-d3f16280": {
-   "total": 1,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 2
+   }
   },
   "curated-vo-lc24-37-153b8f25": {
    "total": 1,
@@ -28189,14 +28224,14 @@
    "days": {}
   },
   "curated-vo-lc24-08-377b034f": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-vo-lc24-11-38d4bdd2": {
    "total": 8,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-vo-tv-aab-akita-airport": {
    "total": 1,
@@ -28208,9 +28243,7 @@
   },
   "kawabou-100257260": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-100513079": {
    "total": 1,
@@ -28409,7 +28442,6 @@
   "mlit-roadinfo-811820012b": {
    "total": 70,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261212": 3,
     "20261213": 2,
@@ -28447,9 +28479,10 @@
    }
   },
   "shizuoka-doboku-fuji-04-kodomonokuni": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "world-6cc43c79": {
@@ -28583,7 +28616,6 @@
   "mlit-roadinfo-811b600112": {
    "total": 41,
    "days": {
-    "20261210": 2,
     "20261212": 3,
     "20261213": 3,
     "20261215": 2
@@ -28721,9 +28753,7 @@
   },
   "mlit-roadinfo-811d50fe09": {
    "total": 9,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-82c00960": {
    "total": 2,
@@ -28774,11 +28804,11 @@
    "days": {}
   },
   "curated-lcdb-2b3e83c1": {
-   "total": 11,
+   "total": 12,
    "days": {
-    "20261210": 4,
     "20261213": 3,
-    "20261215": 2
+    "20261215": 2,
+    "20261217": 1
    }
   },
   "curated-lcdb-9b89a1c5": {
@@ -28850,9 +28880,10 @@
    "days": {}
   },
   "curated-vo-lc24-02-5e2e5eff": {
-   "total": 9,
+   "total": 10,
    "days": {
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 1
    }
   },
   "curated-vo-lc24-13-049f73a2": {
@@ -29420,9 +29451,7 @@
   },
   "curated-lcdb-3eede022": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-lcdb-cb569509": {
    "total": 3,
@@ -29506,9 +29535,7 @@
   },
   "kawabou-221013018": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-221033043": {
    "total": 1,
@@ -29538,9 +29565,7 @@
   },
   "curated-lake-sizenken-81-yunoko": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-lcdb-be43ce43": {
    "total": 2,
@@ -29586,7 +29611,6 @@
   "curated-still-ihighway-950511000140": {
    "total": 13,
    "days": {
-    "20261210": 1,
     "20261214": 2,
     "20261216": 1
    }
@@ -29614,10 +29638,11 @@
    "days": {}
   },
   "curated-tc-moiwa-ropeway-summit": {
-   "total": 13,
+   "total": 17,
    "days": {
     "20261215": 1,
-    "20261216": 3
+    "20261216": 3,
+    "20261217": 4
    }
   },
   "curated-town-hakodate-mihara3-ncv": {
@@ -29645,11 +29670,12 @@
    "days": {}
   },
   "curated-vo-tv-htb-sapporo-sta": {
-   "total": 21,
+   "total": 26,
    "days": {
     "20261214": 3,
     "20261215": 1,
-    "20261216": 4
+    "20261216": 4,
+    "20261217": 5
    }
   },
   "fukui-road-145": {
@@ -29902,9 +29928,9 @@
    }
   },
   "curated-still-ihighway-953515300180": {
-   "total": 22,
+   "total": 23,
    "days": {
-    "20261210": 1
+    "20261217": 1
    }
   },
   "curated-still-ihighway-953515300190": {
@@ -29924,8 +29950,10 @@
    "days": {}
   },
   "kawabou-100257063": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-100257076": {
    "total": 2,
@@ -29986,9 +30014,9 @@
    "days": {}
   },
   "muni-myoko-30": {
-   "total": 10,
+   "total": 11,
    "days": {
-    "20261210": 1
+    "20261217": 1
    }
   },
   "muni-myoko-59": {
@@ -30062,8 +30090,10 @@
    "days": {}
   },
   "curated-muni-ktv-gotemba": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-r2-6ca14c6a": {
    "total": 11,
@@ -30124,7 +30154,6 @@
   "hbc-otaruhd": {
    "total": 48,
    "days": {
-    "20261210": 2,
     "20261214": 1,
     "20261215": 2
    }
@@ -30217,9 +30246,9 @@
    "days": {}
   },
   "curated-lcdb-7ddb47df": {
-   "total": 5,
+   "total": 6,
    "days": {
-    "20261210": 1
+    "20261217": 1
    }
   },
   "curated-lcdb-871fa7db": {
@@ -30424,7 +30453,6 @@
   "kawabou-100513070": {
    "total": 10,
    "days": {
-    "20261210": 3,
     "20261211": 1,
     "20261214": 1
    }
@@ -30434,8 +30462,10 @@
    "days": {}
   },
   "kawabou-102305058": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-102561062": {
    "total": 1,
@@ -30491,9 +30521,7 @@
   },
   "kawabou-221538004": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-221539005": {
    "total": 1,
@@ -30521,9 +30549,7 @@
   },
   "mlit-ktr-road-nagano-080139": {
    "total": 14,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-82c00012": {
    "total": 3,
@@ -30548,8 +30574,10 @@
    "days": {}
   },
   "curated-lcdb-0db637be": {
-   "total": 12,
-   "days": {}
+   "total": 13,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-29d691c6": {
    "total": 2,
@@ -30598,8 +30626,10 @@
    "days": {}
   },
   "curated-vo-lc24-05-1c9ec6e2": {
-   "total": 3,
-   "days": {}
+   "total": 4,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-vo-lc24-09-415b6809": {
    "total": 2,
@@ -30648,7 +30678,6 @@
   "jma-volcam-11102": {
    "total": 5,
    "days": {
-    "20261210": 1,
     "20261216": 1
    }
   },
@@ -30890,15 +30919,17 @@
    "days": {}
   },
   "mlit-ktr-road-c01919": {
-   "total": 10,
+   "total": 11,
    "days": {
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 1
    }
   },
   "mlit-ktr-road-c01926": {
-   "total": 7,
+   "total": 8,
    "days": {
-    "20261211": 2
+    "20261211": 2,
+    "20261217": 1
    }
   },
   "curated-catv-cty-chusei-bypass": {
@@ -31030,10 +31061,11 @@
    "days": {}
   },
   "tochigi-road-040": {
-   "total": 5,
+   "total": 6,
    "days": {
     "20261213": 1,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 1
    }
   },
   "curated-lcdb-4aebfa0b": {
@@ -31068,9 +31100,7 @@
   },
   "curated-r2-72c8880d": {
    "total": 4,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-ra-lc24-46-b063a53d": {
    "total": 3,
@@ -31089,10 +31119,11 @@
    }
   },
   "hbc-asahikawahd": {
-   "total": 11,
+   "total": 13,
    "days": {
     "20261214": 1,
-    "20261216": 5
+    "20261216": 5,
+    "20261217": 2
    }
   },
   "kawabou-100513052": {
@@ -31130,7 +31161,6 @@
   "mlit-roadinfo-82c01378": {
    "total": 8,
    "days": {
-    "20261210": 1,
     "20261212": 2
    }
   },
@@ -31157,9 +31187,10 @@
    "days": {}
   },
   "curated-lcdb-362c8171": {
-   "total": 7,
+   "total": 8,
    "days": {
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "curated-lcdb-7805050b": {
@@ -31195,19 +31226,20 @@
    "days": {}
   },
   "curated-rail-sapporo-shiden-chuokuyakusho": {
-   "total": 13,
+   "total": 16,
    "days": {
-    "20261210": 1,
     "20261215": 1,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 3
    }
   },
   "curated-rail-sapporo-shiden-minami1": {
-   "total": 12,
+   "total": 18,
    "days": {
     "20261212": 1,
     "20261215": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 6
    }
   },
   "curated-rito-shikinejima-nobushi-port": {
@@ -31262,7 +31294,6 @@
   "curated-still-ihighway-951511100240": {
    "total": 5,
    "days": {
-    "20261210": 1,
     "20261211": 1
    }
   },
@@ -31276,9 +31307,7 @@
   },
   "curated-still-muni-kuzumaki-12": {
    "total": 4,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-muni-shirakawacho-oga": {
    "total": 1,
@@ -31308,9 +31337,10 @@
    "days": {}
   },
   "curated-temple-honjoji-oshu": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261213": 1
+    "20261213": 1,
+    "20261217": 1
    }
   },
   "curated-temple-reitoji-oshu": {
@@ -31318,8 +31348,10 @@
    "days": {}
   },
   "curated-transport-airport-hanamaki-official": {
-   "total": 4,
-   "days": {}
+   "total": 5,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-vd-tptc-chubo-3": {
    "total": 1,
@@ -31375,10 +31407,11 @@
    "days": {}
   },
   "curated-vo-tv-ktk-kenrokuen": {
-   "total": 22,
+   "total": 23,
    "days": {
     "20261212": 1,
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "fukuoka-kasen-018": {
@@ -31489,7 +31522,6 @@
   "kawabou-221023049": {
    "total": 4,
    "days": {
-    "20261210": 1,
     "20261214": 2
    }
   },
@@ -31509,9 +31541,10 @@
    }
   },
   "kawabou-221063097": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261212": 1
+    "20261212": 1,
+    "20261217": 1
    }
   },
   "kawabou-221527004": {
@@ -31587,8 +31620,10 @@
    "days": {}
   },
   "mlit-roadinfo-811d40fe51": {
-   "total": 10,
-   "days": {}
+   "total": 11,
+   "days": {
+    "20261217": 1
+   }
   },
   "mlit-roadinfo-811d50fe04": {
    "total": 4,
@@ -31601,7 +31636,6 @@
   "mlit-roadinfo-82c00089": {
    "total": 27,
    "days": {
-    "20261210": 2,
     "20261211": 3,
     "20261212": 1,
     "20261214": 1,
@@ -31621,7 +31655,6 @@
   "mlit-roadinfo-82c00967": {
    "total": 10,
    "days": {
-    "20261210": 1,
     "20261212": 1
    }
   },
@@ -31658,8 +31691,10 @@
    "days": {}
   },
   "shizukawa-coast-fuji-hara": {
-   "total": 4,
-   "days": {}
+   "total": 5,
+   "days": {
+    "20261217": 1
+   }
   },
   "toyama-road-236": {
    "total": 1,
@@ -31700,7 +31735,6 @@
   "curated-lcdb-00cd5a29": {
    "total": 8,
    "days": {
-    "20261210": 1,
     "20261214": 2,
     "20261215": 1
    }
@@ -31726,10 +31760,11 @@
    "days": {}
   },
   "curated-lcdb-e4c3c70a": {
-   "total": 6,
+   "total": 7,
    "days": {
     "20261215": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-link-lcdb-15d2a080": {
@@ -31775,8 +31810,10 @@
    "days": {}
   },
   "curated-still-muni-shimizucho-kawasemi": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-muni-takizawa-koiwai": {
    "total": 1,
@@ -31904,8 +31941,10 @@
    "days": {}
   },
   "kawabou-221023054": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-221023055": {
    "total": 2,
@@ -31971,9 +32010,7 @@
   },
   "kawabou-222835011": {
    "total": 3,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "kawabou-223337014": {
    "total": 2,
@@ -32021,9 +32058,7 @@
   },
   "mlit-roadinfo-82c01926": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-82c05378": {
    "total": 6,
@@ -32114,8 +32149,10 @@
    "days": {}
   },
   "curated-still-golf-hatsuho-cc": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-ihighway-950511000060": {
    "total": 7,
@@ -32126,9 +32163,10 @@
    }
   },
   "curated-still-ihighway-950511000170": {
-   "total": 8,
+   "total": 9,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "curated-still-ihighway-954525401005": {
@@ -32136,15 +32174,15 @@
    "days": {}
   },
   "curated-still-lcdb-3034fe65": {
-   "total": 5,
+   "total": 8,
    "days": {
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 3
    }
   },
   "curated-still-lcdb-43ce395c": {
    "total": 5,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261214": 1
    }
@@ -32259,9 +32297,10 @@
    }
   },
   "kawabou-220737222": {
-   "total": 6,
+   "total": 8,
    "days": {
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 2
    }
   },
   "kawabou-221527005": {
@@ -32388,13 +32427,13 @@
    "days": {}
   },
   "curated-lcdb-1c21513d": {
-   "total": 11,
+   "total": 12,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261212": 1,
     "20261214": 1,
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "curated-lcdb-24a207c7": {
@@ -32430,9 +32469,10 @@
    "days": {}
   },
   "curated-still-lcdb-e3c1539b": {
-   "total": 2,
+   "total": 4,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 2
    }
   },
   "curated-still-mountain-urabandai-hibarako": {
@@ -32466,11 +32506,12 @@
    "days": {}
   },
   "curated-wild-kitahiroshima-livehokkaido-fox": {
-   "total": 5,
+   "total": 6,
    "days": {
     "20261213": 1,
     "20261215": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-wild-shiretoko-forestnotes-360": {
@@ -32543,8 +32584,10 @@
    "days": {}
   },
   "niigata-road-camera-091": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "niigata-road-inakura": {
    "total": 1,
@@ -32555,14 +32598,17 @@
    "days": {}
   },
   "niigata-road-noda": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-fukashima-kaikyo": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-lcdb-535daa43": {
    "total": 2,
@@ -32589,8 +32635,10 @@
    }
   },
   "curated-still-lcdb-10e84f30": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-lcdb-1ef7c09b": {
    "total": 1,
@@ -32609,15 +32657,15 @@
    "days": {}
   },
   "curated-still-lcdb-db302322": {
-   "total": 50,
+   "total": 54,
    "days": {
-    "20261210": 4,
     "20261211": 3,
     "20261212": 3,
     "20261213": 2,
     "20261214": 5,
     "20261215": 6,
-    "20261216": 4
+    "20261216": 4,
+    "20261217": 4
    }
   },
   "curated-still-lcdb-ffcafe7c": {
@@ -32662,8 +32710,10 @@
    }
   },
   "kawabou-101281055": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-102561112": {
    "total": 3,
@@ -32730,8 +32780,10 @@
    "days": {}
   },
   "mlit-roadinfo-82c00635": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "mlit-roadinfo-82c02036": {
    "total": 1,
@@ -32781,9 +32833,7 @@
   },
   "curated-still-lcdb-e3ffc5a3": {
    "total": 10,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-muni-nagawa-wadajuku-honjin": {
    "total": 2,
@@ -33222,9 +33272,7 @@
   },
   "world-f7a1c816": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "world-f84a775d": {
    "total": 2,
@@ -33610,10 +33658,10 @@
    "days": {}
   },
   "mlit-roadinfo-82c01041": {
-   "total": 16,
+   "total": 17,
    "days": {
-    "20261210": 7,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "tokyo-suibo-067": {
@@ -33649,8 +33697,10 @@
    }
   },
   "curated-scenic-aki-iokido-cave": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-ihighway-01002": {
    "total": 2,
@@ -33662,9 +33712,7 @@
   },
   "curated-still-ihighway-951511100070": {
    "total": 14,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-kaiho-kobe-no2-ss": {
    "total": 1,
@@ -33677,7 +33725,6 @@
   "curated-still-lcdb-f83c08f1": {
    "total": 4,
    "days": {
-    "20261210": 1,
     "20261216": 2
    }
   },
@@ -34333,8 +34380,10 @@
    }
   },
   "curated-still-ihighway-950511000190": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-ihighway-951511100230": {
    "total": 3,
@@ -34353,7 +34402,6 @@
   "curated-still-lcdb-2446c777": {
    "total": 16,
    "days": {
-    "20261210": 1,
     "20261216": 1
    }
   },
@@ -34522,8 +34570,10 @@
    "days": {}
   },
   "kawabou-121827023": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-220737043": {
    "total": 1,
@@ -34562,8 +34612,10 @@
    "days": {}
   },
   "kawabou-222067001": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-222067002": {
    "total": 1,
@@ -34700,8 +34752,10 @@
    "days": {}
   },
   "curated-catv-jcv-joetsu-98": {
-   "total": 6,
-   "days": {}
+   "total": 7,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-catv-tvm-minehara-r153": {
    "total": 2,
@@ -34716,10 +34770,10 @@
    "days": {}
   },
   "curated-lcdb-2053daa5": {
-   "total": 4,
+   "total": 5,
    "days": {
-    "20261210": 1,
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "curated-lcdb-3b3b3225": {
@@ -34738,9 +34792,9 @@
    "days": {}
   },
   "curated-mountain-iwashiro-adatarayama": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261210": 1
+    "20261217": 1
    }
   },
   "curated-muni-maniwa-bitchugawa-kurihara": {
@@ -34775,8 +34829,10 @@
    }
   },
   "curated-ra-lc24-06-6eeb6a30": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-dam-naramata": {
    "total": 3,
@@ -34815,8 +34871,10 @@
    "days": {}
   },
   "curated-still-ihighway-953515300200": {
-   "total": 5,
-   "days": {}
+   "total": 10,
+   "days": {
+    "20261217": 5
+   }
   },
   "curated-still-ihighway-953515300210": {
    "total": 4,
@@ -34837,14 +34895,17 @@
    }
   },
   "curated-still-lcdb-09cdeea5": {
-   "total": 3,
-   "days": {}
+   "total": 5,
+   "days": {
+    "20261217": 2
+   }
   },
   "curated-still-lcdb-1846e3e1": {
-   "total": 4,
+   "total": 5,
    "days": {
     "20261211": 1,
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "curated-still-lcdb-3138fd58": {
@@ -34868,8 +34929,10 @@
    "days": {}
   },
   "curated-still-lcdb-4db799f4": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-lcdb-51644574": {
    "total": 1,
@@ -34894,7 +34957,6 @@
   "curated-still-lcdb-5dfbc398": {
    "total": 12,
    "days": {
-    "20261210": 3,
     "20261211": 2
    }
   },
@@ -34924,8 +34986,10 @@
    "days": {}
   },
   "curated-still-lcdb-c97c71c5": {
-   "total": 1,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 2
+   }
   },
   "curated-still-lcdb-cfe4b70e": {
    "total": 1,
@@ -34962,9 +35026,10 @@
    "days": {}
   },
   "curated-still-ropeway-yuzawa-nunoba": {
-   "total": 5,
+   "total": 8,
    "days": {
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 3
    }
   },
   "curated-still-scenic-yumeminato-tower-wni": {
@@ -35000,9 +35065,7 @@
   },
   "curated-vo-lc24-06-19383c9d": {
    "total": 5,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-vo-lc24-15-35030fb4": {
    "total": 3,
@@ -35040,9 +35103,7 @@
   },
   "jma-volcam-11202": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-100257003": {
    "total": 2,
@@ -35076,9 +35137,7 @@
   },
   "kawabou-100257253": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-100257254": {
    "total": 2,
@@ -35203,8 +35262,10 @@
    "days": {}
   },
   "kawabou-105121199": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-105121217": {
    "total": 1,
@@ -35215,8 +35276,10 @@
    "days": {}
   },
   "kawabou-105121287": {
-   "total": 4,
-   "days": {}
+   "total": 7,
+   "days": {
+    "20261217": 3
+   }
   },
   "kawabou-105121290": {
    "total": 3,
@@ -35232,9 +35295,7 @@
   },
   "kawabou-107170008": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-107170017": {
    "total": 1,
@@ -35483,8 +35544,10 @@
    "days": {}
   },
   "mlit-ktr-road-nagano-080196": {
-   "total": 16,
-   "days": {}
+   "total": 17,
+   "days": {
+    "20261217": 1
+   }
   },
   "mlit-ktr-road-nagano-214141": {
    "total": 2,
@@ -35493,14 +35556,12 @@
   "mlit-roadinfo-82c00465": {
    "total": 4,
    "days": {
-    "20261210": 1,
     "20261212": 1
    }
   },
   "mlit-roadinfo-82c00474": {
    "total": 5,
    "days": {
-    "20261210": 1,
     "20261211": 1
    }
   },
@@ -35566,9 +35627,7 @@
   },
   "mlit-roadinfo-82c01664": {
    "total": 4,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-82c01913": {
    "total": 1,
@@ -35631,8 +35690,10 @@
    "days": {}
   },
   "muni-gujo-01-1": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "muni-myoko-29": {
    "total": 1,
@@ -35652,19 +35713,21 @@
    }
   },
   "nagano-road-ueda-002": {
-   "total": 30,
+   "total": 32,
    "days": {
-    "20261210": 1,
     "20261212": 1,
     "20261213": 1,
     "20261214": 4,
     "20261215": 4,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 2
    }
   },
   "nagano-road-ueda-005": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "niigata-road-asouda": {
    "total": 1,
@@ -35736,8 +35799,10 @@
    "days": {}
   },
   "curated-catv-ncv-niigata-camera073": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-catv-tonotv-kazenooka": {
    "total": 1,
@@ -35773,9 +35838,7 @@
   },
   "curated-lcdb-4690c741": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-lcdb-da5eb0fe": {
    "total": 2,
@@ -35830,9 +35893,7 @@
   },
   "curated-rail-sanyo-yumesaki": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-river-kinokawa-city-marusu": {
    "total": 1,
@@ -35848,15 +35909,11 @@
   },
   "curated-scenic-maibara-ibuki-5gome": {
    "total": 8,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-scenic-springs-hiyoshi": {
    "total": 8,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-season-fujireien-ireito": {
    "total": 1,
@@ -35903,7 +35960,6 @@
   "curated-still-lcdb-09c1073b": {
    "total": 5,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
@@ -35944,10 +36000,11 @@
    "days": {}
   },
   "curated-still-lcdb-d6b29958": {
-   "total": 4,
+   "total": 5,
    "days": {
     "20261211": 1,
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "curated-still-lcdb-d7e843c2": {
@@ -36007,8 +36064,10 @@
    "days": {}
   },
   "curated-street-yunokami-onsen-sta": {
-   "total": 5,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-tc-koyasan-sainanin-garden": {
    "total": 1,
@@ -36025,7 +36084,6 @@
   "curated-unkai-kameoka-kiri-terrace": {
    "total": 9,
    "days": {
-    "20261210": 2,
     "20261212": 1
    }
   },
@@ -36340,7 +36398,6 @@
   "kawabou-221545005": {
    "total": 17,
    "days": {
-    "20261210": 2,
     "20261212": 2,
     "20261214": 1,
     "20261216": 1
@@ -36349,7 +36406,6 @@
   "kawabou-221545006": {
    "total": 12,
    "days": {
-    "20261210": 1,
     "20261212": 2,
     "20261214": 1
    }
@@ -36459,7 +36515,6 @@
   "mlit-roadinfo-82c00976": {
    "total": 6,
    "days": {
-    "20261210": 1,
     "20261215": 1
    }
   },
@@ -36472,8 +36527,10 @@
    "days": {}
   },
   "mlit-roadinfo-82c01649": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "mlit-roadinfo-82c03191": {
    "total": 1,
@@ -36512,9 +36569,10 @@
    "days": {}
   },
   "nagano-road-oomachi-008": {
-   "total": 4,
+   "total": 5,
    "days": {
-    "20261213": 1
+    "20261213": 1,
+    "20261217": 1
    }
   },
   "niigata-road-daisyou": {
@@ -36532,9 +36590,10 @@
    "days": {}
   },
   "shimane-road-1006": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "shimane-road-1009": {
@@ -36572,9 +36631,10 @@
    "days": {}
   },
   "yamaguchi-kasen-033": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "aichi-kasen-100101": {
@@ -36594,10 +36654,11 @@
    "days": {}
   },
   "curated-cm-s-5c97ff2d": {
-   "total": 7,
+   "total": 9,
    "days": {
     "20261213": 1,
-    "20261214": 2
+    "20261214": 2,
+    "20261217": 2
    }
   },
   "curated-ebc-ainan": {
@@ -36609,11 +36670,12 @@
    "days": {}
   },
   "curated-lcdb-345ccba5": {
-   "total": 6,
+   "total": 7,
    "days": {
     "20261211": 1,
     "20261212": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-lcdb-8f059fa7": {
@@ -36683,9 +36745,10 @@
    }
   },
   "curated-still-lcdb-478fdb3d": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-still-lcdb-50242d18": {
@@ -36693,8 +36756,10 @@
    "days": {}
   },
   "curated-still-lcdb-5ef63517": {
-   "total": 5,
-   "days": {}
+   "total": 6,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-lcdb-62dcc4a2": {
    "total": 1,
@@ -36898,9 +36963,7 @@
   },
   "kawabou-105121168": {
    "total": 8,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-105121197": {
    "total": 2,
@@ -36986,14 +37049,11 @@
   },
   "kawabou-221037008": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-221044016": {
    "total": 23,
    "days": {
-    "20261210": 2,
     "20261211": 3,
     "20261212": 4
    }
@@ -37224,10 +37284,11 @@
    "days": {}
   },
   "curated-catv-jcv-joetsu-81": {
-   "total": 5,
+   "total": 8,
    "days": {
     "20261215": 1,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 3
    }
   },
   "curated-catv-ncv-yonezawa-camera011": {
@@ -37241,9 +37302,10 @@
    }
   },
   "curated-cm-s-2f5d67cf": {
-   "total": 4,
+   "total": 5,
    "days": {
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "curated-cm-s-d0264bdd": {
@@ -37259,11 +37321,11 @@
    "days": {}
   },
   "curated-cm-w-4f2911cb": {
-   "total": 6,
+   "total": 8,
    "days": {
-    "20261210": 1,
     "20261213": 2,
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 2
    }
   },
   "curated-cm-y-9c26f8a1": {
@@ -37296,9 +37358,7 @@
   },
   "curated-nkt-kurayoshi-utsubuki": {
    "total": 5,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "curated-ra-lc24-06-4e2228b5": {
    "total": 3,
@@ -37321,9 +37381,10 @@
    "days": {}
   },
   "curated-still-ihighway-953515300240": {
-   "total": 4,
+   "total": 5,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-still-ihighway-953515300250": {
@@ -37357,8 +37418,10 @@
    "days": {}
   },
   "curated-still-lcdb-b44dc54d": {
-   "total": 8,
-   "days": {}
+   "total": 9,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-lcdb-b70d3d31": {
    "total": 4,
@@ -37372,8 +37435,10 @@
    "days": {}
   },
   "curated-still-lcdb-d863b3c4": {
-   "total": 1,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 2
+   }
   },
   "curated-still-river-hojogawa-housuiro-3": {
    "total": 1,
@@ -37411,8 +37476,10 @@
    "days": {}
   },
   "curated-vo-lc24-06-47724944": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "hiroshima-road-134": {
    "total": 3,
@@ -37476,9 +37543,7 @@
   },
   "kawabou-10401215001": {
    "total": 3,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "kawabou-105121098": {
    "total": 1,
@@ -37548,9 +37613,7 @@
   },
   "kawabou-122298008": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-122298009": {
    "total": 1,
@@ -37602,9 +37665,7 @@
   },
   "kawabou-221545004": {
    "total": 8,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-221545008": {
    "total": 2,
@@ -37628,15 +37689,11 @@
   },
   "kawabou-222298001": {
    "total": 3,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "kawabou-222298002": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222298010": {
    "total": 1,
@@ -37727,8 +37784,10 @@
    }
   },
   "tochigi-road-048": {
-   "total": 3,
-   "days": {}
+   "total": 4,
+   "days": {
+    "20261217": 1
+   }
   },
   "world-13386de1": {
    "total": 2,
@@ -37823,9 +37882,10 @@
    "days": {}
   },
   "curated-still-lcdb-ddc60621": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 1
    }
   },
   "curated-still-muni-nagawa-nagakubo": {
@@ -37997,7 +38057,6 @@
   "mlit-ktr-road-c01910": {
    "total": 7,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261216": 1
    }
@@ -38049,10 +38108,11 @@
    "days": {}
   },
   "nagano-road-saku-008": {
-   "total": 7,
+   "total": 8,
    "days": {
     "20261214": 1,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "nagano-road-ueda-003": {
@@ -38216,11 +38276,12 @@
    "days": {}
   },
   "curated-still-takayama-91580020": {
-   "total": 12,
+   "total": 13,
    "days": {
     "20261211": 1,
     "20261212": 1,
-    "20261213": 1
+    "20261213": 1,
+    "20261217": 1
    }
   },
   "curated-town-maniwa-hiruzen-shinkokyoku": {
@@ -38247,11 +38308,11 @@
    }
   },
   "iwate-road-014002": {
-   "total": 7,
+   "total": 8,
    "days": {
-    "20261210": 3,
     "20261211": 1,
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "kawabou-100257370": {
@@ -38370,9 +38431,7 @@
   },
   "mlit-roadinfo-82c02659": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-82c03107": {
    "total": 1,
@@ -38411,9 +38470,10 @@
    "days": {}
   },
   "curated-still-fukushima-road-2831": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261212": 1
+    "20261212": 1,
+    "20261217": 1
    }
   },
   "curated-still-fukushima-road-2962": {
@@ -38631,7 +38691,6 @@
   "curated-still-lcdb-318a8765": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261215": 1
    }
   },
@@ -38640,9 +38699,10 @@
    "days": {}
   },
   "curated-still-lcdb-6b9848c2": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "curated-still-lcdb-7e6bb411": {
@@ -38711,9 +38771,7 @@
   },
   "mlit-qsr-yt-ucxfm2y5glvqlyxjqoravyg": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-89c00260": {
    "total": 1,
@@ -38737,20 +38795,19 @@
   },
   "curated-cm-w-13795511": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-muni-ktv-fuji-south": {
    "total": 1,
    "days": {}
   },
   "curated-muni-takayama-yamada-bokujo": {
-   "total": 9,
+   "total": 10,
    "days": {
     "20261214": 5,
     "20261215": 1,
-    "20261216": 2
+    "20261216": 2,
+    "20261217": 1
    }
   },
   "curated-still-ihighway-02014": {
@@ -39020,14 +39077,17 @@
    }
   },
   "curated-muni-minamimaki-kaitaku-kinenhi": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-muni-takayama-takai-bridge": {
-   "total": 4,
+   "total": 5,
    "days": {
     "20261213": 1,
-    "20261214": 2
+    "20261214": 2,
+    "20261217": 1
    }
   },
   "curated-r2-12d144a1": {
@@ -39035,9 +39095,10 @@
    "days": {}
   },
   "curated-r2-dda4b4ea": {
-   "total": 3,
+   "total": 5,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 2
    }
   },
   "curated-ra-lc24-03-202b7042": {
@@ -39103,8 +39164,10 @@
    "days": {}
   },
   "curated-still-lcdb-5ef7f228": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-lcdb-8d73967e": {
    "total": 2,
@@ -39145,7 +39208,6 @@
   "curated-still-muni-nagawa-wadajuku-station": {
    "total": 7,
    "days": {
-    "20261210": 1,
     "20261213": 1,
     "20261215": 1
    }
@@ -39159,9 +39221,10 @@
    "days": {}
   },
   "curated-still-road-tottori-yukinavi-112": {
-   "total": 2,
+   "total": 5,
    "days": {
-    "20261212": 1
+    "20261212": 1,
+    "20261217": 3
    }
   },
   "curated-still-road-tottori-yukinavi-113": {
@@ -39171,7 +39234,6 @@
   "curated-still-road-tottori-yukinavi-150": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261212": 1
    }
   },
@@ -39228,7 +39290,6 @@
   "fukui-road-585": {
    "total": 4,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
@@ -39242,9 +39303,7 @@
   },
   "gifu-road-3006": {
    "total": 4,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "hiroshima-road-100": {
    "total": 4,
@@ -39261,8 +39320,10 @@
    "days": {}
   },
   "hiroshima-road-74": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "iwate-road-001221": {
    "total": 5,
@@ -39340,14 +39401,11 @@
   },
   "kawabou-101281046": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-101281047": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261213": 1
    }
   },
@@ -39406,9 +39464,10 @@
    "days": {}
   },
   "kawabou-105121004": {
-   "total": 2,
+   "total": 4,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 2
    }
   },
   "kawabou-105121115": {
@@ -39546,8 +39605,10 @@
    "days": {}
   },
   "mlit-roadinfo-8115300110": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "mlit-roadinfo-8293013b": {
    "total": 1,
@@ -39579,7 +39640,6 @@
   "mlit-roadinfo-82c03165": {
    "total": 5,
    "days": {
-    "20261210": 1,
     "20261213": 1,
     "20261215": 2
    }
@@ -39587,7 +39647,6 @@
   "mlit-roadinfo-82c05091": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261211": 1
    }
   },
@@ -39619,10 +39678,10 @@
    }
   },
   "nagano-road-ueda-006": {
-   "total": 7,
+   "total": 10,
    "days": {
-    "20261210": 1,
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 3
    }
   },
   "niigata-road-maruta": {
@@ -39634,8 +39693,10 @@
    "days": {}
   },
   "niigata-road-uwaseki": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "shimane-road-0124": {
    "total": 1,
@@ -40175,9 +40236,7 @@
   },
   "gifu-road-3001": {
    "total": 6,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "gifu-road-3004": {
    "total": 1,
@@ -40333,10 +40392,11 @@
    }
   },
   "curated-catv-jcv-joetsu-102": {
-   "total": 9,
+   "total": 12,
    "days": {
     "20261215": 1,
-    "20261216": 6
+    "20261216": 6,
+    "20261217": 3
    }
   },
   "curated-cm-w-08ee3e64": {
@@ -40349,9 +40409,7 @@
   },
   "curated-link-other-zaza-city-wide": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-muni-hita-higashiarita-jhs": {
    "total": 1,
@@ -40378,9 +40436,10 @@
    "days": {}
   },
   "curated-still-lcdb-d8d13c81": {
-   "total": 3,
+   "total": 6,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 3
    }
   },
   "curated-still-other-haboro-yakuba": {
@@ -40417,7 +40476,6 @@
   "curated-wn-y-1379e26d": {
    "total": 5,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
@@ -40428,7 +40486,6 @@
   "fukui-road-586": {
    "total": 4,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261214": 1
    }
@@ -40512,8 +40569,10 @@
    "days": {}
   },
   "kawabou-120736221": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "kawabou-120736258": {
    "total": 1,
@@ -40641,9 +40700,7 @@
   },
   "mlit-roadinfo-82c02286": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "tochigi-road-043": {
    "total": 1,
@@ -40770,7 +40827,6 @@
   "iwate-road-014004": {
    "total": 5,
    "days": {
-    "20261210": 1,
     "20261211": 1
    }
   },
@@ -40872,17 +40928,20 @@
    }
   },
   "curated-still-lcdb-a6723338": {
-   "total": 2,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-still-muni-itoigawa-nihonkai": {
    "total": 1,
    "days": {}
   },
   "curated-vo-lc24-06-178edab6": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "curated-wn-y-312dbe6e": {
@@ -40906,9 +40965,7 @@
   },
   "iwate-road-004002": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "iwate-road-006001": {
    "total": 1,
@@ -40916,9 +40973,7 @@
   },
   "iwate-road-007001": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-100513036": {
    "total": 1,
@@ -40993,15 +41048,11 @@
   },
   "miyagi-road-hokubu-nabe": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-82c02457": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-86c00465": {
    "total": 1,
@@ -41036,10 +41087,11 @@
    "days": {}
   },
   "curated-cm-y-874ad8de": {
-   "total": 4,
+   "total": 5,
    "days": {
     "20261214": 2,
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "curated-fct-fukushima-airport": {
@@ -41063,8 +41115,10 @@
    "days": {}
   },
   "curated-lcdb-d0a0e0a9": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-marina-fukuoka-yacht-harbor-1": {
    "total": 2,
@@ -41118,9 +41172,7 @@
   },
   "curated-still-scenic-nagahama-bio-biwako": {
    "total": 3,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-yokohama-546693": {
    "total": 1,
@@ -41143,8 +41195,10 @@
    "days": {}
   },
   "curated-wn-s-bb19cc22": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-wn-y-17b751ad": {
    "total": 1,
@@ -41160,8 +41214,10 @@
    }
   },
   "curated-wn-y-352ff5af": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-wn-y-3bc61c3f": {
    "total": 13,
@@ -41541,9 +41597,9 @@
    "days": {}
   },
   "niigata-road-tsunan": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261210": 2
+    "20261217": 1
    }
   },
   "shimane-road-0315": {
@@ -41681,8 +41737,10 @@
    }
   },
   "curated-wn-y-9c9bb746": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "gifu-road-7011": {
    "total": 1,
@@ -41903,8 +41961,10 @@
    "days": {}
   },
   "curated-cm-w-4395ce54": {
-   "total": 1,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 2
+   }
   },
   "curated-lcdb-d56ee35a": {
    "total": 1,
@@ -41961,8 +42021,10 @@
    "days": {}
   },
   "curated-wn-y-267627ae": {
-   "total": 1,
-   "days": {}
+   "total": 2,
+   "days": {
+    "20261217": 1
+   }
   },
   "curated-wn-y-4d1a103d": {
    "total": 2,
@@ -42035,9 +42097,10 @@
    "days": {}
   },
   "kawabou-221535052": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "kawabou-221781005": {
@@ -42073,10 +42136,11 @@
    "days": {}
   },
   "mlit-roadinfo-8110201004": {
-   "total": 3,
+   "total": 4,
    "days": {
     "20261214": 1,
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "mlit-roadinfo-82c00026": {
@@ -42096,9 +42160,10 @@
    "days": {}
   },
   "niigata-road-nishinoura": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "saga-road-ki-018": {
@@ -42144,7 +42209,6 @@
   "curated-cm-s-08e4d7e7": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261211": 1
    }
   },
@@ -42177,14 +42241,17 @@
    "days": {}
   },
   "curated-still-fukushima-road-0001": {
-   "total": 2,
+   "total": 5,
    "days": {
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 3
    }
   },
   "curated-still-lcdb-59a394dd": {
-   "total": 1,
-   "days": {}
+   "total": 3,
+   "days": {
+    "20261217": 2
+   }
   },
   "curated-still-lcdb-8281a94e": {
    "total": 1,
@@ -42351,16 +42418,15 @@
    "days": {}
   },
   "mlit-roadinfo-8115200103": {
-   "total": 2,
+   "total": 5,
    "days": {
-    "20261212": 1
+    "20261212": 1,
+    "20261217": 3
    }
   },
   "mlit-roadinfo-82c00357": {
    "total": 2,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-87c01352": {
    "total": 1,
@@ -42372,615 +42438,444 @@
   },
   "curated-lcdb-42c18363": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-lcdb-70779ab8": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-lcdb-b324110b": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-mable-higashiagenogi": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261214": 1,
     "20261215": 1
    }
   },
   "curated-ra-lc24-04-36417c40": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-ihighway-951511100160": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-ihighway-954525500100": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-lcdb-a5c7d542": {
    "total": 2,
    "days": {
-    "20261210": 1,
     "20261216": 1
    }
   },
   "curated-still-muni-kuzumaki-03": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-muni-kuzumaki-08": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-river-hojogawa-housuiro-5": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-river-tottori-kasen-027": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-river-tottori-kasen-081": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-river-tottori-kasen-095": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-river-tottori-kasen-108": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-river-tottori-kasen-109": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-river-tottori-kasen-112": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-road-tottori-yukinavi-026": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-road-tottori-yukinavi-151": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-road-tottori-yukinavi-199": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-road-tottori-yukinavi-203": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-road-tottori-yukinavi-216": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-still-road-tottori-yukinavi-217": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-tuf-fukushima-mix": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-vo-solar-magara-goka": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-wn-s-1e3e3d6b": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261212": 1,
     "20261215": 1
    }
   },
   "curated-wn-s-2542f9c0": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-wn-w-a645a812": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-wn-y-312bc15e": {
-   "total": 9,
+   "total": 12,
    "days": {
-    "20261210": 1,
     "20261212": 2,
     "20261214": 3,
     "20261215": 2,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 3
    }
   },
   "curated-wn-y-7c161421": {
    "total": 2,
    "days": {
-    "20261210": 1,
     "20261216": 1
    }
   },
   "curated-wn-y-ca49d18e": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-wn-y-f1ac5ec2": {
-   "total": 1,
+   "total": 2,
    "days": {
-    "20261210": 1
+    "20261217": 1
    }
   },
   "curated-wn-y-f4753d55": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261210": 1,
-    "20261211": 2
+    "20261211": 2,
+    "20261217": 1
    }
   },
   "gifu-road-3009": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "ishikawa-road-13": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "iwate-road-011006": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "iwate-road-012004": {
-   "total": 3,
+   "total": 4,
    "days": {
-    "20261210": 2,
-    "20261212": 1
+    "20261212": 1,
+    "20261217": 1
    }
   },
   "iwate-road-012006": {
    "total": 4,
    "days": {
-    "20261210": 1,
     "20261211": 3
    }
   },
   "iwate-road-014003": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261210": 1,
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "kawabou-100257368": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261211": 1,
     "20261213": 1
    }
   },
   "kawabou-101025046": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-101281007": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-101793050": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-102561114": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-105121017": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-111009049": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-111265017": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-121054217": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-121063275": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-121280141": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-121831047": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-122551011": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-221023052": {
    "total": 2,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
   "kawabou-221034033": {
    "total": 2,
    "days": {
-    "20261210": 1,
     "20261213": 1
    }
   },
   "kawabou-221037002": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-221037003": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-221063016": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-221827020": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222298006": {
    "total": 2,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "kawabou-222298007": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222298012": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222303015": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222303038": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222303039": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222835004": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-222835020": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "kawabou-311009042": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "miyagi-kasen-18": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "miyagi-kasen-20": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-hrr-road-761339": {
    "total": 2,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "mlit-roadinfo-8115200104": {
-   "total": 1,
+   "total": 2,
    "days": {
-    "20261210": 1
+    "20261217": 1
    }
   },
   "mlit-roadinfo-82c00362": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261211": 2
    }
   },
   "mlit-roadinfo-82c00619": {
    "total": 2,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
   "mlit-roadinfo-82c01236": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-82c02983": {
    "total": 4,
    "days": {
-    "20261210": 1,
     "20261211": 3
    }
   },
   "mlit-roadinfo-82c03442": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-82c03758": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-87c01927": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-87c02176": {
    "total": 3,
    "days": {
-    "20261210": 1,
     "20261212": 1,
     "20261215": 1
    }
   },
   "mlit-roadinfo-87c02189": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-87c02423": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-87c03225": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "mlit-roadinfo-87c03329": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "niigata-road-imo2": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "shimane-road-0105": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "shimane-road-0112": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "shimane-road-0115": {
    "total": 2,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "shimane-road-0116": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "shimane-road-0118": {
    "total": 2,
    "days": {
-    "20261210": 1,
     "20261214": 1
    }
   },
   "shimane-road-0501": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "shimane-suibo-8193-90-1": {
    "total": 7,
-   "days": {
-    "20261210": 7
-   }
+   "days": {}
   },
   "shimane-suibo-8193-90-68": {
    "total": 2,
-   "days": {
-    "20261210": 2
-   }
+   "days": {}
   },
   "shizukawa-coast-suruga-fujimorigawa": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "shizukawa-coast-suruga-tajirikita": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "world-77df7f2c": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "world-ba343c81": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "world-c4a07dd6": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "world-d387e3bc": {
    "total": 1,
-   "days": {
-    "20261210": 1
-   }
+   "days": {}
   },
   "curated-lcdb-6b1e8c26": {
    "total": 1,
@@ -42989,10 +42884,11 @@
    }
   },
   "curated-lcdb-9f39e5f4": {
-   "total": 6,
+   "total": 9,
    "days": {
     "20261211": 1,
-    "20261216": 5
+    "20261216": 5,
+    "20261217": 3
    }
   },
   "curated-scenic-nosappu-suishojima": {
@@ -43008,18 +42904,20 @@
    }
   },
   "curated-still-fukushima-road-0003": {
-   "total": 8,
+   "total": 9,
    "days": {
     "20261211": 5,
     "20261212": 2,
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "curated-still-ihighway-951511100105": {
-   "total": 2,
+   "total": 3,
    "days": {
     "20261211": 1,
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "curated-still-ihighway-951511100120": {
@@ -43127,10 +43025,11 @@
    }
   },
   "gifu-road-7003": {
-   "total": 2,
+   "total": 3,
    "days": {
     "20261211": 1,
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "iwate-road-001239": {
@@ -43318,9 +43217,10 @@
    }
   },
   "kawabou-221034031": {
-   "total": 1,
+   "total": 2,
    "days": {
-    "20261211": 1
+    "20261211": 1,
+    "20261217": 1
    }
   },
   "kawabou-221063093": {
@@ -43522,10 +43422,11 @@
    }
   },
   "curated-still-fukushima-road-0006": {
-   "total": 2,
+   "total": 3,
    "days": {
     "20261212": 1,
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "curated-still-fukushima-road-2121": {
@@ -43751,9 +43652,10 @@
    }
   },
   "kawabou-221063081": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261212": 2
+    "20261212": 2,
+    "20261217": 1
    }
   },
   "kawabou-222067004": {
@@ -44213,11 +44115,12 @@
    }
   },
   "kawabou-221335041": {
-   "total": 3,
+   "total": 4,
    "days": {
     "20261213": 1,
     "20261214": 1,
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "kawabou-221531017": {
@@ -44418,9 +44321,10 @@
    }
   },
   "curated-cm-y-76ba48d1": {
-   "total": 2,
+   "total": 4,
    "days": {
-    "20261214": 2
+    "20261214": 2,
+    "20261217": 2
    }
   },
   "curated-lcdb-1e0d9558": {
@@ -44519,10 +44423,11 @@
    }
   },
   "curated-vo-lc24-06-38a6c986": {
-   "total": 5,
+   "total": 8,
    "days": {
     "20261214": 1,
-    "20261215": 4
+    "20261215": 4,
+    "20261217": 3
    }
   },
   "curated-vo-lc24-32-3eb0ffd2": {
@@ -44632,9 +44537,10 @@
    }
   },
   "kawabou-103841089": {
-   "total": 1,
+   "total": 2,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "kawabou-105121272": {
@@ -44840,9 +44746,10 @@
    }
   },
   "mlit-roadinfo-82c00966": {
-   "total": 1,
+   "total": 2,
    "days": {
-    "20261214": 1
+    "20261214": 1,
+    "20261217": 1
    }
   },
   "mlit-roadinfo-82c01288": {
@@ -44973,9 +44880,10 @@
    }
   },
   "curated-still-fukushima-road-2111": {
-   "total": 1,
+   "total": 2,
    "days": {
-    "20261215": 1
+    "20261215": 1,
+    "20261217": 1
    }
   },
   "curated-still-fukushima-road-2131": {
@@ -45028,9 +44936,10 @@
    }
   },
   "curated-still-nagano-road-iida-0025": {
-   "total": 2,
+   "total": 3,
    "days": {
-    "20261215": 2
+    "20261215": 2,
+    "20261217": 1
    }
   },
   "curated-still-road-sendai-romen-0006": {
@@ -45412,9 +45321,10 @@
    }
   },
   "curated-still-lcdb-cfd6b67f": {
-   "total": 1,
+   "total": 3,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 2
    }
   },
   "curated-still-lcdb-ddc5c8ad": {
@@ -45472,9 +45382,10 @@
    }
   },
   "curated-wild-niikappu-dimaccio-birds": {
-   "total": 4,
+   "total": 6,
    "days": {
-    "20261216": 4
+    "20261216": 4,
+    "20261217": 2
    }
   },
   "curated-wn-w-986c73bb": {
@@ -45658,9 +45569,10 @@
    }
   },
   "kawabou-221531002": {
-   "total": 1,
+   "total": 2,
    "days": {
-    "20261216": 1
+    "20261216": 1,
+    "20261217": 1
    }
   },
   "kawabou-221531090": {
@@ -45740,302 +45652,457 @@
    "days": {
     "20261216": 1
    }
+  },
+  "curated-muni-miharu-takizakura": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-ra-lc24-22-7829719b": {
+   "total": 2,
+   "days": {
+    "20261217": 2
+   }
+  },
+  "curated-still-cc9-naganogawa-yamashitabashi": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-coast-hioki-fukiagehama": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-fukushima-road-0008": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-fukushima-road-0101": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-fukushima-road-0105": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-fukushima-road-4011": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-ihighway-953515300140": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-lcdb-1865e5dc": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-lcdb-25d3a9f3": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-lcdb-57e0635e": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-lcdb-8f1b6ac5": {
+   "total": 2,
+   "days": {
+    "20261217": 2
+   }
+  },
+  "curated-still-lcdb-9934f751": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-mountain-komiyama-asamayama": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-muni-mitsuke-kominkan": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-muni-nagawa-yakuba": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-muni-nagawa-yodakubo": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-muni-shimizucho-shinkawa": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-road-tottori-yukinavi-039": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-road-tottori-yukinavi-042": {
+   "total": 2,
+   "days": {
+    "20261217": 2
+   }
+  },
+  "curated-still-road-tottori-yukinavi-198": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-road-tottori-yukinavi-231": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-still-scenic-masumizu-kogen-houki": {
+   "total": 5,
+   "days": {
+    "20261217": 5
+   }
+  },
+  "curated-still-sukumo-okinoshima": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-vo-lc24-19-e8fe0f93": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-vo-lc24-37-3825b609": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-wn-s-57f3e9e5": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-wn-s-9310da45": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-wn-y-3bdd4845": {
+   "total": 2,
+   "days": {
+    "20261217": 2
+   }
+  },
+  "curated-wn-y-41010163": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "curated-wn-y-6233b47e": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "fukui-road-377": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "gifu-road-5008": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-100257064": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-101793222": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-101793263": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-103841045": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-105121025": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-105121027": {
+   "total": 2,
+   "days": {
+    "20261217": 2
+   }
+  },
+  "kawabou-111265097": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-120736220": {
+   "total": 2,
+   "days": {
+    "20261217": 2
+   }
+  },
+  "kawabou-121826009": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-122298004": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-122837082": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-122846086": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-221054023": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-221063098": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-221531095": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-221535010": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-221535107": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-222097028": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-222846007": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-222846008": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-222846022": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-311530004": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-311530007": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "kawabou-311532001": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "mlit-ktr-road-koufu-04": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "mlit-ktr-road-nagano-214136": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "mlit-roadinfo-8115200201": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "mlit-roadinfo-8115300107": {
+   "total": 3,
+   "days": {
+    "20261217": 3
+   }
+  },
+  "mlit-roadinfo-82c00657": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "mlit-roadinfo-82c03932": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "mlit-roadinfo-87c02273": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "mlit-roadinfo-89c00354": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "nagano-road-ueda-001": {
+   "total": 3,
+   "days": {
+    "20261217": 3
+   }
+  },
+  "niigata-road-ikejiri": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "niigata-road-mugurasawa": {
+   "total": 2,
+   "days": {
+    "20261217": 2
+   }
+  },
+  "shimane-road-0107": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "shimane-road-0404": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "shizuoka-doboku-numadu-01-funabara": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
+  },
+  "shizuoka-doboku-numadu-14-funahara": {
+   "total": 1,
+   "days": {
+    "20261217": 1
+   }
   }
  },
- "updated": "2026-12-17T19:08:44+09:00",
+ "updated": "2026-12-18T02:58:14+09:00",
  "today_partial": {
-  "date": "20261217",
+  "date": "20261218",
   "counts": {
-   "curated-catv-jcv-joetsu-102": 3,
-   "curated-catv-jcv-joetsu-81": 3,
-   "curated-catv-ncv-niigata-camera073": 1,
-   "curated-cm-s-2f5d67cf": 1,
-   "curated-cm-s-5c97ff2d": 2,
-   "curated-cm-w-4f2911cb": 2,
-   "curated-cm-y-76ba48d1": 2,
-   "curated-cm-y-874ad8de": 1,
-   "curated-farm-adachi-bokujo-niikappu": 2,
-   "curated-fukashima-kaikyo": 1,
-   "curated-fukutele-mix": 1,
-   "curated-giken-ezorisu": 2,
-   "curated-giken-minami1": 4,
-   "curated-giken-nakajima": 3,
-   "curated-giken-r36": 3,
-   "curated-giken-tongu": 1,
-   "curated-gutto-bypass": 1,
-   "curated-gutto-omotezao": 1,
-   "curated-hakodateyama": 2,
-   "curated-karuizawa-kyukaru": 3,
-   "curated-karuizawa-oiwake": 1,
-   "curated-karuizawa-shinkaru": 1,
-   "curated-kyoto-jonangu": 1,
-   "curated-lcdb-0038e62e": 1,
-   "curated-lcdb-02f06479": 1,
-   "curated-lcdb-06a3738a": 1,
-   "curated-lcdb-12870fb7": 1,
-   "curated-lcdb-1c21513d": 1,
-   "curated-lcdb-2053daa5": 1,
-   "curated-lcdb-2b3e83c1": 1,
-   "curated-lcdb-2dcc3ea5": 1,
-   "curated-lcdb-362c8171": 1,
-   "curated-lcdb-3d3718ba": 2,
-   "curated-lcdb-3d649909": 2,
-   "curated-lcdb-58cea123": 1,
-   "curated-lcdb-5c4bcbaa": 1,
-   "curated-lcdb-7d3467fb": 1,
-   "curated-lcdb-8754af09": 2,
-   "curated-lcdb-878ace92": 1,
-   "curated-lcdb-8bf39a9a": 1,
-   "curated-lcdb-9f39e5f4": 2,
-   "curated-lcdb-aa88e438": 1,
-   "curated-lcdb-b09e3085": 1,
-   "curated-lcdb-c6ecc2b9": 1,
-   "curated-lcdb-cd39b3b5": 2,
-   "curated-lcdb-d0a0e0a9": 1,
-   "curated-lcdb-d0fe0348": 1,
-   "curated-lcdb-d123472d": 1,
-   "curated-lcdb-d68abccd": 1,
-   "curated-lcdb-d7784971": 1,
-   "curated-lcdb-e4c3c70a": 1,
-   "curated-lcdb-e6f2a439": 1,
-   "curated-lcdb-eac56e56": 2,
-   "curated-lcdb-f26f5105": 2,
-   "curated-lcdb-f2d2887a": 1,
-   "curated-lcdb-fb13abdd": 1,
-   "curated-mable-kasugakita": 1,
-   "curated-muni-funagata-nagaobashi": 1,
-   "curated-muni-miharu-takizakura": 1,
-   "curated-muni-minamimaki-kaitaku-kinenhi": 1,
-   "curated-muni-minamimaki-nobeyama": 1,
-   "curated-muni-omachi-kizakiko": 1,
-   "curated-muni-takayama-takai-bridge": 1,
-   "curated-muni-takayama-yamada-bokujo": 1,
-   "curated-other-la-dogsports-sammu": 1,
-   "curated-r2-05f6e2fa": 1,
-   "curated-r2-149da542": 2,
-   "curated-r2-1d6af559": 4,
-   "curated-r2-40d2fd8d": 1,
-   "curated-r2-bbbd5737": 2,
-   "curated-r2-dc16c466": 1,
-   "curated-r2-dc8ba17c": 1,
-   "curated-r2-dda4b4ea": 2,
-   "curated-r2-ddfe315c": 1,
-   "curated-ra-lc24-06-6eeb6a30": 1,
-   "curated-rail-sapporo-shiden-chuokuyakusho": 1,
-   "curated-rail-sapporo-shiden-minami1": 1,
-   "curated-road-asahikawa-autobahn-nagayama": 2,
-   "curated-scenic-rishiri-otadomarinuma": 1,
-   "curated-still-cc9-naganogawa-yamashitabashi": 1,
-   "curated-still-coast-hioki-fukiagehama": 1,
-   "curated-still-fukushima-road-0001": 3,
-   "curated-still-fukushima-road-0003": 1,
-   "curated-still-fukushima-road-0006": 1,
-   "curated-still-fukushima-road-0008": 1,
-   "curated-still-fukushima-road-0101": 1,
-   "curated-still-fukushima-road-0105": 1,
-   "curated-still-fukushima-road-2111": 1,
-   "curated-still-fukushima-road-2831": 1,
-   "curated-still-fukushima-road-4011": 1,
-   "curated-still-golf-hatsuho-cc": 1,
-   "curated-still-ihighway-950511000170": 1,
-   "curated-still-ihighway-950511000190": 1,
-   "curated-still-ihighway-951511100105": 1,
-   "curated-still-ihighway-952515200230": 1,
-   "curated-still-ihighway-953515300140": 1,
-   "curated-still-ihighway-953515300180": 1,
-   "curated-still-ihighway-953515300200": 1,
-   "curated-still-ihighway-953515300240": 1,
-   "curated-still-izumo-shinmondori": 1,
-   "curated-still-kaiho-kohirasehana-lt": 1,
-   "curated-still-lcdb-09cdeea5": 2,
-   "curated-still-lcdb-10e84f30": 1,
-   "curated-still-lcdb-1846e3e1": 1,
-   "curated-still-lcdb-1865e5dc": 1,
-   "curated-still-lcdb-25d3a9f3": 1,
-   "curated-still-lcdb-28de516f": 2,
-   "curated-still-lcdb-3034fe65": 3,
-   "curated-still-lcdb-478fdb3d": 1,
-   "curated-still-lcdb-4db799f4": 1,
-   "curated-still-lcdb-57e0635e": 1,
-   "curated-still-lcdb-59a394dd": 2,
-   "curated-still-lcdb-5ef63517": 1,
-   "curated-still-lcdb-5ef7f228": 1,
-   "curated-still-lcdb-652760c1": 2,
-   "curated-still-lcdb-8f1b6ac5": 2,
-   "curated-still-lcdb-9934f751": 1,
-   "curated-still-lcdb-9b77e1a4": 1,
-   "curated-still-lcdb-a4476537": 1,
-   "curated-still-lcdb-a6723338": 1,
-   "curated-still-lcdb-b297ecba": 1,
-   "curated-still-lcdb-b44dc54d": 1,
-   "curated-still-lcdb-c97c71c5": 2,
-   "curated-still-lcdb-cfd6b67f": 2,
-   "curated-still-lcdb-d6b29958": 1,
-   "curated-still-lcdb-d863b3c4": 2,
-   "curated-still-lcdb-d8d13c81": 3,
-   "curated-still-lcdb-db302322": 3,
-   "curated-still-lcdb-ddc60621": 1,
-   "curated-still-lcdb-e3c1539b": 2,
-   "curated-still-muni-mitsuke-kominkan": 1,
-   "curated-still-muni-nagawa-yakuba": 1,
-   "curated-still-muni-nagawa-yodakubo": 1,
-   "curated-still-nagano-road-iida-0025": 1,
-   "curated-still-road-tottori-yukinavi-039": 1,
-   "curated-still-road-tottori-yukinavi-042": 2,
-   "curated-still-road-tottori-yukinavi-112": 3,
-   "curated-still-road-tottori-yukinavi-198": 1,
-   "curated-still-road-tottori-yukinavi-223": 1,
-   "curated-still-road-tottori-yukinavi-231": 1,
-   "curated-still-ropeway-yuzawa-nunoba": 3,
-   "curated-still-scenic-masumizu-kogen-houki": 5,
-   "curated-still-sukumo-okinoshima": 1,
-   "curated-street-hakodate-sta-1": 2,
-   "curated-street-tanukikoji-4": 3,
-   "curated-street-yunokami-onsen-sta": 1,
-   "curated-stv-okurayama": 1,
-   "curated-stv-sapporo": 3,
-   "curated-takayama-koku-koen-2": 1,
-   "curated-tc-moiwa-ropeway-summit": 2,
-   "curated-temple-higashihonganji-westsky": 1,
-   "curated-temple-toyokawa-inari": 1,
-   "curated-town-tokyo-station-marunouchi-omy": 1,
-   "curated-transport-airport-chitose-stv-2026": 1,
-   "curated-transport-airport-hanamaki-official": 1,
-   "curated-transport-airport-obihiro-kachimai": 2,
-   "curated-vo-lc24-02-5e2e5eff": 1,
-   "curated-vo-lc24-05-1c9ec6e2": 1,
-   "curated-vo-lc24-06-178edab6": 1,
-   "curated-vo-lc24-06-38a6c986": 1,
-   "curated-vo-lc24-08-377b034f": 1,
-   "curated-vo-lc24-12-eeadcd3e": 1,
-   "curated-vo-lc24-13-f0ccc0fa": 1,
-   "curated-vo-lc24-19-e8fe0f93": 1,
-   "curated-vo-lc24-22-d3f16280": 1,
-   "curated-vo-lc24-27-213e3eed": 1,
-   "curated-vo-lc24-37-3825b609": 1,
-   "curated-vo-tv-htb-sapporo-sta": 2,
-   "curated-vo-tv-nbs-nagano-city": 2,
-   "curated-wild-kitahiroshima-livehokkaido-fox": 1,
-   "curated-wild-niikappu-dimaccio-birds": 2,
-   "curated-wn-s-57f3e9e5": 1,
-   "curated-wn-s-9310da45": 1,
-   "curated-wn-y-267627ae": 1,
-   "curated-wn-y-312bc15e": 2,
-   "curated-wn-y-352ff5af": 1,
-   "curated-wn-y-3bdd4845": 2,
-   "curated-wn-y-41010163": 1,
-   "curated-wn-y-6233b47e": 1,
-   "curated-wn-y-9c9bb746": 1,
-   "curated-wn-y-f1ac5ec2": 1,
-   "curated-wn-y-f4753d55": 1,
-   "fukui-road-377": 1,
-   "gifu-road-5008": 1,
-   "hbc-asahikawahd": 1,
-   "hiroshima-road-74": 1,
-   "jwa-river-saitama-55201100935": 1,
-   "kawabou-100257037": 1,
-   "kawabou-100257063": 1,
-   "kawabou-100257064": 1,
-   "kawabou-100257467": 1,
-   "kawabou-101281055": 1,
-   "kawabou-101793222": 1,
-   "kawabou-101793263": 1,
-   "kawabou-102305058": 1,
-   "kawabou-102561083": 2,
-   "kawabou-102561135": 1,
-   "kawabou-103841045": 1,
-   "kawabou-103841089": 1,
-   "kawabou-103841127": 1,
-   "kawabou-104865038": 1,
-   "kawabou-105121004": 2,
-   "kawabou-105121025": 1,
-   "kawabou-105121027": 2,
-   "kawabou-105121199": 1,
-   "kawabou-105121287": 3,
-   "kawabou-106913119": 1,
-   "kawabou-111265097": 1,
-   "kawabou-120736220": 2,
-   "kawabou-120736221": 1,
-   "kawabou-121826009": 1,
-   "kawabou-121827023": 1,
-   "kawabou-122298004": 1,
-   "kawabou-122837082": 1,
-   "kawabou-122846086": 1,
-   "kawabou-220737222": 2,
-   "kawabou-221013022": 1,
-   "kawabou-221023054": 1,
-   "kawabou-221054023": 1,
-   "kawabou-221063081": 1,
-   "kawabou-221063097": 1,
-   "kawabou-221063098": 1,
-   "kawabou-221281009": 1,
-   "kawabou-221335041": 1,
-   "kawabou-221335048": 1,
-   "kawabou-221531002": 1,
-   "kawabou-221531095": 1,
-   "kawabou-221535010": 1,
-   "kawabou-221535052": 1,
-   "kawabou-221535107": 1,
-   "kawabou-221782031": 1,
-   "kawabou-221826017": 1,
-   "kawabou-222067001": 1,
-   "kawabou-222068017": 1,
-   "kawabou-222068019": 1,
-   "kawabou-222097027": 1,
-   "kawabou-222097028": 1,
-   "kawabou-222846006": 2,
-   "kawabou-222846007": 1,
-   "kawabou-222846008": 1,
-   "kawabou-222846022": 1,
-   "kawabou-223297010": 1,
-   "kawabou-311530004": 1,
-   "kawabou-311530007": 1,
-   "kawabou-311532001": 1,
-   "mlit-cbr-road-019-019": 2,
-   "mlit-cbr-road-019-021": 3,
-   "mlit-cbr-road-023-034": 1,
-   "mlit-ktr-road-c01840": 1,
-   "mlit-ktr-road-c01919": 1,
-   "mlit-ktr-road-c01926": 1,
-   "mlit-ktr-road-c02005": 2,
-   "mlit-ktr-road-koufu-04": 1,
-   "mlit-ktr-road-nagano-214136": 1,
-   "mlit-roadinfo-8115200103": 1,
-   "mlit-roadinfo-8115200104": 1,
-   "mlit-roadinfo-8115200201": 1,
-   "mlit-roadinfo-811d40fe0b": 1,
-   "mlit-roadinfo-811d40fe51": 1,
-   "mlit-roadinfo-82c00635": 1,
-   "mlit-roadinfo-82c00966": 1,
-   "mlit-roadinfo-82c01649": 1,
-   "mlit-roadinfo-87c02273": 1,
-   "mlit-roadinfo-89c00354": 1,
-   "muni-gujo-01-1": 1,
-   "muni-myoko-30": 1,
-   "nagano-road-oomachi-008": 1,
-   "nagano-road-oomachi-010": 1,
-   "nagano-road-saku-003": 3,
-   "nagano-road-saku-008": 1,
-   "nagano-road-ueda-001": 3,
-   "nagano-road-ueda-002": 1,
-   "nagano-road-ueda-005": 1,
-   "nagano-road-ueda-006": 3,
-   "niigata-road-camera-091": 1,
-   "niigata-road-ikejiri": 1,
-   "niigata-road-mugurasawa": 2,
-   "niigata-road-nishinoura": 1,
-   "niigata-road-noda": 1,
-   "niigata-road-tsunan": 1,
-   "niigata-road-uwaseki": 1,
-   "shimane-road-0107": 1,
-   "shimane-road-0110": 1,
-   "shimane-road-0404": 1,
-   "shimane-road-1006": 1,
-   "shizuoka-doboku-shimoda-04-ena": 1,
-   "tochigi-road-040": 1,
-   "tochigi-road-048": 1,
-   "tokyo-suibo-087": 2,
-   "yamaguchi-kasen-033": 1
+   "curated-other-snova-shinyokohama": 1,
+   "curated-vo-lc24-13-056acfc3": 1,
+   "jwa-river-saitama-55201100198": 1,
+   "tokyo-suibo-011": 1,
+   "tokyo-suibo-041": 1,
+   "tokyo-suibo-072": 1,
+   "tokyo-suibo-086": 1
   }
  },
  "favorites": {
@@ -46074,7 +46141,7 @@
   "curated-chitose-stv": 2,
   "curated-chubu-ctv": 5,
   "curated-chuzenji-kojoen": 1,
-  "curated-cm-s-2f5d67cf": 1,
+  "curated-cm-s-2f5d67cf": 2,
   "curated-cm-s-5bca2cf6": 1,
   "curated-cm-s-5c97ff2d": 1,
   "curated-cm-s-726dcd2e": 1,
@@ -46468,7 +46535,7 @@
   "curated-lcdb-cd169bd8": 2,
   "curated-lcdb-cd39b3b5": 3,
   "curated-lcdb-cff38c91": 1,
-  "curated-lcdb-d0a0e0a9": 1,
+  "curated-lcdb-d0a0e0a9": 2,
   "curated-lcdb-d0bb36c2": 1,
   "curated-lcdb-d123472d": 1,
   "curated-lcdb-d181cf5b": 1,
@@ -46675,7 +46742,7 @@
   "curated-r2-db6878ca": 1,
   "curated-r2-dc16c466": 2,
   "curated-r2-dc3c36dd": 1,
-  "curated-r2-dc8ba17c": 1,
+  "curated-r2-dc8ba17c": 2,
   "curated-r2-dda9ac6b": 1,
   "curated-r2-ddfe315c": 1,
   "curated-r2-de1af964": 2,
@@ -46707,7 +46774,7 @@
   "curated-rail-osaka-umekita-yodo": 2,
   "curated-rail-sanyo-yumesaki": 2,
   "curated-rail-sapporo-shiden-chuokuyakusho": 2,
-  "curated-rail-sapporo-shiden-minami1": 2,
+  "curated-rail-sapporo-shiden-minami1": 1,
   "curated-rail-suita-tokaido": 1,
   "curated-rail-tokyo-yurakucho": 1,
   "curated-rito-oshima": 1,
@@ -46904,6 +46971,7 @@
   "curated-still-lcdb-9d9eb67e": 1,
   "curated-still-lcdb-9f38813f": 1,
   "curated-still-lcdb-9f3be74c": 1,
+  "curated-still-lcdb-a4476537": 1,
   "curated-still-lcdb-a83948fa": 1,
   "curated-still-lcdb-ac7de8ea": 1,
   "curated-still-lcdb-b06a0e10": 1,
@@ -47064,13 +47132,13 @@
   "curated-town-akihabara-onoden": 1,
   "curated-town-aomori-station-aba": 2,
   "curated-town-fukui-seiren-mro": 1,
-  "curated-town-tokyo-station-marunouchi-omy": 2,
+  "curated-town-tokyo-station-marunouchi-omy": 3,
   "curated-town-toyama-cityhall-tateyama-east": 1,
   "curated-transport-airport-akita-akt": 1,
   "curated-transport-airport-aomori-aba": 1,
   "curated-transport-airport-chitose-stv-2026": 3,
   "curated-transport-airport-fukushima-kfb": 1,
-  "curated-transport-airport-hanamaki-official": 1,
+  "curated-transport-airport-hanamaki-official": 2,
   "curated-transport-airport-hiroshima-htv": 1,
   "curated-transport-airport-itami-mbs": 2,
   "curated-transport-airport-kobe-ytv": 1,
@@ -47156,14 +47224,14 @@
   "curated-vo-tv-abs-akita-port": 1,
   "curated-vo-tv-ann-haneda-t2": 1,
   "curated-vo-tv-fnn-rainbow-bridge": 2,
-  "curated-vo-tv-htb-sapporo-sta": 4,
+  "curated-vo-tv-htb-sapporo-sta": 3,
   "curated-vo-tv-kkt-aso": 1,
   "curated-vo-tv-kkt-kumamoto-city-1": 1,
   "curated-vo-tv-ktk-kanazawa-city": 1,
   "curated-vo-tv-ktk-kenrokuen": 2,
   "curated-vo-tv-ktk-wajima": 1,
   "curated-vo-tv-mro-kanazawa-city": 2,
-  "curated-vo-tv-nbs-nagano-city": 2,
+  "curated-vo-tv-nbs-nagano-city": 3,
   "curated-vo-tv-nst-nagaoka-sta": 1,
   "curated-vo-tv-rkk-hitoyoshi": 1,
   "curated-vo-tv-rkk-kumamoto-city": 1,
@@ -47203,6 +47271,7 @@
   "curated-wn-y-352ff5af": 1,
   "curated-wn-y-3bdd4845": 1,
   "curated-wn-y-3f5ac2cd": 1,
+  "curated-wn-y-41010163": 1,
   "curated-wn-y-45bd65a1": 1,
   "curated-wn-y-46a5aa2d": 1,
   "curated-wn-y-478394fd": 1,
@@ -47259,6 +47328,7 @@
   "gifu-road-1176": 1,
   "gifu-road-5003": 1,
   "gifu-road-5007": 1,
+  "gifu-road-5008": 1,
   "gifu-road-501": 1,
   "gifu-road-503": 1,
   "gifu-road-515": 1,
@@ -47453,6 +47523,7 @@
   "kawabou-102561014": 1,
   "kawabou-102561050": 1,
   "kawabou-102561052": 1,
+  "kawabou-102561083": 1,
   "kawabou-102561135": 1,
   "kawabou-102561142": 1,
   "kawabou-102561143": 1,
@@ -47738,6 +47809,7 @@
   "kawabou-122845090": 1,
   "kawabou-122845099": 1,
   "kawabou-122845109": 1,
+  "kawabou-122846086": 1,
   "kawabou-122846087": 1,
   "kawabou-122856127": 1,
   "kawabou-122856128": 1,
@@ -48137,11 +48209,14 @@
   "kawabou-222836003": 1,
   "kawabou-222837001": 1,
   "kawabou-222846005": 1,
-  "kawabou-222846006": 1,
-  "kawabou-222846010": 1,
+  "kawabou-222846006": 2,
+  "kawabou-222846007": 1,
+  "kawabou-222846008": 1,
+  "kawabou-222846010": 2,
   "kawabou-222846014": 1,
   "kawabou-222846016": 1,
   "kawabou-222846019": 1,
+  "kawabou-222846022": 1,
   "kawabou-222868001": 1,
   "kawabou-222868003": 1,
   "kawabou-223297034": 1,
@@ -48175,6 +48250,9 @@
   "kawabou-311009045": 1,
   "kawabou-311522006": 1,
   "kawabou-311530003": 1,
+  "kawabou-311530004": 1,
+  "kawabou-311531004": 1,
+  "kawabou-311532001": 1,
   "mbc-mak-hotel-iwato": 1,
   "mbc-tkr-hig": 1,
   "miyagi-kasen-02": 1,
@@ -48368,7 +48446,7 @@
   "niigata-road-higashikou": 1,
   "niigata-road-hondou": 1,
   "niigata-road-iiyamashin": 1,
-  "niigata-road-ikejiri": 1,
+  "niigata-road-ikejiri": 2,
   "niigata-road-imo2": 1,
   "niigata-road-inakura": 1,
   "niigata-road-kaminakayama": 1,
@@ -48376,7 +48454,7 @@
   "niigata-road-kitanigoro": 1,
   "niigata-road-kuwagarazawa": 1,
   "niigata-road-maoroshi": 1,
-  "niigata-road-mugurasawa": 1,
+  "niigata-road-mugurasawa": 2,
   "niigata-road-murasugi": 1,
   "niigata-road-nagamasa": 1,
   "niigata-road-nagamine": 1,
@@ -48402,6 +48480,7 @@
   "shimane-suibo-8193-90-73": 1,
   "shizuoka-doboku-shimoda-04-ena": 2,
   "tochigi-road-040": 1,
+  "tochigi-road-048": 1,
   "tokyo-suibo-002": 1,
   "tokyo-suibo-005": 2,
   "tokyo-suibo-006": 1,
@@ -48646,6 +48725,6 @@
   "yamaguchi-kasen-052": 1,
   "yt-hrr-898e7f8f11": 1
  },
- "favorites_date": "20261217",
- "confirmed_through": "20261216"
+ "favorites_date": "20261218",
+ "confirmed_through": "20261217"
 }
