@@ -3315,4 +3315,62 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String get catalogLoadFailed =>
       'Không tải được dữ liệu camera. Hãy kiểm tra kết nối và thử lại.';
+
+  @override
+  String get tsunamiCamerasTitle =>
+      'Camera ở bờ biển thuộc khu vực có dự báo sóng thần';
+
+  @override
+  String get tsunamiCamerasNote =>
+      'Đây là các camera gần bờ biển thuộc khu vực được công bố. Dưới biển và vùng gần ven biển nguy hiểm. Xin đừng đến gần bờ biển và sông.';
+
+  @override
+  String get tsunamiAreaNoCameras =>
+      'Không có camera gần bờ biển trong khu vực này';
+
+  @override
+  String get tsunamiNoTargets => 'Hiện không có khu vực nào';
+
+  @override
+  String get tsunamiKindMajor => 'Cảnh báo sóng thần lớn';
+
+  @override
+  String get tsunamiKindWarning => 'Cảnh báo sóng thần';
+
+  @override
+  String get tsunamiKindAdvisory => 'Thông tin lưu ý sóng thần';
+
+  @override
+  String get tsunamiKindForecast => 'Dự báo sóng thần (Biến động mặt biển ít)';
+
+  @override
+  String tsunamiExpectedHeight(String height) {
+    return 'Chiều cao của sóng thần được dự báo: $height';
+  }
+
+  @override
+  String tsunamiHeightM(String h) {
+    return '$h mét';
+  }
+
+  @override
+  String tsunamiHeightUnder(String h) {
+    return 'Dưới $h mét';
+  }
+
+  @override
+  String tsunamiHeightOver(String h) {
+    return 'Hơn $h mét';
+  }
+
+  @override
+  String get tsunamiHeightHuge => 'Cực lớn';
+
+  @override
+  String get tsunamiHeightHigh => 'Cao';
+
+  @override
+  String tsunamiFromCoast(String km) {
+    return 'Cách bờ biển $km km';
+  }
 }

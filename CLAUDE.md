@@ -107,6 +107,14 @@ python site/build.py                            # 配信ファイル生成
 - 岩手県 `douro.com` の国道 107 号 4 台（北上土木センター）は画像の置き場が `kitakamidoboku/camera_img/<名>_s.jpg` で、`iwate_road` パーサの URL 規則に乗らないため curated_still.yaml に置いた
 - 開業前で配信が止まっているスキー場 35 件と、年末年始・雪まつりの限定配信は再確認が要る（一覧はメモリ winter-camera-survey-2026-12-03）
 
+## 津波の対象区域のカメラ（2026-12-19追記）
+
+- 災害速報タブの津波の行は、震源（沖合）から 50km 以内のカメラを探していて「カメラがありません」になっていた（2026-12-19 利用者報告、北海道東方沖の津波予報）。**津波は対象区域（津波予報区）の海岸に近いカメラを出す**（`app/lib/ui/tsunami_cameras_screen.dart`、データ層 `app/lib/data/tsunami_areas.dart`）
+- 対象区域は本文 `bosai/tsunami/data/<json>` の `Body.Tsunami.Forecast.Item[]`（区域コード・種別・`MaxHeight.TsunamiHeight` は "1"・"<0.2"・"10+"、`Condition` は「巨大」「高い」）。取れなければ list.json の `kind[]`（コードと種別）で代える。解除・津波なしの区域は出さない。並びは 大津波警報→津波警報→津波注意報→津波予報
+- 区域の海岸線と名前は同梱アセット `app/assets/data/tsunami_areas.json`（`tools/tsunami_areas.py`。海岸線は気象庁 `bosai/common/const/geojson/tsunami.json`＝66 区域の MultiLineString、名前は多言語辞書の XMLコード表 AreaTsunami の行。openpyxl が要る）。津波予報区の見直しは数年に一度
+- カメラは海岸・港湾なら海岸線から 3km 以内、それ以外は 1km 以内（河口・海沿いの道路）。海岸線は簡略化されていて、海岸・港湾カメラの 95% が 3km 以内に収まる。区域の境目のカメラは近いほうにだけ入れる。カメラが 1 台も無い区域は 2 つ（202 陸奥湾は海岸・港湾が 0、801 大東島地方は全部 0）
+- 種別・高さ・「巨大」などの各言語訳は多言語辞書の公式訳。画面の注意書きも辞書の「海の中や海岸付近は危険です。」を使った
+
 ## 国内からしか届かないサイトの監視（2026-11-22追記）
 
 - **GitHub Actions のランナー（海外 IP）からだけ接続失敗・403 になるサイトが 33 ホスト・617 台あり、全台が error で地図から消えていた**（岐阜県道路 200、福岡県河川 195、岩手県道路 75、CCN 41、三重県道路 35 など。last_ok_at は 2026-10-21〜22 に集中。その日に監視の設定は変えておらず、原因は未特定）。対処: `monitor/domestic.py` の `DOMESTIC_ONLY_HOSTS` に挙げたホストは GitHub 側で確認せず、国内で `python -m monitor.main --domestic [--shard N/10]` を回した結果（`data/status_domestic.json`、状態は `monitor/.state/hashes_domestic.json`）を `merge_domestic` で合成する（monitor/main.py と site/build.py の両方。SPEC 5.2）

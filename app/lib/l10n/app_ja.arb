@@ -2875,5 +2875,35 @@
   "stockpileIntroStep3": "期限を登録すると、切れる前にお知らせします",
   "stockpileIntroCta": "まずは水と食料から確かめてみてください。",
   "catalogLoading": "カメラの情報を読み込んでいます…",
-  "catalogLoadFailed": "カメラの情報を読み込めませんでした。通信状況を確かめて、もう一度お試しください。"
+  "catalogLoadFailed": "カメラの情報を読み込めませんでした。通信状況を確かめて、もう一度お試しください。",
+  "tsunamiCamerasTitle": "津波の対象の海岸にあるカメラ",
+  "tsunamiCamerasNote": "発表の対象になっている海岸に近いカメラです。海の中や海岸付近は危険です。海岸や川には近づかないでください。",
+  "tsunamiAreaNoCameras": "この区域の海岸に近いカメラはありません",
+  "tsunamiNoTargets": "対象の区域はありません",
+  "tsunamiKindMajor": "大津波警報",
+  "tsunamiKindWarning": "津波警報",
+  "tsunamiKindAdvisory": "津波注意報",
+  "tsunamiKindForecast": "津波予報（若干の海面変動）",
+  "tsunamiExpectedHeight": "予想される津波の高さ {height}",
+  "@tsunamiExpectedHeight": {
+    "placeholders": {"height": {"type": "String"}}
+  },
+  "tsunamiHeightM": "{h}m",
+  "@tsunamiHeightM": {
+    "placeholders": {"h": {"type": "String"}}
+  },
+  "tsunamiHeightUnder": "{h}m未満",
+  "@tsunamiHeightUnder": {
+    "placeholders": {"h": {"type": "String"}}
+  },
+  "tsunamiHeightOver": "{h}m超",
+  "@tsunamiHeightOver": {
+    "placeholders": {"h": {"type": "String"}}
+  },
+  "tsunamiHeightHuge": "巨大",
+  "tsunamiHeightHigh": "高い",
+  "tsunamiFromCoast": "海岸から{km}km",
+  "@tsunamiFromCoast": {
+    "placeholders": {"km": {"type": "String"}}
+  }
 }

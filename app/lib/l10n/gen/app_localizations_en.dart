@@ -3305,4 +3305,61 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get catalogLoadFailed =>
       'Couldn\'t load camera data. Check your connection and try again.';
+
+  @override
+  String get tsunamiCamerasTitle => 'Cameras on the affected coasts';
+
+  @override
+  String get tsunamiCamerasNote =>
+      'Cameras near the coasts covered by the announcement. A marine threat is present. Stay away from the coast and rivers.';
+
+  @override
+  String get tsunamiAreaNoCameras => 'No cameras near the coast in this region';
+
+  @override
+  String get tsunamiNoTargets => 'No regions are currently covered';
+
+  @override
+  String get tsunamiKindMajor => 'Major Tsunami Warning';
+
+  @override
+  String get tsunamiKindWarning => 'Tsunami Warning';
+
+  @override
+  String get tsunamiKindAdvisory => 'Tsunami Advisory';
+
+  @override
+  String get tsunamiKindForecast =>
+      'Tsunami Forecast (Slight sea-level change)';
+
+  @override
+  String tsunamiExpectedHeight(String height) {
+    return 'Estimated maximum tsunami height: $height';
+  }
+
+  @override
+  String tsunamiHeightM(String h) {
+    return '$h m';
+  }
+
+  @override
+  String tsunamiHeightUnder(String h) {
+    return 'Under $h m';
+  }
+
+  @override
+  String tsunamiHeightOver(String h) {
+    return 'Over $h m';
+  }
+
+  @override
+  String get tsunamiHeightHuge => 'Huge';
+
+  @override
+  String get tsunamiHeightHigh => 'High';
+
+  @override
+  String tsunamiFromCoast(String km) {
+    return '$km km from the coast';
+  }
 }

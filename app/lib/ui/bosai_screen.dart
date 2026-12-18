@@ -34,6 +34,7 @@ import 'ad_banner.dart';
 import 'detail_screen.dart';
 import 'here_warning_card.dart';
 import 'stockpile_screen.dart';
+import 'tsunami_cameras_screen.dart';
 import 'x_accounts_screen.dart';
 import 'camera_thumb.dart';
 
@@ -72,7 +73,11 @@ class _Quake {
     this.isTsunami = false,
     this.munis = const [],
     this.eid = '',
+    this.tsunamiEntry,
   });
+
+  /// 津波の行だけ: 気象庁 list.json の 1 報（対象区域の海岸のカメラを出すのに使う）
+  final Map<String, dynamic>? tsunamiEntry;
 
   /// 地震ID（地図の「各地の震度」へ渡す。津波は空）
   final String eid;
@@ -701,6 +706,7 @@ class _BosaiScreenState extends State<BosaiScreen>
               lat: double.parse(cod.group(1)!),
               lng: double.parse(cod.group(2)!),
               isTsunami: true,
+              tsunamiEntry: e,
             ));
           }
         }
@@ -801,6 +807,13 @@ class _BosaiScreenState extends State<BosaiScreen>
   /// 市町村合併等でコードがずれている）従来どおり震源周辺の距離検索へ。
   void _openQuake(BuildContext context, _Quake q) {
     final l10n = context.l10n;
+    // 津波は震源（沖合）の周辺ではなく、対象区域の海岸に近いカメラを出す
+    final entry = q.tsunamiEntry;
+    if (entry != null) {
+      Navigator.of(context).push(MaterialPageRoute<void>(
+          builder: (_) => TsunamiCamerasScreen(app: widget.app, entry: entry)));
+      return;
+    }
     final route = canUseMuniNavigation(
             widget.app.repository.displayableCameras(), q.munis)
         ? MaterialPageRoute<void>(

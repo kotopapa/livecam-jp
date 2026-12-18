@@ -3173,6 +3173,61 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get catalogLoadFailed => '无法加载摄像头信息。请检查网络连接后重试。';
+
+  @override
+  String get tsunamiCamerasTitle => '海啸预报区沿岸的摄像头';
+
+  @override
+  String get tsunamiCamerasNote => '以下是发布对象沿岸附近的摄像头。海中和海岸附近很危险。请勿靠近海岸和河流。';
+
+  @override
+  String get tsunamiAreaNoCameras => '该区域沿岸附近没有摄像头';
+
+  @override
+  String get tsunamiNoTargets => '目前没有对象区域';
+
+  @override
+  String get tsunamiKindMajor => '大海啸警报';
+
+  @override
+  String get tsunamiKindWarning => '海啸警报';
+
+  @override
+  String get tsunamiKindAdvisory => '海啸注意警报';
+
+  @override
+  String get tsunamiKindForecast => '海啸预报（略有海平面变化）';
+
+  @override
+  String tsunamiExpectedHeight(String height) {
+    return '预计海啸最大高度 $height';
+  }
+
+  @override
+  String tsunamiHeightM(String h) {
+    return '$h米';
+  }
+
+  @override
+  String tsunamiHeightUnder(String h) {
+    return '不到$h米';
+  }
+
+  @override
+  String tsunamiHeightOver(String h) {
+    return '超过$h米';
+  }
+
+  @override
+  String get tsunamiHeightHuge => '巨大';
+
+  @override
+  String get tsunamiHeightHigh => '高';
+
+  @override
+  String tsunamiFromCoast(String km) {
+    return '距海岸$km公里';
+  }
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -6344,4 +6399,59 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get catalogLoadFailed => '無法載入攝影機資訊。請檢查網路連線後再試一次。';
+
+  @override
+  String get tsunamiCamerasTitle => '海嘯預報區沿岸的攝影機';
+
+  @override
+  String get tsunamiCamerasNote => '以下是發布對象沿岸附近的攝影機。海中和海岸附近很危險。請勿靠近海岸和河川。';
+
+  @override
+  String get tsunamiAreaNoCameras => '此區域沿岸附近沒有攝影機';
+
+  @override
+  String get tsunamiNoTargets => '目前沒有對象區域';
+
+  @override
+  String get tsunamiKindMajor => '大海嘯警報';
+
+  @override
+  String get tsunamiKindWarning => '海嘯警報';
+
+  @override
+  String get tsunamiKindAdvisory => '海嘯注意警報';
+
+  @override
+  String get tsunamiKindForecast => '海嘯預報（略有海平面變化）';
+
+  @override
+  String tsunamiExpectedHeight(String height) {
+    return '預計海嘯最大高度 $height';
+  }
+
+  @override
+  String tsunamiHeightM(String h) {
+    return '$h米';
+  }
+
+  @override
+  String tsunamiHeightUnder(String h) {
+    return '未滿$h米';
+  }
+
+  @override
+  String tsunamiHeightOver(String h) {
+    return '超過$h米';
+  }
+
+  @override
+  String get tsunamiHeightHuge => '巨大';
+
+  @override
+  String get tsunamiHeightHigh => '高';
+
+  @override
+  String tsunamiFromCoast(String km) {
+    return '距海岸 $km 公里';
+  }
 }

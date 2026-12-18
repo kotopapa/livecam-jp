@@ -3201,4 +3201,60 @@ class AppLocalizationsKo extends AppLocalizations {
   @override
   String get catalogLoadFailed =>
       '카메라 정보를 불러오지 못했습니다. 통신 상태를 확인한 후 다시 시도해 주세요.';
+
+  @override
+  String get tsunamiCamerasTitle => '지진해일 예보 구역 해안의 카메라';
+
+  @override
+  String get tsunamiCamerasNote =>
+      '발표 대상 해안에 가까운 카메라입니다. 바다 속이나 해안 부근은 위험합니다. 해안이나 강에 가까이 가지 마십시오.';
+
+  @override
+  String get tsunamiAreaNoCameras => '이 구역의 해안 근처에 카메라가 없습니다';
+
+  @override
+  String get tsunamiNoTargets => '대상 구역이 없습니다';
+
+  @override
+  String get tsunamiKindMajor => '대형 지진해일 경보';
+
+  @override
+  String get tsunamiKindWarning => '지진해일 경보';
+
+  @override
+  String get tsunamiKindAdvisory => '지진해일 주의보';
+
+  @override
+  String get tsunamiKindForecast => '지진해일 예보 (약간의 해수면 변동)';
+
+  @override
+  String tsunamiExpectedHeight(String height) {
+    return '예상되는 지진해일 최대 높이 $height';
+  }
+
+  @override
+  String tsunamiHeightM(String h) {
+    return '${h}m';
+  }
+
+  @override
+  String tsunamiHeightUnder(String h) {
+    return '${h}m 미만';
+  }
+
+  @override
+  String tsunamiHeightOver(String h) {
+    return '${h}m 초과';
+  }
+
+  @override
+  String get tsunamiHeightHuge => '거대';
+
+  @override
+  String get tsunamiHeightHigh => '높음';
+
+  @override
+  String tsunamiFromCoast(String km) {
+    return '해안에서 ${km}km';
+  }
 }

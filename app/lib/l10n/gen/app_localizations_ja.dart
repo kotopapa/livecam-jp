@@ -3187,6 +3187,62 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get catalogLoadFailed => 'カメラの情報を読み込めませんでした。通信状況を確かめて、もう一度お試しください。';
+
+  @override
+  String get tsunamiCamerasTitle => '津波の対象の海岸にあるカメラ';
+
+  @override
+  String get tsunamiCamerasNote =>
+      '発表の対象になっている海岸に近いカメラです。海の中や海岸付近は危険です。海岸や川には近づかないでください。';
+
+  @override
+  String get tsunamiAreaNoCameras => 'この区域の海岸に近いカメラはありません';
+
+  @override
+  String get tsunamiNoTargets => '対象の区域はありません';
+
+  @override
+  String get tsunamiKindMajor => '大津波警報';
+
+  @override
+  String get tsunamiKindWarning => '津波警報';
+
+  @override
+  String get tsunamiKindAdvisory => '津波注意報';
+
+  @override
+  String get tsunamiKindForecast => '津波予報（若干の海面変動）';
+
+  @override
+  String tsunamiExpectedHeight(String height) {
+    return '予想される津波の高さ $height';
+  }
+
+  @override
+  String tsunamiHeightM(String h) {
+    return '${h}m';
+  }
+
+  @override
+  String tsunamiHeightUnder(String h) {
+    return '${h}m未満';
+  }
+
+  @override
+  String tsunamiHeightOver(String h) {
+    return '${h}m超';
+  }
+
+  @override
+  String get tsunamiHeightHuge => '巨大';
+
+  @override
+  String get tsunamiHeightHigh => '高い';
+
+  @override
+  String tsunamiFromCoast(String km) {
+    return '海岸から${km}km';
+  }
 }
 
 /// The translations for Japanese, using the Hiragana script (`ja_Hira`).
@@ -6422,4 +6478,60 @@ class AppLocalizationsJaHira extends AppLocalizationsJa {
   @override
   String get catalogLoadFailed =>
       'カメラの じょうほうを よみこめませんでした。つうしんを たしかめて、もう一回 ためしてください。';
+
+  @override
+  String get tsunamiCamerasTitle => 'つなみが くる かもしれない うみの カメラ';
+
+  @override
+  String get tsunamiCamerasNote =>
+      'つなみの おしらせが 出（で）ている うみの ちかくの カメラです。うみや 川（かわ）に ちかづかないで ください。';
+
+  @override
+  String get tsunamiAreaNoCameras => 'この ばしょの うみの ちかくに カメラは ありません';
+
+  @override
+  String get tsunamiNoTargets => 'いま、つなみの おしらせが 出（で）ている ばしょは ありません';
+
+  @override
+  String get tsunamiKindMajor => 'とても 大（おお）きい つなみ（大津波警報）';
+
+  @override
+  String get tsunamiKindWarning => 'つなみ（津波警報）';
+
+  @override
+  String get tsunamiKindAdvisory => 'つなみに ちゅうい（津波注意報）';
+
+  @override
+  String get tsunamiKindForecast => 'うみの たかさが すこし かわる（津波予報）';
+
+  @override
+  String tsunamiExpectedHeight(String height) {
+    return 'つなみの たかさ（よそう） $height';
+  }
+
+  @override
+  String tsunamiHeightM(String h) {
+    return '${h}m';
+  }
+
+  @override
+  String tsunamiHeightUnder(String h) {
+    return '${h}m より ひくい';
+  }
+
+  @override
+  String tsunamiHeightOver(String h) {
+    return '${h}m より たかい';
+  }
+
+  @override
+  String get tsunamiHeightHuge => 'とても 大（おお）きい（巨大）';
+
+  @override
+  String get tsunamiHeightHigh => 'たかい';
+
+  @override
+  String tsunamiFromCoast(String km) {
+    return 'うみから ${km}km';
+  }
 }

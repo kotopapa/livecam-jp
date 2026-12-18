@@ -928,5 +928,20 @@
   "stockpileIntroStep3": "기한을 등록하면 지나기 전에 알려 드립니다",
   "stockpileIntroCta": "먼저 물과 식량부터 확인해 보십시오.",
   "catalogLoading": "카메라 정보를 불러오는 중…",
-  "catalogLoadFailed": "카메라 정보를 불러오지 못했습니다. 통신 상태를 확인한 후 다시 시도해 주세요."
+  "catalogLoadFailed": "카메라 정보를 불러오지 못했습니다. 통신 상태를 확인한 후 다시 시도해 주세요.",
+  "tsunamiCamerasTitle": "지진해일 예보 구역 해안의 카메라",
+  "tsunamiCamerasNote": "발표 대상 해안에 가까운 카메라입니다. 바다 속이나 해안 부근은 위험합니다. 해안이나 강에 가까이 가지 마십시오.",
+  "tsunamiAreaNoCameras": "이 구역의 해안 근처에 카메라가 없습니다",
+  "tsunamiNoTargets": "대상 구역이 없습니다",
+  "tsunamiKindMajor": "대형 지진해일 경보",
+  "tsunamiKindWarning": "지진해일 경보",
+  "tsunamiKindAdvisory": "지진해일 주의보",
+  "tsunamiKindForecast": "지진해일 예보 (약간의 해수면 변동)",
+  "tsunamiExpectedHeight": "예상되는 지진해일 최대 높이 {height}",
+  "tsunamiHeightM": "{h}m",
+  "tsunamiHeightUnder": "{h}m 미만",
+  "tsunamiHeightOver": "{h}m 초과",
+  "tsunamiHeightHuge": "거대",
+  "tsunamiHeightHigh": "높음",
+  "tsunamiFromCoast": "해안에서 {km}km"
 }

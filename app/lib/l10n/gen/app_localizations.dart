@@ -5679,6 +5679,96 @@ abstract class AppLocalizations {
   /// In ja, this message translates to:
   /// **'カメラの情報を読み込めませんでした。通信状況を確かめて、もう一度お試しください。'**
   String get catalogLoadFailed;
+
+  /// No description provided for @tsunamiCamerasTitle.
+  ///
+  /// In ja, this message translates to:
+  /// **'津波の対象の海岸にあるカメラ'**
+  String get tsunamiCamerasTitle;
+
+  /// No description provided for @tsunamiCamerasNote.
+  ///
+  /// In ja, this message translates to:
+  /// **'発表の対象になっている海岸に近いカメラです。海の中や海岸付近は危険です。海岸や川には近づかないでください。'**
+  String get tsunamiCamerasNote;
+
+  /// No description provided for @tsunamiAreaNoCameras.
+  ///
+  /// In ja, this message translates to:
+  /// **'この区域の海岸に近いカメラはありません'**
+  String get tsunamiAreaNoCameras;
+
+  /// No description provided for @tsunamiNoTargets.
+  ///
+  /// In ja, this message translates to:
+  /// **'対象の区域はありません'**
+  String get tsunamiNoTargets;
+
+  /// No description provided for @tsunamiKindMajor.
+  ///
+  /// In ja, this message translates to:
+  /// **'大津波警報'**
+  String get tsunamiKindMajor;
+
+  /// No description provided for @tsunamiKindWarning.
+  ///
+  /// In ja, this message translates to:
+  /// **'津波警報'**
+  String get tsunamiKindWarning;
+
+  /// No description provided for @tsunamiKindAdvisory.
+  ///
+  /// In ja, this message translates to:
+  /// **'津波注意報'**
+  String get tsunamiKindAdvisory;
+
+  /// No description provided for @tsunamiKindForecast.
+  ///
+  /// In ja, this message translates to:
+  /// **'津波予報（若干の海面変動）'**
+  String get tsunamiKindForecast;
+
+  /// No description provided for @tsunamiExpectedHeight.
+  ///
+  /// In ja, this message translates to:
+  /// **'予想される津波の高さ {height}'**
+  String tsunamiExpectedHeight(String height);
+
+  /// No description provided for @tsunamiHeightM.
+  ///
+  /// In ja, this message translates to:
+  /// **'{h}m'**
+  String tsunamiHeightM(String h);
+
+  /// No description provided for @tsunamiHeightUnder.
+  ///
+  /// In ja, this message translates to:
+  /// **'{h}m未満'**
+  String tsunamiHeightUnder(String h);
+
+  /// No description provided for @tsunamiHeightOver.
+  ///
+  /// In ja, this message translates to:
+  /// **'{h}m超'**
+  String tsunamiHeightOver(String h);
+
+  /// No description provided for @tsunamiHeightHuge.
+  ///
+  /// In ja, this message translates to:
+  /// **'巨大'**
+  String get tsunamiHeightHuge;
+
+  /// No description provided for @tsunamiHeightHigh.
+  ///
+  /// In ja, this message translates to:
+  /// **'高い'**
+  String get tsunamiHeightHigh;
+
+  /// No description provided for @tsunamiFromCoast.
+  ///
+  /// In ja, this message translates to:
+  /// **'海岸から{km}km'**
+  String tsunamiFromCoast(String km);
 }
 
 class _AppLocalizationsDelegate
