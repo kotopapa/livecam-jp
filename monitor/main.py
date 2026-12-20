@@ -29,6 +29,7 @@ except ImportError:
     pass
 
 from crawler.sources.base import mount_legacy_tls
+from crawler.sources.page_latest import is_page_latest
 from monitor.domestic import is_domestic_only, merge_domestic
 from monitor.check import (ERROR_AFTER_FAILURES, USER_AGENT, check_camera, list_live_in_streams, pick_live_stream,
                            resolve_youtube_channel_live)
@@ -344,7 +345,8 @@ def run(shard: str | None = None, domestic: bool = False) -> int:
     ref_cams = [c for c in all_cameras
                 if c.get("review", {}).get("status") == "approved"
                 and c["feed"]["type"] in ("thr_camxml", "camidx_latest", "kochi_suibo", "sizenken", "yachiyo_kansen")
-                and urlparse(c["feed"]["url"]).netloc != MIYAGI_KASEN_HOST]
+                and urlparse(c["feed"]["url"]).netloc != MIYAGI_KASEN_HOST
+                and not is_page_latest(c["feed"]["url"])]
     if ref_cams:
         from crawler.sources.kochi_suibo import resolve_image_url as kochi_resolve
         from crawler.sources.sizenken import resolve_image_url as sizenken_resolve
@@ -388,6 +390,47 @@ def run(shard: str | None = None, domestic: bool = False) -> int:
         for cam in cameras:
             if cam["id"] in ref_by_id:
                 cam["_resolved_image"] = ref_by_id[cam["id"]]
+
+    # 都度解決型feed（掲載ページに毎回変わる画像 URL が埋まっているサイト。広島市 道守人・琵琶湖大橋）:
+    # 1 ページに複数台が載るので、ページごとに 1 回だけ取って全台を解決する。
+    # 取れなかった回は前回の image_url を保つ
+    pl_cams = [c for c in all_cameras
+               if c.get("review", {}).get("status") == "approved"
+               and c["feed"]["type"] == "camidx_latest"
+               and is_page_latest(c["feed"]["url"])
+               and c["feed"].get("camera_ref")]
+    if pl_cams:
+        from crawler.sources.page_latest import resolve_all as page_latest_resolve
+        pl_by_id = {}
+        for page_url in sorted({c["feed"]["url"] for c in pl_cams}):
+            host = urlparse(page_url).netloc
+            try:
+                throttle.acquire(host)
+                try:
+                    resp = session.get(page_url, timeout=30)
+                finally:
+                    throttle.release(host)
+            except requests.RequestException as e:
+                print(f"掲載ページの解決失敗 {page_url}: {e}", file=sys.stderr)
+                continue
+            if resp.status_code != 200:
+                continue
+            hits = page_latest_resolve(page_url, resp.text)
+            for cam in pl_cams:
+                hit = hits.get(cam["feed"]["camera_ref"]) if cam["feed"]["url"] == page_url else None
+                if not hit:
+                    continue
+                cam["_resolved_image"] = {"url": hit[0], "time": hit[1]}
+                pl_by_id[cam["id"]] = cam["_resolved_image"]
+                st = statuses.setdefault(cam["id"], {
+                    "state": "unknown", "last_ok_at": None,
+                    "http_status": None, "frozen_since": None,
+                    "consecutive_failures": 0, "avg_interval_sec": None,
+                })
+                st["image_url"], st["image_time"] = hit
+        for cam in cameras:
+            if cam["id"] in pl_by_id:
+                cam["_resolved_image"] = pl_by_id[cam["id"]]
 
     # 都度解決型feed（宮城県 河川カメラ）: 撮影時刻は全台共通なので、1 台分だけ問い合わせて
     # 残りは同じ時刻で組み立てる。問い合わせに失敗した回は前回の image_url を保つ

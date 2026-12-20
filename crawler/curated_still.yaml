@@ -31903,39 +31903,42 @@ cameras:
     image_url: https://www.ncv.co.jp/livecamera/yonezawa/camera006.jpg
     page_url: "https://www.ncv.co.jp/yonezawa/"
     note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山形県米沢市大町４丁目'
-  - id: curated-still-lcdb-5ef7f228
-    name: 山口県道32号萩秋芳線雲雀峠
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 34.29954
-    lng: 131.377338
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now4.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図中心(概略)。所在地: 山口県萩市明木'
-  - id: curated-still-lcdb-8d73967e
-    name: 国道262号小木原
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 34.244222
-    lng: 131.501944
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now6.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県萩市佐々並小木原 山口県山口市宮野上'
-  - id: curated-still-lcdb-e0560f30
-    name: 国道262号釿切
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 34.312532
-    lng: 131.451211
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now5.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県萩市明木釿切'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-5ef7f228
+  #   name: 山口県道32号萩秋芳線雲雀峠
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 34.29954
+  #   lng: 131.377338
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now4.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図中心(概略)。所在地: 山口県萩市明木'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-8d73967e
+  #   name: 国道262号小木原
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 34.244222
+  #   lng: 131.501944
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now6.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県萩市佐々並小木原 山口県山口市宮野上'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-e0560f30
+  #   name: 国道262号釿切
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 34.312532
+  #   lng: 131.451211
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now5.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県萩市明木釿切'
   - id: curated-still-lcdb-42abce15
     name: 光市上空天気島田川上流方面
     operator: Kビジョン
@@ -31956,94 +31959,102 @@ cameras:
     image_url: https://cam.kvision.ne.jp/img/hkrcam2.jpg
     page_url: https://cam.kvision.ne.jp/hikari/
     note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図中心(概略)。所在地: 山口県光市虹ケ丘2丁目8'
-  - id: curated-still-lcdb-2ef00239
-    name: 山口県道15号岩国玖珂線欽明路峠
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 34.118182
-    lng: 132.123467
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now3.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県岩国市柱野'
-  - id: curated-still-lcdb-fd014a4c
-    name: 国道490号長登橋
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 34.255083
-    lng: 131.348111
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now9.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県美祢市美東町絵堂'
-  - id: curated-still-lcdb-316baebb
-    name: 国道491号大寧寺
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 34.319
-    lng: 131.155417
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now11.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県長門市深川湯本門前'
-  - id: curated-still-lcdb-d8d13c81
-    name: 国道315号河内峠
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 34.330183
-    lng: 131.755164
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now2.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図中心(概略)。所在地: 山口県周南市大潮'
-  - id: curated-still-lcdb-0d5adc95
-    name: 山口県道6号山口宇部線栄川運河橋
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 33.96186
-    lng: 131.227298
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now8.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県宇部市藤曲 山口県宇部市小串'
-  - id: curated-still-lcdb-a6723338
-    name: 国道315号栃山
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 34.367222
-    lng: 131.724444
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now1.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県山口市阿東徳佐下'
-  - id: curated-still-lcdb-114748e0
-    name: 山口県道6号山口宇部線阿知須高架橋
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 34.017225
-    lng: 131.331359
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now10.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県山口市阿知須'
-  - id: curated-still-lcdb-e48e0491
-    name: 山口県道6号山口宇部線四十八瀬川橋
-    operator: 山口県道路整備課
-    category: road
-    prefecture: '35'
-    lat: 34.117818
-    lng: 131.390593
-    accuracy: exact   # 2026-10-04 座標見直し
-    image_url: http://road.pref.yamaguchi.jp/CCS/now7.jpg
-    page_url: http://road.pref.yamaguchi.jp/
-    note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県山口市小郡上郷'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-2ef00239
+  #   name: 山口県道15号岩国玖珂線欽明路峠
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 34.118182
+  #   lng: 132.123467
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now3.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県岩国市柱野'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-fd014a4c
+  #   name: 国道490号長登橋
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 34.255083
+  #   lng: 131.348111
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now9.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県美祢市美東町絵堂'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-316baebb
+  #   name: 国道491号大寧寺
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 34.319
+  #   lng: 131.155417
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now11.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県長門市深川湯本門前'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-d8d13c81
+  #   name: 国道315号河内峠
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 34.330183
+  #   lng: 131.755164
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now2.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図中心(概略)。所在地: 山口県周南市大潮'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-0d5adc95
+  #   name: 山口県道6号山口宇部線栄川運河橋
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 33.96186
+  #   lng: 131.227298
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now8.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県宇部市藤曲 山口県宇部市小串'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-a6723338
+  #   name: 国道315号栃山
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 34.367222
+  #   lng: 131.724444
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now1.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県山口市阿東徳佐下'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-114748e0
+  #   name: 山口県道6号山口宇部線阿知須高架橋
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 34.017225
+  #   lng: 131.331359
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now10.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県山口市阿知須'
+  # 2026-12-20 退役: 配信元の利用条件により掲載を取りやめ
+  # - id: curated-still-lcdb-e48e0491
+  #   name: 山口県道6号山口宇部線四十八瀬川橋
+  #   operator: 山口県道路整備課
+  #   category: road
+  #   prefecture: '35'
+  #   lat: 34.117818
+  #   lng: 131.390593
+  #   accuracy: exact   # 2026-10-04 座標見直し
+  #   image_url: http://road.pref.yamaguchi.jp/CCS/now7.jpg
+  #   page_url: http://road.pref.yamaguchi.jp/
+  #   note: 'ライブカメラDB索引経由で一次ソースを確認。座標は地図マーカー実位置。所在地: 山口県山口市小郡上郷'
   - id: curated-still-lcdb-1865e5dc
     name: 黒桂河内川早川合流点
     operator: 富士川砂防事務所
@@ -89465,3 +89476,483 @@ cameras:
     page_url: "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
     refresh_sec: 600
     note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  # ---- 2026-12-20 広島市 道守人 と 琵琶湖大橋（都度解決型。feed_type は camidx_latest を流用） ----
+  - id: curated-rd-s-michimorito-ca-012
+    name: "広島市安佐北区 狩留家JRアンダー（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.481969
+    lng: 132.574958
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asakita/"
+    camera_ref: "CA-012"
+    image_url: "https://kouiki-nw.jp/asakita/"
+    page_url: "https://kouiki-nw.jp/asakita/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-035
+    name: "広島市安佐北区 可部町勝木2（幕之内トンネル東）（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.541961
+    lng: 132.460242
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asakita/"
+    camera_ref: "CA-035"
+    image_url: "https://kouiki-nw.jp/asakita/"
+    page_url: "https://kouiki-nw.jp/asakita/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-036
+    name: "広島市安佐北区 可部町勝木1（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.53966
+    lng: 132.467238
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asakita/"
+    camera_ref: "CA-036"
+    image_url: "https://kouiki-nw.jp/asakita/"
+    page_url: "https://kouiki-nw.jp/asakita/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-037
+    name: "広島市安佐北区 安佐町鈴張3（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.594938
+    lng: 132.483645
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asakita/"
+    camera_ref: "CA-037"
+    image_url: "https://kouiki-nw.jp/asakita/"
+    page_url: "https://kouiki-nw.jp/asakita/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-038
+    name: "広島市安佐北区 安佐町小河内（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.56268
+    lng: 132.39049
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asakita/"
+    camera_ref: "CA-038"
+    image_url: "https://kouiki-nw.jp/asakita/"
+    page_url: "https://kouiki-nw.jp/asakita/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-048
+    name: "広島市安佐北区 安佐町飯室（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.547869
+    lng: 132.43831
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asakita/"
+    camera_ref: "CA-048"
+    image_url: "https://kouiki-nw.jp/asakita/"
+    page_url: "https://kouiki-nw.jp/asakita/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-059
+    name: "広島市安佐北区 小田JRアンダー（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.44674
+    lng: 132.492014
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asakita/"
+    camera_ref: "CA-059"
+    image_url: "https://kouiki-nw.jp/asakita/"
+    page_url: "https://kouiki-nw.jp/asakita/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-073
+    name: "広島市安佐北区 安佐町久地(大川橋付近)（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.531754
+    lng: 132.410086
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asakita/"
+    camera_ref: "CA-073"
+    image_url: "https://kouiki-nw.jp/asakita/"
+    page_url: "https://kouiki-nw.jp/asakita/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-076
+    name: "広島市安佐北区 安佐町鈴張2（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.592698
+    lng: 132.483687
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asakita/"
+    camera_ref: "CA-076"
+    image_url: "https://kouiki-nw.jp/asakita/"
+    page_url: "https://kouiki-nw.jp/asakita/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-077
+    name: "広島市安佐北区 安佐町鈴張１（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.592768
+    lng: 132.483811
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asakita/"
+    camera_ref: "CA-077"
+    image_url: "https://kouiki-nw.jp/asakita/"
+    page_url: "https://kouiki-nw.jp/asakita/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-029
+    name: "広島市安佐南区 山本口JRアンダー（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.4348462
+    lng: 132.458843
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asaminami/"
+    camera_ref: "CA-029"
+    image_url: "https://kouiki-nw.jp/asaminami/"
+    page_url: "https://kouiki-nw.jp/asaminami/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-055
+    name: "広島市安佐南区 大塚西三丁目（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.442947
+    lng: 132.401841
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asaminami/"
+    camera_ref: "CA-055"
+    image_url: "https://kouiki-nw.jp/asaminami/"
+    page_url: "https://kouiki-nw.jp/asaminami/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-056
+    name: "広島市安佐南区 伴西五丁目（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.456969
+    lng: 132.3766
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asaminami/"
+    camera_ref: "CA-056"
+    image_url: "https://kouiki-nw.jp/asaminami/"
+    page_url: "https://kouiki-nw.jp/asaminami/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-057
+    name: "広島市安佐南区 伴西町桜ヶ峠（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.45879
+    lng: 132.350669
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asaminami/"
+    camera_ref: "CA-057"
+    image_url: "https://kouiki-nw.jp/asaminami/"
+    page_url: "https://kouiki-nw.jp/asaminami/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-058
+    name: "広島市安佐南区 沼田町阿戸（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.500385
+    lng: 132.385891
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asaminami/"
+    camera_ref: "CA-058"
+    image_url: "https://kouiki-nw.jp/asaminami/"
+    page_url: "https://kouiki-nw.jp/asaminami/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-069
+    name: "広島市安佐南区 大塚西六丁目(広域公園テニスコート前)（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.446915
+    lng: 132.390771
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asaminami/"
+    camera_ref: "CA-069"
+    image_url: "https://kouiki-nw.jp/asaminami/"
+    page_url: "https://kouiki-nw.jp/asaminami/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-070
+    name: "広島市安佐南区 伴北六丁目(久地通り・若葉台入口)（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.483983
+    lng: 132.399011
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asaminami/"
+    camera_ref: "CA-070"
+    image_url: "https://kouiki-nw.jp/asaminami/"
+    page_url: "https://kouiki-nw.jp/asaminami/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-071
+    name: "広島市安佐南区 上安七丁目(安佐動物公園下)（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.486911
+    lng: 132.441644
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asaminami/"
+    camera_ref: "CA-071"
+    image_url: "https://kouiki-nw.jp/asaminami/"
+    page_url: "https://kouiki-nw.jp/asaminami/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-072
+    name: "広島市安佐南区 上安町(鯛之迫ループ橋付近)（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.489814
+    lng: 132.457782
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/asaminami/"
+    camera_ref: "CA-072"
+    image_url: "https://kouiki-nw.jp/asaminami/"
+    page_url: "https://kouiki-nw.jp/asaminami/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-015
+    name: "広島市佐伯区 五日市町石内（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.427
+    lng: 132.398
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/saeki/"
+    camera_ref: "CA-015"
+    image_url: "https://kouiki-nw.jp/saeki/"
+    page_url: "https://kouiki-nw.jp/saeki/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-016
+    name: "広島市佐伯区 湯来町葛原_大古谷トンネル(上り)（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.435
+    lng: 132.306
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/saeki/"
+    camera_ref: "CA-016"
+    image_url: "https://kouiki-nw.jp/saeki/"
+    page_url: "https://kouiki-nw.jp/saeki/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-017
+    name: "広島市佐伯区 湯来町伏谷_川角トンネル(下り)（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.437
+    lng: 132.299
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/saeki/"
+    camera_ref: "CA-017"
+    image_url: "https://kouiki-nw.jp/saeki/"
+    page_url: "https://kouiki-nw.jp/saeki/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-018
+    name: "広島市佐伯区 湯来町伏谷_大森（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.452
+    lng: 132.287
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/saeki/"
+    camera_ref: "CA-018"
+    image_url: "https://kouiki-nw.jp/saeki/"
+    page_url: "https://kouiki-nw.jp/saeki/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-019
+    name: "広島市佐伯区 湯来町和田_湯来出張所前（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.488
+    lng: 132.274
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/saeki/"
+    camera_ref: "CA-019"
+    image_url: "https://kouiki-nw.jp/saeki/"
+    page_url: "https://kouiki-nw.jp/saeki/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-020
+    name: "広島市佐伯区 湯来町和田（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.492
+    lng: 132.282
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/saeki/"
+    camera_ref: "CA-020"
+    image_url: "https://kouiki-nw.jp/saeki/"
+    page_url: "https://kouiki-nw.jp/saeki/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-021
+    name: "広島市佐伯区 湯来町下（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.547
+    lng: 132.332
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/saeki/"
+    camera_ref: "CA-021"
+    image_url: "https://kouiki-nw.jp/saeki/"
+    page_url: "https://kouiki-nw.jp/saeki/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-022
+    name: "広島市佐伯区 湯来町伏谷（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.47869
+    lng: 132.274056
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/saeki/"
+    camera_ref: "CA-022"
+    image_url: "https://kouiki-nw.jp/saeki/"
+    page_url: "https://kouiki-nw.jp/saeki/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-023
+    name: "広島市佐伯区 湯来町多田打尾谷（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.501335
+    lng: 132.230214
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/saeki/"
+    camera_ref: "CA-023"
+    image_url: "https://kouiki-nw.jp/saeki/"
+    page_url: "https://kouiki-nw.jp/saeki/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-michimorito-ca-024
+    name: "広島市佐伯区 湯来町多田大谷（道守人）"
+    operator: "広島市（道守人）"
+    category: road
+    prefecture: "34"
+    lat: 34.441171
+    lng: 132.203171
+    accuracy: exact
+    feed_type: camidx_latest
+    feed_url: "https://kouiki-nw.jp/saeki/"
+    camera_ref: "CA-024"
+    image_url: "https://kouiki-nw.jp/saeki/"
+    page_url: "https://kouiki-nw.jp/saeki/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。画像 URL に撮影時刻が入るため都度解決（crawler/sources/page_latest.py）。座標は区ページの地図の値"
+
+  - id: curated-rd-s-biwako-ohashi
+    name: "琵琶湖大橋（滋賀県道路公社）"
+    operator: "滋賀県道路公社"
+    category: road
+    prefecture: "25"
+    lat: 35.115341
+    lng: 135.958115
+    feed_type: camidx_latest
+    feed_url: "https://www.shiga-dourokousha.or.jp/"
+    camera_ref: "live_picture"
+    image_url: "https://www.shiga-dourokousha.or.jp/"
+    page_url: "https://www.shiga-dourokousha.or.jp/"
+    refresh_sec: 60
+    note: "2026-12-20 道路カメラ再調査。トップページの画像名が毎回変わるため都度解決（crawler/sources/page_latest.py）。座標は守山側料金所付近の推定"

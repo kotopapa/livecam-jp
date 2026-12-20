@@ -711,3 +711,23 @@ def test_curated_youtube_live_match(monkeypatch):
     assert feeds["a"]["live_match"] == ["道頓堀"]
     assert feeds["b"]["live_match"] == ["伊丹", "Itami"]
     assert "live_match" not in feeds["c"]
+
+
+def test_page_latest_resolves_changing_image_urls():
+    from crawler.sources.page_latest import is_page_latest, resolve_all
+    html = (FIXTURES / "michimorito_asakita.html").read_text(encoding="utf-8")
+    hits = resolve_all("https://kouiki-nw.jp/asakita/", html)
+    assert len(hits) == 2
+    url, when = hits["CA-012"]
+    assert url == "https://kouiki-nw.jp/pic/image/Michimorito/CA-012/20261220_173001.jpg"
+    assert when == "2026-12-20 17:30:01"
+    top = (FIXTURES / "biwako_top.html").read_text(encoding="utf-8")
+    url, when = resolve_all("https://www.shiga-dourokousha.or.jp/", top)["live_picture"]
+    assert url == "https://www.shiga-dourokousha.or.jp/pg/live_photo/live26122017365400.jpg"
+    assert when == "2026-12-20 17:36:54"
+    assert is_page_latest("https://kouiki-nw.jp/saeki/")
+    assert not is_page_latest("https://mizubousai.city.yokohama.lg.jp/x_latest.idx")
+    # 同じカメラの画像が複数並んでいたら新しいほうを採る
+    two = html + '<img src="https://kouiki-nw.jp/pic/image/Michimorito/CA-012/20261220_174001.jpg">'
+    assert resolve_all("https://kouiki-nw.jp/asakita/", two)["CA-012"][1] == "2026-12-20 17:40:01"
+    assert resolve_all("https://kouiki-nw.jp/asakita/", "<html></html>") == {}
