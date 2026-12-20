@@ -28113,3 +28113,1003 @@ cameras:
     lng: 139.093795
     accuracy: exact
     note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 15 時台 JST watch ページで isLiveNow:true / playableInEmbed:false を確認"
+
+  # ---- 2026-12-20 道路カメラ再調査（YouTube。livecamera24 東北・日立市・関東・北海道・下関ほか。ユーザー判断で採用） ----
+  - id: curated-vo-lc24-06-675f4204
+    name: "山形市嶋北（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCoaHhmFoh62o-XbBWTlU_tA"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.286194
+    lng: 140.322983
+    note: "2026-12-20 道路カメラ再調査。同日の枠 JQiY_AOHYis は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-d68ca96b
+    name: "山形市蔵王大鳥居前（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCIjDsBs3CLJ2gKPGElAw_-w"
+    category: "road"
+    prefecture: "06"
+    lat: 38.17432
+    lng: 140.417908
+    note: "2026-12-20 道路カメラ再調査。同日の枠 dLoxiujyZ4U は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-cc12d1f5
+    name: "山形市明石堂国道348号線（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCe-Z3he9bp1FecLmjfpybxQ"
+    category: "road"
+    prefecture: "06"
+    lat: 38.228951
+    lng: 140.292892
+    note: "2026-12-20 道路カメラ再調査。同日の枠 6l2lL85ivK0 は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-7c970083
+    name: "山形市土坂（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC8cjujPteqygimJRmPIaauQ"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.202835
+    lng: 140.382416
+    note: "2026-12-20 道路カメラ再調査。同日の枠 oiB1fd2AgVo は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-b7dd80f1
+    name: "東置賜郡川西町中小松役場前（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCRsHAp0IxQBh3OdtDAjnzmQ"
+    category: "road"
+    prefecture: "06"
+    lat: 38.005203
+    lng: 140.053177
+    note: "2026-12-20 道路カメラ再調査。同日の枠 k4pHSyOB2yY は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-c47fe6a6
+    name: "山形市あかねヶ丘大通り（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCYIeyV3IiuVpP0ZNCByRrAA"
+    category: "road"
+    prefecture: "06"
+    lat: 38.250198
+    lng: 140.31131
+    note: "2026-12-20 道路カメラ再調査。同日の枠 ylSEPbfujjE は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-7e5d0ce7
+    name: "山形市南四番町交差点（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC3qt-g1EFkJcOZ3deHMWo-g"
+    category: "road"
+    prefecture: "06"
+    lat: 38.234016
+    lng: 140.324738
+    note: "2026-12-20 道路カメラ再調査。同日の枠 wiUVUuirXSw は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-15c27315
+    name: "山形市松見町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCKCbymXKXb6tau-wtdftB4w"
+    category: "road"
+    prefecture: "06"
+    lat: 38.230652
+    lng: 140.339157
+    note: "2026-12-20 道路カメラ再調査。同日の枠 LdiyhqkrUrw は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-b97ac57a
+    name: "山形市飯塚町字中河原（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCf0IPL0Ec6_bzBz3IRkYz9w"
+    category: "road"
+    prefecture: "06"
+    lat: 38.258057
+    lng: 140.281708
+    note: "2026-12-20 道路カメラ再調査。同日の枠 173SJTqOtGU は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-c5a0541a
+    name: "酒田市下安町鳥海山（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCCV3JvqX4WBfMKnBHl4NiEQ"
+    category: "scenic"
+    prefecture: "06"
+    lat: 38.928802
+    lng: 139.856277
+    note: "2026-12-20 道路カメラ再調査。同日の枠 7PtFB3TeDfs は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-2e8d47a1
+    name: "東置賜郡高畠町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCozsIg6DaQfPg4fnjtWzeKg"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.002182
+    lng: 140.18895
+    note: "2026-12-20 道路カメラ再調査。同日の枠 a-EaRvuw67o は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-af1b52c3
+    name: "山形市平久保（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCon_cNnqDL2J7dyRscgbIRg"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.286625
+    lng: 140.35347
+    note: "2026-12-20 道路カメラ再調査。同日の枠 r2fyZjHjIi4 は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-552baa3f
+    name: "酒田市下安町お天気（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCN_0y4Ew7zX9RFO8oTugfiw"
+    embed: false
+    category: "sky"
+    prefecture: "06"
+    lat: 38.928802
+    lng: 139.856277
+    note: "2026-12-20 道路カメラ再調査。同日の枠 9xivjpZqzh8 は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-0dd85e15
+    name: "東根市神町西野原（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCFeUJMwl6xxjbJYzJmjXrUA"
+    category: "road"
+    prefecture: "06"
+    lat: 38.420059
+    lng: 140.377518
+    note: "2026-12-20 道路カメラ再調査。同日の枠 I_58Q7muuiY は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-997e7d7f
+    name: "鶴岡市白山興野（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC_-J3LsGHI0aIynwLinVFwA"
+    category: "road"
+    prefecture: "06"
+    lat: 38.726627
+    lng: 139.787354
+    note: "2026-12-20 道路カメラ再調査。同日の枠 DFA-cftsdlo は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-600d7e35
+    name: "寒河江市新山町国道112号線交差点（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCAu2i65tMlkS-yFj_Xy0emA"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.37122
+    lng: 140.293198
+    note: "2026-12-20 道路カメラ再調査。同日の枠 pJANBodUDYQ は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-94123776
+    name: "山形市下条五叉路付近国道112号線（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCmpVGb0ifDfo8aHsZG89bqw"
+    category: "road"
+    prefecture: "06"
+    lat: 38.263119
+    lng: 140.326889
+    note: "2026-12-20 道路カメラ再調査。同日の枠 Lb6LaDlS86I は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-fcb7351b
+    name: "山形市松栄県道17号線（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC5NDEEBTMfhUbuaqdqWW_-Q"
+    category: "road"
+    prefecture: "06"
+    lat: 38.240463
+    lng: 140.296234
+    note: "2026-12-20 道路カメラ再調査。同日の枠 mJ9-48Q3QDY は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-6474632c
+    name: "天童市交り江交差点（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC1ECUslq_cP7ueTqfVX0ARQ"
+    category: "road"
+    prefecture: "06"
+    lat: 38.364693
+    lng: 140.368637
+    note: "2026-12-20 道路カメラ再調査。同日の枠 i1ImxSM52eI は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-1638e7c2
+    name: "村山市中央交差点（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCvdxafUfb2sOvjDJ32ssLFA"
+    category: "road"
+    prefecture: "06"
+    lat: 38.482368
+    lng: 140.380875
+    note: "2026-12-20 道路カメラ再調査。同日の枠 q1aIZ-ZDGjU は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-0d7022e2
+    name: "寒河江市大字日田字五反交差点（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC1YjUF-O7LSDukozFOJ4lUA"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.373066
+    lng: 140.29628
+    note: "2026-12-20 道路カメラ再調査。同日の枠 WmNrKCP4RLE は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-07-a49f6c9a
+    name: "福島市八木田中島（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCUcFtmwrf2GUmVUOwbzhNGA"
+    embed: false
+    category: "road"
+    prefecture: "07"
+    lat: 37.749786
+    lng: 140.445587
+    note: "2026-12-20 道路カメラ再調査。同日の枠 DmifHn5WyeE は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-07-9aa43b60
+    name: "いわき市常磐西郷町銭田（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCZTx2ByQyhOGN-LzOvK0AEQ"
+    embed: false
+    category: "road"
+    prefecture: "07"
+    lat: 36.986816
+    lng: 140.864014
+    note: "2026-12-20 道路カメラ再調査。同日の枠 edeBplEemCg は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-07-fe06e5ca
+    name: "いわき市内郷内町磐堰（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCK9vEANhmcOWju5BiBw0kiw"
+    embed: false
+    category: "road"
+    prefecture: "07"
+    lat: 37.037624
+    lng: 140.848694
+    note: "2026-12-20 道路カメラ再調査。同日の枠 8-raL3b8_B4 は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-02-c5bd62d4
+    name: "弘前市五十石町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCfZqmi0r_LT_plbd5W_ruwA"
+    embed: false
+    category: "road"
+    prefecture: "02"
+    lat: 40.609268
+    lng: 140.46077
+    note: "2026-12-20 道路カメラ再調査。同日の枠 --h0-QgYC_g は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-02-d9e390cd
+    name: "平川市津軽富士が見える（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC2EgeQFxxC4qcujHIvn9h3g"
+    embed: false
+    category: "scenic"
+    prefecture: "02"
+    lat: 40.58374
+    lng: 140.567123
+    note: "2026-12-20 道路カメラ再調査。同日の枠 sT0zJUVCYXA は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-02-39b6ea2a
+    name: "平川市猿賀石林（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCsY0cfpsQ79Qg-NpFMf_4Bw"
+    embed: false
+    category: "road"
+    prefecture: "02"
+    lat: 40.614559
+    lng: 140.561249
+    note: "2026-12-20 道路カメラ再調査。同日の枠 7cgeaKz6DvU は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-02-3d984cf3
+    name: "黒石市緑ケ丘（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCrAEi5eZ4JWNCrjvX_eXplg"
+    embed: false
+    category: "road"
+    prefecture: "02"
+    lat: 40.66515
+    lng: 140.596603
+    note: "2026-12-20 道路カメラ再調査。同日の枠 z_AjU1JvRGw は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-02-9eeb20c6
+    name: "八戸市大字新井田松山下野場（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCTWbzCPoTcNj4KHF1M-qKSw"
+    embed: false
+    category: "road"
+    prefecture: "02"
+    lat: 40.501587
+    lng: 141.531906
+    note: "2026-12-20 道路カメラ再調査。同日の枠 EpiDi9QOqUY は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-03-4054b179
+    name: "胆沢郡金ケ崎駅前（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCLo7Mgzgq16epu24mfRfB2A"
+    embed: false
+    category: "road"
+    prefecture: "03"
+    lat: 39.195747
+    lng: 141.116333
+    note: "2026-12-20 道路カメラ再調査。同日の枠 9_Xr4z3ol7I は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-03-5ec29f5d
+    name: "盛岡市川目（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCmk5MmEw60YTGf8zZ64IBng"
+    category: "road"
+    prefecture: "03"
+    lat: 39.674328
+    lng: 141.227753
+    note: "2026-12-20 道路カメラ再調査。同日の枠 Hj_SS4WCbEo は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-03-33852710
+    name: "久慈市十八日町 市日通り（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCgRRl07P2e_1DYnsI-pafFA"
+    embed: false
+    category: "road"
+    prefecture: "03"
+    lat: 40.191875
+    lng: 141.765121
+    note: "2026-12-20 道路カメラ再調査。同日の枠 z8wnujFO32U は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-03-9e869687
+    name: "北上市青柳町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC_4KJz0WfTmi4VToTU1dh-w"
+    embed: false
+    category: "road"
+    prefecture: "03"
+    lat: 39.284157
+    lng: 141.120834
+    note: "2026-12-20 道路カメラ再調査。同日の枠 rvTb8OS0sY8 は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-03-b8604b8f
+    name: "久慈市十八日町交差点（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCk32M-T57pQouL_nHwFvwSA"
+    embed: false
+    category: "road"
+    prefecture: "03"
+    lat: 40.191875
+    lng: 141.765121
+    note: "2026-12-20 道路カメラ再調査。同日の枠 Q5qE4aIURNI は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-04-dd4dbac0
+    name: "仙台市若林区大和町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCg2RVCdVRvupNzwCV74rq-g"
+    embed: false
+    category: "road"
+    prefecture: "04"
+    lat: 38.247845
+    lng: 140.906952
+    note: "2026-12-20 道路カメラ再調査。同日の枠 2y8ILekE35M は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-04-e5001282
+    name: "名取市高舘熊野堂字岩口上（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCvK9xkx9n_3giYtgtjW_hEg"
+    embed: false
+    category: "road"
+    prefecture: "04"
+    lat: 38.202694
+    lng: 140.83934
+    note: "2026-12-20 道路カメラ再調査。同日の枠 LrYxTozQzOE は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-04-f9118079
+    name: "仙台市泉区（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCGHj5VHDEJZ3YItFyXb3IRw"
+    embed: false
+    category: "road"
+    prefecture: "04"
+    lat: 38.326344
+    lng: 140.881287
+    note: "2026-12-20 道路カメラ再調査。同日の枠 UOTcvXnBWh0 は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-04-29c338ff
+    name: "白石市南蔵王七ヶ宿線（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UClntgdEdCD2i8HpwQdaPohQ"
+    category: "road"
+    prefecture: "04"
+    lat: 37.999523
+    lng: 140.619278
+    note: "2026-12-20 道路カメラ再調査。同日の枠 0HyvNjBMaZE は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-04-88cf5a02
+    name: "白石市福岡深谷二ノ萱（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCjsZw4tItAEOHyRieEq629Q"
+    category: "road"
+    prefecture: "04"
+    lat: 38.061996
+    lng: 140.58725
+    note: "2026-12-20 道路カメラ再調査。同日の枠 YS09X9hrAkE は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-02-a2c62f93
+    name: "八戸市小中野（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCPPvDfMn1cvOBbH0NsCJi0Q"
+    category: "road"
+    prefecture: "02"
+    lat: 40.518078
+    lng: 141.50705
+    note: "2026-12-20 道路カメラ再調査。同日の枠 Opvtx34SjTc は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-02-caebd8f2
+    name: "弘前市大字上瓦ケ町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCZ0xkSJ-0fkvnHOoE5P4fBA"
+    category: "road"
+    prefecture: "02"
+    lat: 40.599968
+    lng: 140.476639
+    note: "2026-12-20 道路カメラ再調査。同日の枠 -vun9znfgp4 は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-02-60f30742
+    name: "八戸市 新井田川（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCezhtFu20U8pK6Oy1FXO2HA"
+    embed: false
+    category: "river"
+    prefecture: "02"
+    lat: 40.500313
+    lng: 141.536926
+    note: "2026-12-20 道路カメラ再調査。同日の枠 hoMXg4QxVjk は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-02-ae1bdc1b
+    name: "十和田市相坂（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCChzb4XBh2gh4YEkonuojWw"
+    category: "road"
+    prefecture: "02"
+    lat: 40.619038
+    lng: 141.254562
+    note: "2026-12-20 道路カメラ再調査。同日の枠 n8rcpROatsE は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-03-5e892e3b
+    name: "久慈市十八日町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCDIV2vDnol5wbD4LHa9D7gw"
+    category: "road"
+    prefecture: "03"
+    lat: 40.191875
+    lng: 141.765121
+    note: "2026-12-20 道路カメラ再調査。同日の枠 QxhC1Z8T-Lw は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-07-75dca770
+    name: "相馬市馬場野山越（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCur9Eaoj4n1MVyLJhOjOymA"
+    embed: false
+    category: "road"
+    prefecture: "07"
+    lat: 37.792496
+    lng: 140.929703
+    note: "2026-12-20 道路カメラ再調査。同日の枠 EuCjbFUZvGs は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-3b5fbf8f
+    name: "村山市楯岡荒町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCdEAepVYsk97KL6RkZjIf7g"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.47847
+    lng: 140.391464
+    note: "2026-12-20 道路カメラ再調査。同日の枠 ygm3FClYXHs は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-610ec7bd
+    name: "山形市七浦（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCcQPwq8gV4gL6qCd_A4-IcQ"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.303223
+    lng: 140.339279
+    note: "2026-12-20 道路カメラ再調査。同日の枠 JOqfbQgsyoE は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-0dbb5aaa
+    name: "山形市香澄町お天気（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCTJpL-SUZPFINBI6ELZV-RA"
+    embed: false
+    category: "sky"
+    prefecture: "06"
+    lat: 38.249424
+    lng: 140.329651
+    note: "2026-12-20 道路カメラ再調査。同日の枠 sxW5o4k0bF0 は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-28ff30b9
+    name: "山形市香澄町大通り（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCf1uT4OCEdGQT70WeHejMVw"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.249424
+    lng: 140.329651
+    note: "2026-12-20 道路カメラ再調査。同日の枠 HVvxmBJ461E は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-79a493cf
+    name: "米沢市六郷町西藤泉（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC-XZHMvs3-29C1I6I8G82aA"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 37.951256
+    lng: 140.095795
+    note: "2026-12-20 道路カメラ再調査。同日の枠 rXrTPWMDVJM は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-da6600f7
+    name: "酒田市中町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCBweEF83hTtC6SghmZhVx8g"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.916344
+    lng: 139.838181
+    note: "2026-12-20 道路カメラ再調査。同日の枠 Rhyrtq7cNIU は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-482d96d9
+    name: "新庄市沖の町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCkb_7iJqdP3HuLRTOTE6KWg"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.763569
+    lng: 140.30249
+    note: "2026-12-20 道路カメラ再調査。同日の枠 iT9FQmG1C2g は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-9ad8d656
+    name: "天童市総合運動公園付近（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC4CefFeCVVNdfl5-_-YOnNw"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.36224
+    lng: 140.37793
+    note: "2026-12-20 道路カメラ再調査。同日の枠 pmn6w8btKf4 は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-df975808
+    name: "天童市泉町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCXIeSfRl-RmOUtuXqSb56xQ"
+    category: "road"
+    prefecture: "06"
+    lat: 38.363136
+    lng: 140.38298
+    note: "2026-12-20 道路カメラ再調査。同日の枠 8TXq7DHWrts は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-6c8a1592
+    name: "天童市下荻野戸（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCVAqshIdDXPO8Eq-k3XTpmQ"
+    category: "road"
+    prefecture: "06"
+    lat: 38.323708
+    lng: 140.421036
+    note: "2026-12-20 道路カメラ再調査。同日の枠 Ic8UfE3C0qM は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-42ef647b
+    name: "長井市栄町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCGcl5vaRS01UvrD-vO1M2yg"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.107697
+    lng: 140.037567
+    note: "2026-12-20 道路カメラ再調査。同日の枠 WyhNoE4cj_8 は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-33b294c0
+    name: "長井市幸町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCo1cG1J1D9XNnafG48FM5Uw"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.1133
+    lng: 140.030106
+    note: "2026-12-20 道路カメラ再調査。同日の枠 Z9ydi4cd5Rw は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-9ce776e1
+    name: "長井市本町県道9号線（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCoT2am6UjKK0uMKUV2ajGPQ"
+    category: "road"
+    prefecture: "06"
+    lat: 38.105648
+    lng: 140.036346
+    note: "2026-12-20 道路カメラ再調査。同日の枠 30b36G6S9Sc は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-d0cc7d5c
+    name: "長井市本町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCOIuahcm9RUP60nJEvCi_ww"
+    category: "road"
+    prefecture: "06"
+    lat: 38.105648
+    lng: 140.036346
+    note: "2026-12-20 道路カメラ再調査。同日の枠 m8j2xH_MNT4 は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-257d91a6
+    name: "長井市片田町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCvjJ2VYgbvUKCJodKR1kuRA"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.103931
+    lng: 140.040207
+    note: "2026-12-20 道路カメラ再調査。同日の枠 rth3wIrMjRs は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-8f71d1d9
+    name: "上山市仙石字大沢（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UC4x7EOIrODINDuhqwzGCfSA"
+    category: "road"
+    prefecture: "06"
+    lat: 38.153328
+    lng: 140.288635
+    note: "2026-12-20 道路カメラ再調査。同日の枠 8Ytb5VKXEus は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-b798b987
+    name: "寒河江市大字寒河江字塩水（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCnl6-5DssFiGAxiXNHfT1Og"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.378738
+    lng: 140.260925
+    note: "2026-12-20 道路カメラ再調査。同日の枠 uSTKT6frwTM は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-06-a3eac6e5
+    name: "寒河江市元町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCsAWc4NKtde9QirGo4wivkw"
+    embed: false
+    category: "road"
+    prefecture: "06"
+    lat: 38.372997
+    lng: 140.272278
+    note: "2026-12-20 道路カメラ再調査。同日の枠 kt7QqWkNYTE は配信中、playableInEmbed=false。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-vo-lc24-05-a3891757
+    name: "秋田市新屋扇町（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCb6IBTY0GGPSpMNgErL6bLQ"
+    category: "road"
+    prefecture: "05"
+    lat: 39.679539
+    lng: 140.086929
+    note: "2026-12-20 道路カメラ再調査。同日の枠 lM3z-QZrSNk は配信中、playableInEmbed=true。1チャンネル1配信のため channel_id。座標は町域からの推定"
+
+  - id: curated-rd-y-hitachi-d5faf70e
+    name: "日立市 茨城県道10号 日立いわき線（日高町1丁目）（日立市 防災カメラ）"
+    operator: "日立市"
+    video_id: "QUhpYsEClI4"
+    embed: false
+    category: "road"
+    prefecture: "08"
+    lat: 36.635401
+    lng: 140.674052
+    note: "2026-12-20 道路カメラ再調査。日立市 防災WEBポータルの災害危険箇所ライブカメラ（道路）。埋め込み不可のため誘導型。同時配信が多いので video_id 固定。座標は同ポータルの公式値"
+
+  - id: curated-rd-y-hitachi-cd4df161
+    name: "日立市 日高町市道（国道6号小木津バイパス 高磯台団地入口交差点付近・日高町5丁目）（日立市 防災カメラ）"
+    operator: "日立市"
+    video_id: "5_kObzkOhU4"
+    embed: false
+    category: "road"
+    prefecture: "08"
+    lat: 36.632906
+    lng: 140.684411
+    note: "2026-12-20 道路カメラ再調査。日立市 防災WEBポータルの災害危険箇所ライブカメラ（道路）。埋め込み不可のため誘導型。同時配信が多いので video_id 固定。座標は同ポータルの公式値"
+
+  - id: curated-rd-y-hitachi-5ff11bf7
+    name: "日立市 茨城県道37号 日立常陸太田線（国分町1丁目 JR常磐線下）（日立市 防災カメラ）"
+    operator: "日立市"
+    video_id: "LHtDtv32m4s"
+    embed: false
+    category: "road"
+    prefecture: "08"
+    lat: 36.563734
+    lng: 140.644028
+    note: "2026-12-20 道路カメラ再調査。日立市 防災WEBポータルの災害危険箇所ライブカメラ（道路）。埋め込み不可のため誘導型。同時配信が多いので video_id 固定。座標は同ポータルの公式値"
+
+  - id: curated-rd-y-hitachi-adb1ae32
+    name: "日立市 茨城県道61号 日立笠間線（東多賀町5丁目）（日立市 防災カメラ）"
+    operator: "日立市"
+    video_id: "RlGUfl74cNw"
+    embed: false
+    category: "road"
+    prefecture: "08"
+    lat: 36.549755
+    lng: 140.629706
+    note: "2026-12-20 道路カメラ再調査。日立市 防災WEBポータルの災害危険箇所ライブカメラ（道路）。埋め込み不可のため誘導型。同時配信が多いので video_id 固定。座標は同ポータルの公式値"
+
+  - id: curated-rd-y-hitachi-dd770e0a
+    name: "日立市 大甕駅西口 市道（大みか町2丁目）（日立市 防災カメラ）"
+    operator: "日立市"
+    video_id: "PeSLFA3yF-Y"
+    embed: false
+    category: "road"
+    prefecture: "08"
+    lat: 36.513247
+    lng: 140.619183
+    note: "2026-12-20 道路カメラ再調査。日立市 防災WEBポータルの災害危険箇所ライブカメラ（道路）。埋め込み不可のため誘導型。同時配信が多いので video_id 固定。座標は同ポータルの公式値"
+
+  - id: curated-rd-y-hitachi-dd96e1da
+    name: "日立市 南部図書館脇 市道（久慈町3丁目・瀬上川）（日立市 防災カメラ）"
+    operator: "日立市"
+    video_id: "6lZhYz4IIHY"
+    embed: false
+    category: "road"
+    prefecture: "08"
+    lat: 36.497034
+    lng: 140.612801
+    note: "2026-12-20 道路カメラ再調査。日立市 防災WEBポータルの災害危険箇所ライブカメラ（道路）。埋め込み不可のため誘導型。同時配信が多いので video_id 固定。座標は同ポータルの公式値"
+
+  - id: curated-rd-y-hitachi-56441b21
+    name: "日立市 国道293号（留町）（日立市 防災カメラ）"
+    operator: "日立市"
+    video_id: "u3C30WJmNpM"
+    embed: false
+    category: "road"
+    prefecture: "08"
+    lat: 36.490255
+    lng: 140.603596
+    note: "2026-12-20 道路カメラ再調査。日立市 防災WEBポータルの災害危険箇所ライブカメラ（道路）。埋め込み不可のため誘導型。同時配信が多いので video_id 固定。座標は同ポータルの公式値"
+
+  - id: curated-rd-y-hitachi-8acce71b
+    name: "日立市 国道245号（幸町2丁目）（日立市 防災カメラ）"
+    operator: "日立市"
+    video_id: "V4ICjnv05cs"
+    embed: false
+    category: "road"
+    prefecture: "08"
+    lat: 36.586705
+    lng: 140.659988
+    note: "2026-12-20 道路カメラ再調査。日立市 防災WEBポータルの災害危険箇所ライブカメラ（道路）。埋め込み不可のため誘導型。同時配信が多いので video_id 固定。座標は同ポータルの公式値"
+
+  - id: curated-rd-y-hitachi-d74183c0
+    name: "日立市 大みか町 市道（大みか町2丁目）（日立市 防災カメラ）"
+    operator: "日立市"
+    video_id: "PlUJcw69nqQ"
+    embed: false
+    category: "road"
+    prefecture: "08"
+    lat: 36.512828
+    lng: 140.625875
+    note: "2026-12-20 道路カメラ再調査。日立市 防災WEBポータルの災害危険箇所ライブカメラ（道路）。埋め込み不可のため誘導型。同時配信が多いので video_id 固定。座標は同ポータルの公式値"
+
+  - id: curated-rd-y-d24b13b0
+    name: "札幌 すすきの交差点（SODANE）"
+    operator: "SODANEチャンネル"
+    channel_id: "UCmluFv8LmQmKpmq0wyCAVgA"
+    live_match: "すすきの"
+    category: "road"
+    prefecture: "01"
+    lat: 43.0553
+    lng: 141.3537
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【LIVE】いまの札幌・すすきの交差点　| 24時間ライブカメラ」）。座標は地名からの推定"
+
+  - id: curated-rd-y-652c7480
+    name: "岩見沢市 市道南3線・南利根別川交差地点"
+    operator: "岩見沢市"
+    video_id: "XX3C94YMVTo"
+    category: "road"
+    prefecture: "01"
+    lat: 43.197487
+    lng: 141.747681
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「市道南3線･南利根別川交差地点ライブカメラ」）。座標は地名からの推定"
+
+  - id: curated-rd-y-96b5caf5
+    name: "中標津町 大通北2丁目交差点（中標津空港線）"
+    operator: "Sys-T Network"
+    video_id: "epcxfWRZzug"
+    category: "road"
+    prefecture: "01"
+    lat: 43.549057
+    lng: 144.971741
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【LIVE】中標津空港線（大通北2丁目交差点） / Nakashibetsu A」）。座標は地名からの推定"
+
+  - id: curated-rd-y-e46a362e
+    name: "せたな町 北檜山 交差点（せたなライブ）"
+    operator: "せたなライブ"
+    video_id: "dKgvYUwSciY"
+    category: "road"
+    prefecture: "01"
+    lat: 42.414001
+    lng: 139.88179
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【LIVE】せたな町 北檜山 交差点ライブカメラ｜北海道 道路状況・天気」）。座標は地名からの推定"
+
+  - id: curated-rd-y-9cbea2e6
+    name: "成田市 国道51号（ラジオ成田）"
+    operator: "ラジオ成田"
+    video_id: "3s-8wn9azmQ"
+    category: "road"
+    prefecture: "12"
+    lat: 35.776665
+    lng: 140.328995
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【ラジオ成田】成田市 国道51号線 ライブカメラ」）。座標は地名からの推定"
+
+  - id: curated-rd-y-ffec492c
+    name: "日光宇都宮道路 清滝IC（栃木県道路公社）"
+    operator: "栃木県道路公社"
+    video_id: "irA6KyVH5M4"
+    embed: false
+    category: "road"
+    prefecture: "09"
+    lat: 36.743904
+    lng: 139.567886
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=false を確認（題名「日光宇都宮道路　清滝ＩＣ（↑いろは坂・中禅寺湖　↓今市・宇都宮方面）」）。座標は地名からの推定"
+
+  - id: curated-rd-y-99cfd17f
+    name: "日光宇都宮道路 日光口PA（栃木県道路公社）"
+    operator: "栃木県道路公社"
+    video_id: "10hi_2FzXks"
+    embed: false
+    category: "road"
+    prefecture: "09"
+    lat: 36.72983
+    lng: 139.6513
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=false を確認（題名「日光宇都宮道路　日光口ＰＡ（↑中禅寺湖・東照宮方面　↓今市・宇都宮方面）」）。座標は地名からの推定"
+
+  - id: curated-rd-y-7280f8f0
+    name: "板橋 仲宿交差点（国道17号・ほうとくねっと）"
+    operator: "ほうとくねっと"
+    video_id: "BjnW7HbGuYE"
+    category: "road"
+    prefecture: "13"
+    lat: 35.755383
+    lng: 139.709854
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【LIVE】東京・板橋仲宿交差点下り TOKYO LIVE CAMERA」）。座標は地名からの推定"
+
+  - id: curated-rd-y-00906b71
+    name: "渋谷 宮益坂下交差点（渋谷愛ビジョン）"
+    operator: "渋谷愛ビジョン"
+    video_id: "ocQygJpZnhU"
+    category: "road"
+    prefecture: "13"
+    lat: 35.659355
+    lng: 139.702881
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【LIVE】渋谷愛ビジョン・宮益坂交差点ライブカメラ／『SHIBUYA AI V」）。座標は地名からの推定"
+
+  - id: curated-rd-y-a7a7f911
+    name: "渋谷 公園通り・モディ前（Shibuya Television）"
+    operator: "Shibuya Television"
+    video_id: "PBErkz-g1PM"
+    category: "road"
+    prefecture: "13"
+    lat: 35.661812
+    lng: 139.700653
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【LIVE】渋谷ライブカメラ 公園通り・渋谷モディ前｜Shibuya MODI」）。座標は地名からの推定"
+
+  - id: curated-rd-y-ef5c6cca
+    name: "渋谷 文化村通り・道玄坂下（Shibuya Television）"
+    operator: "Shibuya Television"
+    video_id: "NDW4PC7vfSY"
+    category: "road"
+    prefecture: "13"
+    lat: 35.659904
+    lng: 139.699097
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【LIVE】渋谷ライブカメラ 文化村通り・109＆スクランブル交差点近く｜nea」）。座標は地名からの推定"
+
+  - id: curated-rd-y-da5afc99
+    name: "渋谷センター街 井の頭通り（渋谷センター商店街）"
+    operator: "渋谷センター商店街振興組合"
+    video_id: "Xy2sLEMEj5Y"
+    category: "road"
+    prefecture: "13"
+    lat: 35.660744
+    lng: 139.699341
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「渋谷センター街　井の頭通りライブカメラ」）。座標は地名からの推定"
+
+  - id: curated-rd-y-f7135579
+    name: "恵比寿駅前 西口（WAGAN.TV）"
+    operator: "WAGAN.TV"
+    video_id: "7qxpFKPefnM"
+    category: "road"
+    prefecture: "13"
+    lat: 35.644943
+    lng: 139.7099
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【LIVE】恵比寿駅前のライブカメラ　Ebisu Live Camera」）。座標は地名からの推定"
+
+  - id: curated-rd-y-f2b98816
+    name: "新宿 大ガード西交差点（青梅街道）"
+    operator: "新宿 大ガード交差点 Tokyo Shinjuku Live Ch"
+    video_id: "6dp-bvQ7RWo"
+    category: "road"
+    prefecture: "13"
+    lat: 35.693363
+    lng: 139.699295
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【LIVE】2024 Tokyo Shinjuku 新宿 大ガード交差点 Liv」）。座標は地名からの推定"
+
+  - id: curated-rd-y-4d5fa42e
+    name: "常総市 石下駅前（常総デザイン）"
+    operator: "常総デザイン"
+    video_id: "g5GWHsBP3HM"
+    category: "road"
+    prefecture: "08"
+    lat: 36.116879
+    lng: 139.973602
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【LIVE 常総市】常総線石下駅前ライブカメラ」）。座標は地名からの推定"
+
+  - id: curated-rd-y-6a97ca77
+    name: "春日部 中央第七公園交差点（かすかべライブカメラ）"
+    operator: "かすかべライブカメラ"
+    video_id: "yhWSjb1n77g"
+    category: "road"
+    prefecture: "11"
+    lat: 35.978149
+    lng: 139.751465
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「かすかべライブカメラ」）。座標は地名からの推定"
+
+  - id: curated-rd-y-e4212b34
+    name: "下関市 安岡地下道（防災ライブカメラ）"
+    operator: "下関市"
+    video_id: "xVOykLOHRpQ"
+    category: "road"
+    prefecture: "35"
+    lat: 34.027405
+    lng: 130.914673
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「安岡地下道」）。座標は地名からの推定"
+
+  - id: curated-rd-y-95b155f1
+    name: "下関市 小串駅地下道（防災ライブカメラ）"
+    operator: "下関市"
+    video_id: "VA1iSbIjCYs"
+    category: "road"
+    prefecture: "35"
+    lat: 34.176769
+    lng: 130.937637
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「小串駅地下道」）。座標は地名からの推定"
+
+  - id: curated-rd-y-b85b4731
+    name: "下関市 柏崎地下道（防災ライブカメラ）"
+    operator: "下関市"
+    video_id: "Hw0fL_vz59A"
+    category: "road"
+    prefecture: "35"
+    lat: 33.970058
+    lng: 130.921112
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「柏崎地下道」）。座標は地名からの推定"
+
+  - id: curated-rd-y-c02d218b
+    name: "下関市 新下関第6地下道（防災ライブカメラ）"
+    operator: "下関市"
+    video_id: "qNNDgWMVd5Y"
+    category: "road"
+    prefecture: "35"
+    lat: 34.003754
+    lng: 130.94664
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「新下関第６地下道」）。座標は地名からの推定"
+
+  - id: curated-rd-y-hiroshima-kamiyacho
+    name: "広島市 紙屋町交差点"
+    operator: "ambient2step2（個人）"
+    channel_id: "UCZy0S2TfnhJCeYaKSdNQyJw"
+    category: "road"
+    prefecture: "34"
+    lat: 34.3955
+    lng: 132.4575
+    note: "2026-12-20 道路カメラ再調査。日替わり枠・1チャンネル1配信のため channel_id。座標は交差点の位置（おおよそ）"
+
+  - id: curated-road-interluck-cam1-miyazaki
+    name: "宮崎市大橋 メインカメラ（インターラック）"
+    operator: "有限会社インターラック"
+    video_id: "oRa9oihwoHs"
+    category: "road"
+    prefecture: "45"
+    lat: 31.9209
+    lng: 131.4118
+    note: "2026-12-20 追加。同社 CAM 1（メイン）。同日 watch で配信中・埋め込み可。CAM 2 は curated-road-interluck-r10-miyazaki"

@@ -7825,10 +7825,10 @@ cameras:
     name: "名神高速 大津IC付近"
     operator: "NEXCO各社（iHighway）"
     category: road
-    prefecture: "43"
-    lat: 32.892082
-    lng: 130.896164
-    accuracy: exact   # 2026-10-04 座標見直し
+    prefecture: "25"
+    lat: 34.9966
+    lng: 135.8694
+    # 2026-12-20 同名地名の取り違えを修正（おおよそ）
     feed_type: web_page
     feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01004&x=4717&y=6553"
     image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01004&x=4717&y=6553"
@@ -8640,10 +8640,10 @@ cameras:
     name: "九州道 広川IC付近"
     operator: "NEXCO各社（iHighway）"
     category: road
-    prefecture: "30"
-    lat: 34.008754
-    lng: 135.191653
-    accuracy: exact   # 2026-10-04 座標見直し
+    prefecture: "40"
+    lat: 33.2415
+    lng: 130.533
+    # 2026-12-20 同名地名の取り違えを修正（おおよそ）
     feed_type: web_page
     feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04009&x=1537&y=7743"
     image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04009&x=1537&y=7743"
@@ -85570,3 +85570,2429 @@ cameras:
     image_url: "https://weathernews.jp/onebox/livecam/chugoku/okayama/7CDDE907FB0D/"
     page_url: "https://weathernews.jp/onebox/livecam/chugoku/okayama/7CDDE907FB0D/"
     note: "2026-12-20 追加。規約により画像は載せず個別ページへの誘導型"
+
+  # ---- 2026-12-20 NEXCO iHighway の SA・PA カメラ(リンク誘導型・画像転載なし) ----
+  - id: curated-still-ihighway-953515300170
+    name: "北陸道 大潟PA"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "15"
+    lat: 37.216682
+    lng: 138.325236
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=953515300170&x=6186&y=5287"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=953515300170&x=6186&y=5287"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=953515300170&x=6186&y=5287"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-953525700140
+    name: "北陸道 入善PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "16"
+    lat: 36.916575
+    lng: 137.513979
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=953525700140&x=5866&y=5607"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=953525700140&x=5866&y=5607"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=953525700140&x=5866&y=5607"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-954525700100
+    name: "北陸道 南条SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "18"
+    lat: 35.826073
+    lng: 136.202229
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=954525700100&x=5168&y=5994"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=954525700100&x=5168&y=5994"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=954525700100&x=5168&y=5994"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-954525700070
+    name: "北陸道 杉津PA（新潟方面）"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "18"
+    lat: 35.732461
+    lng: 136.113481
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=954525700070&x=4992&y=6063"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=954525700070&x=4992&y=6063"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=954525700070&x=4992&y=6063"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-60008
+    name: "北陸道 刀根PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "18"
+    lat: 35.603511
+    lng: 136.151694
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=60008&x=5025&y=6175"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=60008&x=5025&y=6175"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area03&cam=60008&x=5025&y=6175"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01006
+    name: "名神高速 黒丸PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "25"
+    lat: 35.079262
+    lng: 136.192641
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01006&x=4930&y=6433"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01006&x=4930&y=6433"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01006&x=4930&y=6433"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01005
+    name: "名神高速 黒丸PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "25"
+    lat: 35.077771
+    lng: 136.192967
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01005&x=4980&y=6505"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01005&x=4980&y=6505"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01005&x=4980&y=6505"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01007
+    name: "名神高速 菩提寺PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "25"
+    lat: 35.043054
+    lng: 136.059196
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01007&x=4890&y=6473"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01007&x=4890&y=6473"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01007&x=4890&y=6473"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01008
+    name: "名神高速 菩提寺PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "25"
+    lat: 35.041712
+    lng: 136.057724
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01008&x=4930&y=6545"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01008&x=4930&y=6545"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01008&x=4930&y=6545"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01010
+    name: "名神高速 草津PA上り（第一）"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "25"
+    lat: 34.976896
+    lng: 135.946411
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01010&x=4827&y=6531"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01010&x=4827&y=6531"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01010&x=4827&y=6531"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01009
+    name: "名神高速 草津PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "25"
+    lat: 34.978473
+    lng: 135.950261
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01009&x=4836&y=6658"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01009&x=4836&y=6658"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01009&x=4836&y=6658"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10002
+    name: "名神高速 大津SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "25"
+    lat: 34.996172
+    lng: 135.869305
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10002&x=4750&y=6632"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10002&x=4750&y=6632"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10002&x=4750&y=6632"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10007
+    name: "名神高速 桂川PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "26"
+    lat: 34.943666
+    lng: 135.720798
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10007&x=4558&y=6614"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10007&x=4558&y=6614"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10007&x=4558&y=6614"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10008
+    name: "名神高速 桂川PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "26"
+    lat: 34.943626
+    lng: 135.721872
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10008&x=4583&y=6705"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10008&x=4583&y=6705"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10008&x=4583&y=6705"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10005
+    name: "名神高速 吹田SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "27"
+    lat: 34.783027
+    lng: 135.526553
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10005&x=4291&y=6875"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10005&x=4291&y=6875"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10005&x=4291&y=6875"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10006
+    name: "名神高速 吹田SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "27"
+    lat: 34.782604
+    lng: 135.527066
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10006&x=4356&y=6937"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10006&x=4356&y=6937"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10006&x=4356&y=6937"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01013
+    name: "新名神高速 甲南PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "25"
+    lat: 34.915041
+    lng: 136.153426
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01013&x=4987&y=6700"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01013&x=4987&y=6700"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01013&x=4987&y=6700"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01012
+    name: "新名神高速 甲南PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "25"
+    lat: 34.913361
+    lng: 136.153447
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01012&x=4930&y=6751"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01012&x=4930&y=6751"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01012&x=4930&y=6751"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10025
+    name: "新名神高速 宝塚北SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "28"
+    lat: 34.866531
+    lng: 135.303764
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10025&x=4122&y=6716"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10025&x=4122&y=6716"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10025&x=4122&y=6716"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10026
+    name: "新名神高速 宝塚北SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "28"
+    lat: 34.866531
+    lng: 135.303764
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10026&x=4182&y=6767"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10026&x=4182&y=6767"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10026&x=4182&y=6767"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01701
+    name: "第二神明道路 明石SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "28"
+    lat: 34.7045223
+    lng: 134.9577503
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01701&x=3707&y=7012"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01701&x=3707&y=7012"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01701&x=3707&y=7012"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01702
+    name: "第二神明道路 明石SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "28"
+    lat: 34.7045223
+    lng: 134.9577503
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01702&x=3726&y=7125"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01702&x=3726&y=7125"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01702&x=3726&y=7125"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10013
+    name: "山陽道 三木SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "28"
+    lat: 34.81573
+    lng: 134.981075
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10013&x=3958&y=6936"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10013&x=3958&y=6936"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10013&x=3958&y=6936"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10014
+    name: "山陽道 淡河PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "28"
+    lat: 34.830487
+    lng: 135.154869
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10014&x=4063&y=6898"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10014&x=4063&y=6898"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10014&x=4063&y=6898"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10009
+    name: "西名阪道 香芝SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "29"
+    lat: 34.558703
+    lng: 135.681176
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10009&x=4495&y=7315"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10009&x=4495&y=7315"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10009&x=4495&y=7315"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10010
+    name: "西名阪道 香芝SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "29"
+    lat: 34.55889
+    lng: 135.680132
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10010&x=4495&y=7220"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10010&x=4495&y=7220"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10010&x=4495&y=7220"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10011
+    name: "西名阪道 天理PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "29"
+    lat: 34.616429
+    lng: 135.813219
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10011&x=4665&y=7315"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10011&x=4665&y=7315"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10011&x=4665&y=7315"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10012
+    name: "西名阪道 天理PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "29"
+    lat: 34.616831
+    lng: 135.810504
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10012&x=4665&y=7220"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10012&x=4665&y=7220"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10012&x=4665&y=7220"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10021
+    name: "阪和道 紀ノ川SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "30"
+    lat: 34.275844
+    lng: 135.249907
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10021&x=4150&y=7640"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10021&x=4150&y=7640"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10021&x=4150&y=7640"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10022
+    name: "阪和道 紀ノ川SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "30"
+    lat: 34.274732
+    lng: 135.247548
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10022&x=4265&y=7640"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10022&x=4265&y=7640"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10022&x=4265&y=7640"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-70005
+    name: "舞鶴若狭道 加斗PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "18"
+    lat: 35.480139
+    lng: 135.672864
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=70005&x=4561&y=6331"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=70005&x=4561&y=6331"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=70005&x=4561&y=6331"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01015
+    name: "京都縦貫道 京丹波PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "26"
+    lat: 35.155789
+    lng: 135.415002
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01015&x=4210&y=6475"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01015&x=4210&y=6475"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01015&x=4210&y=6475"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01016
+    name: "京都縦貫道 京丹波PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "26"
+    lat: 35.155789
+    lng: 135.415002
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01016&x=4160&y=6545"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01016&x=4160&y=6545"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01016&x=4160&y=6545"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04030
+    name: "関門橋 壇之浦PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "35"
+    lat: 33.963359
+    lng: 130.953808
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04030&x=1800&y=7350"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04030&x=1800&y=7350"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04030&x=1800&y=7350"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04031
+    name: "九州道 吉志PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.872485
+    lng: 130.964564
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04031&x=1717&y=7449"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04031&x=1717&y=7449"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04031&x=1717&y=7449"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04037
+    name: "九州道 吉志PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.872214
+    lng: 130.96488
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04037&x=1797&y=7449"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04037&x=1797&y=7449"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04037&x=1797&y=7449"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04011
+    name: "九州道 直方PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.779784
+    lng: 130.704289
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04011&x=1662&y=7451"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04011&x=1662&y=7451"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04011&x=1662&y=7451"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04012
+    name: "九州道 鞍手PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.775266
+    lng: 130.690755
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04012&x=1637&y=7532"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04012&x=1637&y=7532"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04012&x=1637&y=7532"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10015
+    name: "九州道 古賀SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.737666
+    lng: 130.517352
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10015&x=1526&y=7449"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10015&x=1526&y=7449"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10015&x=1526&y=7449"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10016
+    name: "九州道 古賀SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.738581
+    lng: 130.519775
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10016&x=1526&y=7530"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10016&x=1526&y=7530"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10016&x=1526&y=7530"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10019
+    name: "九州道 基山PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "41"
+    lat: 33.440866
+    lng: 130.530469
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10019&x=1418&y=7637"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10019&x=1418&y=7637"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10019&x=1418&y=7637"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10020
+    name: "九州道 基山PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.442088
+    lng: 130.532153
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10020&x=1492&y=7639"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10020&x=1492&y=7639"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10020&x=1492&y=7639"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04041
+    name: "九州道 須恵PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.587518
+    lng: 130.500076
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04041&x=1417&y=7576"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04041&x=1417&y=7576"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04041&x=1417&y=7576"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04042
+    name: "九州道 須恵PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.587189
+    lng: 130.501025
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04042&x=1485&y=7576"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04042&x=1485&y=7576"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04042&x=1485&y=7576"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10017
+    name: "九州道 広川SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.252576
+    lng: 130.535518
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10017&x=1413&y=7787"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10017&x=1413&y=7787"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10017&x=1413&y=7787"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10018
+    name: "九州道 広川SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "40"
+    lat: 33.254237
+    lng: 130.537589
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10018&x=1497&y=7757"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10018&x=1497&y=7757"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=10018&x=1497&y=7757"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04022
+    name: "九州道 玉名ＰＡ上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "43"
+    lat: 33.014564
+    lng: 130.583494
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04022&x=1445&y=7898"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04022&x=1445&y=7898"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04022&x=1445&y=7898"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04023
+    name: "九州道 玉名ＰＡ下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "43"
+    lat: 33.012282
+    lng: 130.584865
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04023&x=1525&y=7867"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04023&x=1525&y=7867"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04023&x=1525&y=7867"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-90002
+    name: "九州道 北熊本SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "43"
+    lat: 32.89445
+    lng: 130.718593
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90002&x=1489&y=7942"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90002&x=1489&y=7942"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90002&x=1489&y=7942"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04024
+    name: "九州道 託麻ＰＡ上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "43"
+    lat: 32.809574
+    lng: 130.793093
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04024&x=1492&y=7978"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04024&x=1492&y=7978"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04024&x=1492&y=7978"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04025
+    name: "九州道 託麻ＰＡ下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "43"
+    lat: 32.809238
+    lng: 130.794185
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04025&x=1583&y=7978"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04025&x=1583&y=7978"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04025&x=1583&y=7978"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04026
+    name: "九州道 緑川ＰＡ上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "43"
+    lat: 32.708974
+    lng: 130.756547
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04026&x=1492&y=8075"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04026&x=1492&y=8075"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04026&x=1492&y=8075"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04027
+    name: "九州道 緑川ＰＡ下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "43"
+    lat: 32.707861
+    lng: 130.756517
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04027&x=1590&y=8075"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04027&x=1590&y=8075"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04027&x=1590&y=8075"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-90007
+    name: "長崎道 大村湾PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "42"
+    lat: 33.017011
+    lng: 129.947579
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90007&x=1020&y=7847"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90007&x=1020&y=7847"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90007&x=1020&y=7847"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04036
+    name: "長崎道 木場PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "42"
+    lat: 32.90263
+    lng: 129.980066
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04036&x=1120&y=7898"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04036&x=1120&y=7898"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04036&x=1120&y=7898"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-90008
+    name: "長崎道 金立SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "41"
+    lat: 33.329993
+    lng: 130.311357
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90008&x=1277&y=7629"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90008&x=1277&y=7629"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90008&x=1277&y=7629"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-950511000100
+    name: "道東道 占冠PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "01"
+    lat: 43.009331
+    lng: 142.422397
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area01&cam=950511000100&x=8238&y=2510"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area01&cam=950511000100&x=8238&y=2510"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area01&cam=950511000100&x=8238&y=2510"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03008
+    name: "松山道 石鎚山SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "38"
+    lat: 33.885642
+    lng: 133.110121
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03008&x=2755&y=7601"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03008&x=2755&y=7601"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03008&x=2755&y=7601"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03031
+    name: "松山道 石鎚山SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "38"
+    lat: 33.886261
+    lng: 133.108161
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03031&x=2755&y=7690"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03031&x=2755&y=7690"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03031&x=2755&y=7690"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03029
+    name: "松山道 入野PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "38"
+    lat: 33.949087
+    lng: 133.422768
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03029&x=2840&y=7601"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03029&x=2840&y=7601"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03029&x=2840&y=7601"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03030
+    name: "松山道 入野PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "38"
+    lat: 33.948701
+    lng: 133.424346
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03030&x=2840&y=7690"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03030&x=2840&y=7690"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03030&x=2840&y=7690"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03032
+    name: "松山道 伊予灘SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "38"
+    lat: 33.770731
+    lng: 132.753177
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03032&x=2530&y=7685"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03032&x=2530&y=7685"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03032&x=2530&y=7685"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03033
+    name: "松山道 伊予灘SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "38"
+    lat: 33.771864
+    lng: 132.755915
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03033&x=2630&y=7725"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03033&x=2630&y=7725"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03033&x=2630&y=7725"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03017
+    name: "高松道 鳴門西PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "36"
+    lat: 34.162175
+    lng: 134.491845
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03017&x=3730&y=7480"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03017&x=3730&y=7480"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03017&x=3730&y=7480"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03018
+    name: "高松道 鳴門西PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "36"
+    lat: 34.161636
+    lng: 134.494832
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03018&x=3700&y=7565"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03018&x=3700&y=7565"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03018&x=3700&y=7565"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03023
+    name: "高松道 津田の松原SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "37"
+    lat: 34.276697
+    lng: 134.26415
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03023&x=3560&y=7380"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03023&x=3560&y=7380"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03023&x=3560&y=7380"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03024
+    name: "高松道 津田の松原SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "37"
+    lat: 34.275571
+    lng: 134.264242
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03024&x=3550&y=7470"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03024&x=3550&y=7470"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03024&x=3550&y=7470"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03025
+    name: "高松道 府中湖PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "37"
+    lat: 34.274367
+    lng: 133.92213
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03025&x=3235&y=7380"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03025&x=3235&y=7380"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03025&x=3235&y=7380"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03026
+    name: "高松道 府中湖PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "37"
+    lat: 34.273434
+    lng: 133.922504
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03026&x=3235&y=7470"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03026&x=3235&y=7470"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03026&x=3235&y=7470"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03027
+    name: "高松道 豊浜SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "37"
+    lat: 34.057117
+    lng: 133.637519
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03027&x=2950&y=7530"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03027&x=2950&y=7530"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03027&x=2950&y=7530"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03028
+    name: "高松道 豊浜SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "37"
+    lat: 34.053583
+    lng: 133.634139
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03028&x=3050&y=7557"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03028&x=3050&y=7557"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03028&x=3050&y=7557"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03013
+    name: "徳島道 上板SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "36"
+    lat: 34.14036
+    lng: 134.410043
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03013&x=3590&y=7555"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03013&x=3590&y=7555"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03013&x=3590&y=7555"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03014
+    name: "徳島道 上板SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "36"
+    lat: 34.140116
+    lng: 134.417722
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03014&x=3590&y=7650"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03014&x=3590&y=7650"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03014&x=3590&y=7650"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03015
+    name: "徳島道 吉野川SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "36"
+    lat: 34.038557
+    lng: 133.894314
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03015&x=3255&y=7555"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03015&x=3255&y=7555"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03015&x=3255&y=7555"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03016
+    name: "徳島道 吉野川SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "36"
+    lat: 34.037048
+    lng: 133.894025
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03016&x=3255&y=7650"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03016&x=3255&y=7650"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03016&x=3255&y=7650"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03019
+    name: "高知道 馬立PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "38"
+    lat: 33.911134
+    lng: 133.630156
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03019&x=2960&y=7695"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03019&x=2960&y=7695"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03019&x=2960&y=7695"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03020
+    name: "高知道 立川PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "39"
+    lat: 33.817622
+    lng: 133.665277
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03020&x=3040&y=7770"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03020&x=3040&y=7770"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03020&x=3040&y=7770"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03021
+    name: "高知道 南国SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "39"
+    lat: 33.602216
+    lng: 133.614749
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03021&x=2880&y=7815"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03021&x=2880&y=7815"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03021&x=2880&y=7815"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-03022
+    name: "高知道 南国SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "39"
+    lat: 33.601059
+    lng: 133.615018
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03022&x=2970&y=7860"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03022&x=2970&y=7860"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area08&cam=03022&x=2970&y=7860"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10023
+    name: "山陽道 小谷SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "34"
+    lat: 34.43178
+    lng: 132.835863
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=10023&x=2655&y=7062"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=10023&x=2655&y=7062"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=10023&x=2655&y=7062"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10024
+    name: "山陽道 小谷SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "34"
+    lat: 34.429462
+    lng: 132.838734
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=10024&x=2719&y=7191"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=10024&x=2719&y=7191"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=10024&x=2719&y=7191"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-80001
+    name: "山陽道 奥屋PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "34"
+    lat: 34.455991
+    lng: 132.622418
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80001&x=2570&y=7172"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80001&x=2570&y=7172"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80001&x=2570&y=7172"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-80002
+    name: "中国道 大佐SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "33"
+    lat: 35.035087
+    lng: 133.539822
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80002&x=3009&y=6722"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80002&x=3009&y=6722"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80002&x=3009&y=6722"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-80003
+    name: "中国道 鹿野SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "35"
+    lat: 34.221477
+    lng: 131.802126
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80003&x=2259&y=7169"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80003&x=2259&y=7169"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80003&x=2259&y=7169"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-80004
+    name: "米子道 蒜山高原SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "33"
+    lat: 35.273112
+    lng: 133.627858
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80004&x=3232&y=6525"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80004&x=3232&y=6525"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area07&cam=80004&x=3232&y=6525"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-952515200410
+    name: "東北道 那須高原SA（下）"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "09"
+    lat: 37.056552
+    lng: 140.100687
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area04&cam=952515200410&x=7219&y=5540"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area04&cam=952515200410&x=7219&y=5540"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area04&cam=952515200410&x=7219&y=5540"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-952525400010
+    name: "東名 鮎沢PA"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "14"
+    lat: 35.359084
+    lng: 139.0189
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area04&cam=952525400010&x=6578&y=6686"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area04&cam=952525400010&x=6578&y=6686"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area04&cam=952525400010&x=6578&y=6686"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-10027
+    name: "新名神高速 宝塚北SA一般道側駐車場"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "28"
+    lat: 34.8665312
+    lng: 135.303764
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10027&x=4085&y=6700"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10027&x=4085&y=6700"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=10027&x=4085&y=6700"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  # ---- 2026-12-20 NEXCO iHighway の SA・PA カメラ(リンク誘導型・画像転載なし) ----
+  - id: curated-still-ihighway-01011
+    name: "名神高速 大津SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "25"
+    lat: 34.996949
+    lng: 135.869416
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01011&x=4735&y=6525"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01011&x=4735&y=6525"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01011&x=4735&y=6525"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-01801
+    name: "中国道 安富PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "28"
+    lat: 34.984723
+    lng: 134.604034
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01801&x=3770&y=6640"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01801&x=3770&y=6640"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01801&x=3770&y=6640"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04029
+    name: "九州道 桜島SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "46"
+    lat: 31.727104
+    lng: 130.614515
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04029&x=1405&y=8595"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04029&x=1405&y=8595"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04029&x=1405&y=8595"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-90003
+    name: "九州道 桜島SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "46"
+    lat: 31.726743
+    lng: 130.615141
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90003&x=1522&y=8665"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90003&x=1522&y=8665"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90003&x=1522&y=8665"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-90004
+    name: "大分道 水分PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "44"
+    lat: 33.24812
+    lng: 131.247506
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90004&x=1858&y=7889"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90004&x=1858&y=7889"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90004&x=1858&y=7889"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-90005
+    name: "大分道 由布岳PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "44"
+    lat: 33.303314
+    lng: 131.398082
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90005&x=1932&y=7772"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90005&x=1932&y=7772"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90005&x=1932&y=7772"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-90006
+    name: "東九州道 別府湾SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "44"
+    lat: 33.336008
+    lng: 131.463799
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90006&x=1981&y=7886"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90006&x=1981&y=7886"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90006&x=1981&y=7886"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04034
+    name: "東九州道 川南PA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "45"
+    lat: 32.200609
+    lng: 131.486063
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04034&x=1822&y=8243"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04034&x=1822&y=8243"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04034&x=1822&y=8243"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04035
+    name: "東九州道 川南PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "45"
+    lat: 32.200609
+    lng: 131.486063
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04035&x=1877&y=8306"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04035&x=1877&y=8306"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04035&x=1877&y=8306"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-90009
+    name: "宮崎道 霧島SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "45"
+    lat: 31.967961
+    lng: 130.953636
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90009&x=1590&y=8492"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90009&x=1590&y=8492"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=90009&x=1590&y=8492"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  # ---- 2026-12-20 NEXCO iHighway の SA・PA カメラ(リンク誘導型・画像転載なし) ----
+  - id: curated-still-ihighway-01802
+    name: "中国道 安富PA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "28"
+    lat: 34.984177
+    lng: 134.603631
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01802&x=3770&y=6727"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01802&x=3770&y=6727"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=01802&x=3770&y=6727"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-954525700150
+    name: "舞鶴若狭道 三方五湖PA"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "18"
+    lat: 35.561416
+    lng: 135.901073
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=954525700150&x=4798&y=6359"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=954525700150&x=4798&y=6359"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area06&cam=954525700150&x=4798&y=6359"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04028
+    name: "九州道 宮原SA上り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "43"
+    lat: 32.543789
+    lng: 130.681166
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04028&x=1492&y=8160"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04028&x=1492&y=8160"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04028&x=1492&y=8160"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  - id: curated-still-ihighway-04032
+    name: "九州道 宮原SA下り"
+    operator: "NEXCO各社（iHighway）"
+    category: road
+    prefecture: "43"
+    lat: 32.542833
+    lng: 130.681735
+    feed_type: web_page
+    feed_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04032&x=1580&y=8160"
+    image_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04032&x=1580&y=8160"
+    page_url: "https://ihighway.jp/pcsite/index.html?contents=map&area=area09&cam=04032&x=1580&y=8160"
+    refresh_sec: 600
+    note: "iHighwayカメラ個別ページへのリンク誘導のみ(画像転載なし)。座標はOSMの同名施設(© OpenStreetMap contributors)、おおよそ"
+
+  # ---- 2026-12-20 道路カメラ再調査（県・市・国交省の静止画と秋田市の誘導型。ユーザー判断で採用） ----
+  - id: curated-rd-s-okayama-263413f5
+    name: "新見市千屋（国道180号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.095969
+    lng: 133.433445
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po01.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po01"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-e18078ad
+    name: "千屋花見(明地峠)（国道180号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.177803
+    lng: 133.414273
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po02.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po02"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-34a22add
+    name: "真庭市美甘（国道181号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.157343
+    lng: 133.624314
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po03.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po03"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-57c4f974
+    name: "新庄村新庄（国道181号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.179066
+    lng: 133.567979
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po04.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po04"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-f87e8507
+    name: "新庄村戸島（四十曲峠）（国道181号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.183124
+    lng: 133.536787
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po05.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po05"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-6aeee3c5
+    name: "真庭市田羽根（国道313号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.22292
+    lng: 133.74981
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po06.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po06"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-19083606
+    name: "蒜山下和（国道482号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.269764
+    lng: 133.781521
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po07.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po07"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-22ce4b79
+    name: "蒜山下長田（犬挟峠）（国道313号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.299294
+    lng: 133.737242
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po08.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po08"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-8785a65a
+    name: "蒜山上徳山（内海峠）（国道482号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.28778
+    lng: 133.58563
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po09.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po09"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-339bca22
+    name: "鏡野町井坂（国道179号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.19217
+    lng: 133.90803
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po10.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po10"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-d250a564
+    name: "鏡野町奥津（国道179号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.22421944
+    lng: 133.9250972
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po11.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po11"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-47110595
+    name: "上齋原天王（人形峠）（国道179号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.30505833
+    lng: 133.9386333
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po12.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po12"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-df02ca34
+    name: "上齋原小林（国道482号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.295112
+    lng: 133.981868
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po13.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po13"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-e6befcbc
+    name: "影石（あわくらんど前）（国道373号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.17893
+    lng: 134.335923
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po14.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po14"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-badebeaf
+    name: "津山市加茂町桑原（県道6号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.176474
+    lng: 134.057319
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po15.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po15"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-bb896222
+    name: "津山市阿波（県道118号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.23605
+    lng: 134.11083
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po16.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po16"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-fd63e363
+    name: "神郷釜村（谷田峠）（県道8号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.0959
+    lng: 133.36616
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po17.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po17"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-62c53946
+    name: "鏡野町富西谷（県道65号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.201148
+    lng: 133.793821
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po18.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po18"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-8e77e9b1
+    name: "新庄村野土路（県道58号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.2395331
+    lng: 133.577836
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po19.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po19"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-okayama-7ee97784
+    name: "美作市右手（県道7号）"
+    operator: "岡山県"
+    category: road
+    prefecture: "33"
+    lat: 35.19827
+    lng: 134.2561
+    image_url: "https://road-camera.pref.okayama.jp/img/current_po20.jpg"
+    page_url: "https://road-camera.pref.okayama.jp/detail.html?id=po20"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-oda-a3d3133e
+    name: "大田市 三瓶町野畑（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.14351436
+    lng: 132.5663907
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam009/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-60326a69
+    name: "大田市 三瓶町小屋原（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.15450094
+    lng: 132.5944816
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam007/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-f479da4b
+    name: "大田市 三瓶町小田（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.1287762
+    lng: 132.5880456
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam008/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-98521386
+    name: "大田市 三瓶町上山（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.1065003
+    lng: 132.6613241
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam010/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-aadd9796
+    name: "大田市 三瓶町多根・山口町（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.15425709
+    lng: 132.6222914
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam005/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-5ac8afc7
+    name: "大田市 山口町佐津目（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.20536286
+    lng: 132.6432655
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam001/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-d634a4ac
+    name: "大田市 三瓶町中津森（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.17209939
+    lng: 132.6037674
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam004/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-72c7dd3f
+    name: "大田市 三瓶町野城（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.17823722
+    lng: 132.5791066
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam006/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-6de76b9e
+    name: "大田市 富山町堀越（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.20999553
+    lng: 132.5649931
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam003/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-5cc6c262
+    name: "大田市 富山町下才坂（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.21726755
+    lng: 132.5957867
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam002/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-12ae61b8
+    name: "大田市 大森町上佐摩（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.10414796
+    lng: 132.4577756
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam012/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-1deeba1f
+    name: "大田市 水上町米山（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.07896312
+    lng: 132.4703426
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam013/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-1314936a
+    name: "大田市 仁摩町上野（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.11841557
+    lng: 132.4137788
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam011/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-a9f80a17
+    name: "大田市 温泉津町太田（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.03213675
+    lng: 132.3871036
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam015/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-oda-ee6caaf0
+    name: "大田市 温泉津町菰口（道路カメラ）"
+    operator: "大田市"
+    category: road
+    prefecture: "32"
+    lat: 35.06161644
+    lng: 132.3989943
+    accuracy: exact
+    image_url: "https://iot-dataview.ginzan-tv.jp/cam/odacity/cam014/cam_photo.jpg"
+    page_url: "https://iot-dataview.ginzan-tv.jp/oda_city/"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-nagato-3a933c39
+    name: "長門市ライブカメラ 日置地区"
+    operator: "長門市"
+    category: road
+    prefecture: "35"
+    lat: 34.390125
+    lng: 131.073792
+    image_url: "http://223.223.162.78/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1"
+    page_url: "http://223.223.162.78/viewer/live/ja/live.html"
+    refresh_sec: 60
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-nagato-34f00a9d
+    name: "長門市ライブカメラ 俵山地区"
+    operator: "長門市"
+    category: road
+    prefecture: "35"
+    lat: 34.290348
+    lng: 131.099869
+    image_url: "http://223.223.162.76/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1"
+    page_url: "http://223.223.162.76/viewer/live/ja/live.html"
+    refresh_sec: 60
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-nagato-a5b8a0ba
+    name: "長門市ライブカメラ 渋木地区"
+    operator: "長門市"
+    category: road
+    prefecture: "35"
+    lat: 34.311073
+    lng: 131.199631
+    image_url: "http://223.223.162.77/-wvhttp-01-/GetOneShot?image_size=640x480&frame_count=1"
+    page_url: "http://223.223.162.77/viewer/live/ja/live.html"
+    refresh_sec: 60
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-aec64975
+    name: "国道265号 高森峠（山都町側）"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.8272
+    lng: 131.1219
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001001.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-5072835c
+    name: "国道265号 高森峠3号トンネル"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.8284
+    lng: 131.1231
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001002.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-9a6e16ff
+    name: "国道265号 高森峠（村山交差点）"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.8296
+    lng: 131.1243
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001003.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-1ee85bd0
+    name: "国道265号 大戸の口"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.8308
+    lng: 131.1255
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001004.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-0ebd003a
+    name: "阿蘇東登山道路 阿蘇市坊中"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.8806
+    lng: 131.074
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001005.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-e92d425c
+    name: "俵山トンネル"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.8608
+    lng: 130.9732
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001007.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-dfb86073
+    name: "やまなみ道路 荻の草"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.9935
+    lng: 131.148
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001011.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-2c3dce48
+    name: "ミルクロード 鞍岳無線中継所"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.952
+    lng: 131.1213
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001013.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-f0e1d282
+    name: "やまなみ道路 瀬の本"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 33.0724
+    lng: 131.1874
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001014.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-ba276878
+    name: "阿蘇登山道路 山上駐車場"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.8818
+    lng: 131.0752
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001015.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-8462e4c7
+    name: "国道442号 瀬の本"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 33.0736
+    lng: 131.1886
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001016.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-f5d5036c
+    name: "国道442号 奥黒川トンネル"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 33.0986
+    lng: 131.0705
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_001017.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-8676db66
+    name: "念仏橋（菊池地域振興局）"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.9797
+    lng: 130.8132
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_002021.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-9207f78c
+    name: "長洲JRガード下（冠水監視）"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.9322
+    lng: 130.4467
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_003031.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-33fcd49d
+    name: "山小場（芦北地域振興局）"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.299
+    lng: 130.4931
+    image_url: "http://www.asoroadlive.jp/www/cameraimg/camera_005070.jpg"
+    page_url: "http://www.asoroadlive.jp/www/select_area.php"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-0a62e846
+    name: "天草 1号橋（天草五橋・天門橋付近）"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.6118
+    lng: 130.4578
+    image_url: "http://www.asoroadlive.jp/www/amakusa/data/camera_999001.jpg"
+    page_url: "http://www.asoroadlive.jp/www/amakusa/camview/?camid=999001"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-kumamoto-fb23f7a3
+    name: "天草 5号橋（天草五橋・松島橋付近）"
+    operator: "熊本県"
+    category: road
+    prefecture: "43"
+    lat: 32.5875
+    lng: 130.4306
+    image_url: "http://www.asoroadlive.jp/www/amakusa/data/camera_999002.jpg"
+    page_url: "http://www.asoroadlive.jp/www/amakusa/camview/?camid=999002"
+    refresh_sec: 300
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-yamagata-r347-e4e9a156
+    name: "国道347号 鍋越トンネル観測所（山形県側）"
+    operator: "山形県"
+    category: road
+    prefecture: "06"
+    lat: 38.6045
+    lng: 140.5475
+    image_url: "http://www.pref.yamagata.jp/r347/cm1.jpg"
+    page_url: "http://www.pref.yamagata.jp/r347/obs1.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-yamagata-r347-16a60746
+    name: "国道347号 母袋トンネル観測所（山形県側）"
+    operator: "山形県"
+    category: road
+    prefecture: "06"
+    lat: 38.6025
+    lng: 140.533
+    image_url: "http://www.pref.yamagata.jp/r347/cm2.jpg"
+    page_url: "http://www.pref.yamagata.jp/r347/obs2.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-yamagata-r347-4da546c0
+    name: "国道347号 母袋観測所（山形県側）"
+    operator: "山形県"
+    category: road
+    prefecture: "06"
+    lat: 38.6023
+    lng: 140.5299
+    image_url: "http://www.pref.yamagata.jp/r347/cm3.jpg"
+    page_url: "http://www.pref.yamagata.jp/r347/obs3.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-fukushima-otoge-998a75bd
+    name: "国道121号 大峠トンネル 喜多方側坑口"
+    operator: "福島県"
+    category: road
+    prefecture: "07"
+    lat: 37.772
+    lng: 139.962
+    image_url: "http://absv1.f-road.info/ca/cam9401b.jpg"
+    page_url: "http://absv1.f-road.info/ca/camViewA.php?CID=9401&M=2"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-fukushima-otoge-ee33b665
+    name: "国道121号 大峠トンネル 米沢側坑口"
+    operator: "福島県"
+    category: road
+    prefecture: "06"
+    lat: 37.805
+    lng: 139.985
+    image_url: "http://absv1.f-road.info/ca/cam9402b.jpg"
+    page_url: "http://absv1.f-road.info/ca/camViewA.php?CID=9402&M=2"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-ktr-da9521d8
+    name: "国道51号 北利根橋（潮来市永山）"
+    operator: "国土交通省 関東地方整備局 常陸河川国道事務所"
+    category: road
+    prefecture: "08"
+    lat: 35.958829
+    lng: 140.507227
+    accuracy: exact
+    image_url: "https://www.ktr.mlit.go.jp/river/cctv/C05358.jpg"
+    page_url: "https://www.ktr.mlit.go.jp/hitachi/hitachi00909.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は公式値"
+
+  - id: curated-rd-s-hokushin-3b07e902
+    name: "志賀2号トンネル 一ノ瀬側"
+    operator: "長野県 北信建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 36.98849962
+    lng: 138.5754919
+    image_url: "http://hokushin.pref-nagano-roadcamera.jp/CAM_SIMG_0015.jpg"
+    page_url: "http://hokushin.pref-nagano-roadcamera.jp/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-eddfc3da
+    name: "国道474号 三遠南信道 明かり部C2（99.5kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "22"
+    lat: 34.86964
+    lng: 137.68659
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1001L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-24345832
+    name: "国道474号 三遠南信道 明かり部C1（99.3kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "22"
+    lat: 34.87122
+    lng: 137.68607
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1002L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-f9b5c781
+    name: "国道474号 三遠南信道 明かり部C3（97.9kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "22"
+    lat: 34.88231
+    lng: 137.68247
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1003L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-697193f4
+    name: "国道474号 三遠南信道 明かり部C4（97.2kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "22"
+    lat: 34.88785
+    lng: 137.68067
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1004L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-294bf96f
+    name: "国道474号 三遠南信道 明かり部C5（96.5kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "22"
+    lat: 34.89339
+    lng: 137.67886
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1005L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-b99349f4
+    name: "国道474号 三遠南信道 別所TN南（95.5kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "22"
+    lat: 34.90131
+    lng: 137.67629
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1006L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-39e61f72
+    name: "国道474号 三遠南信道 渋川TN南（94.3kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "22"
+    lat: 34.91081
+    lng: 137.6732
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1007L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-4691a6e9
+    name: "国道474号 三遠南信道 三遠TN南（92.4kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "22"
+    lat: 34.92586
+    lng: 137.66831
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1008L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-9fd95dc5
+    name: "国道474号 三遠南信道 三遠TN北（87.7kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "23"
+    lat: 34.96307
+    lng: 137.65621
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1009L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-837b6a4f
+    name: "国道474号 三遠南信道 大島TN北（87.4kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "23"
+    lat: 34.96545
+    lng: 137.65543
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1010L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-127d4eab
+    name: "国道474号 三遠南信道 名号TN南（87.3kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "23"
+    lat: 34.96624
+    lng: 137.65518
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1011L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-e9211044
+    name: "国道474号 三遠南信道 名号TN北（85.9kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "23"
+    lat: 34.97732
+    lng: 137.65157
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1012L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-s-hamamatsu-28b16754
+    name: "国道474号 三遠南信道 明かり部C6（85.7kp）"
+    operator: "国土交通省 中部地方整備局 浜松河川国道事務所"
+    category: road
+    prefecture: "23"
+    lat: 34.97891
+    lng: 137.65106
+    image_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/img/PCR1013L.jpg"
+    page_url: "https://www.cbr.mlit.go.jp/hamamatsu/live_view_road/pc/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。同日に画像の取得を確認。座標は地名・キロポストからの推定"
+
+  - id: curated-rd-w-akita-eaa03137
+    name: "秋田市 明田地下道（東通側）"
+    operator: "秋田市"
+    category: road
+    prefecture: "05"
+    lat: 39.72
+    lng: 140.119
+    feed_type: web_page
+    feed_url: "https://lve.jp/r83l1qPTgVxX/"
+    image_url: "https://lve.jp/r83l1qPTgVxX/"
+    page_url: "https://lve.jp/r83l1qPTgVxX/"
+    note: "2026-12-20 道路カメラ再調査。秋田市公式ページが案内する地下道のライブ映像への誘導型。座標は地名からの推定"
+
+  - id: curated-rd-w-akita-3c1de188
+    name: "秋田市 牛島西アンパス"
+    operator: "秋田市"
+    category: road
+    prefecture: "05"
+    lat: 39.6963
+    lng: 140.1146
+    feed_type: web_page
+    feed_url: "https://lve.jp/LB2RC7QXOwuI/"
+    image_url: "https://lve.jp/LB2RC7QXOwuI/"
+    page_url: "https://lve.jp/LB2RC7QXOwuI/"
+    note: "2026-12-20 道路カメラ再調査。秋田市公式ページが案内する地下道のライブ映像への誘導型。座標は地名からの推定"
+
+  - id: curated-rd-w-akita-f8f752b1
+    name: "秋田市 茨島・大住アンパス"
+    operator: "秋田市"
+    category: road
+    prefecture: "05"
+    lat: 39.7039
+    lng: 140.1023
+    feed_type: web_page
+    feed_url: "https://lve.jp/K_eJPB5kT3_N/"
+    image_url: "https://lve.jp/K_eJPB5kT3_N/"
+    page_url: "https://lve.jp/K_eJPB5kT3_N/"
+    note: "2026-12-20 道路カメラ再調査。秋田市公式ページが案内する地下道のライブ映像への誘導型。座標は地名からの推定"
+
+  - id: curated-rd-w-akita-758c9c81
+    name: "秋田市 楢山大元町地下道"
+    operator: "秋田市"
+    category: road
+    prefecture: "05"
+    lat: 39.7068
+    lng: 140.1291
+    feed_type: web_page
+    feed_url: "https://lve.jp/2cygrEhhp2yd/"
+    image_url: "https://lve.jp/2cygrEhhp2yd/"
+    page_url: "https://lve.jp/2cygrEhhp2yd/"
+    note: "2026-12-20 道路カメラ再調査。秋田市公式ページが案内する地下道のライブ映像への誘導型。座標は地名からの推定"
+
+  - id: curated-rd-w-akita-02eec009
+    name: "秋田市 八幡田地下道"
+    operator: "秋田市"
+    category: road
+    prefecture: "05"
+    lat: 39.7251
+    lng: 140.0853
+    feed_type: web_page
+    feed_url: "https://lve.jp/IWzOxp4TZp3V/"
+    image_url: "https://lve.jp/IWzOxp4TZp3V/"
+    page_url: "https://lve.jp/IWzOxp4TZp3V/"
+    note: "2026-12-20 道路カメラ再調査。秋田市公式ページが案内する地下道のライブ映像への誘導型。座標は地名からの推定"
+
+  - id: curated-rd-w-akita-3e8817e2
+    name: "秋田市 天徳寺地下道"
+    operator: "秋田市"
+    category: road
+    prefecture: "05"
+    lat: 39.71
+    lng: 140.115
+    feed_type: web_page
+    feed_url: "https://lve.jp/ovSmDSRkK9YV/"
+    image_url: "https://lve.jp/ovSmDSRkK9YV/"
+    page_url: "https://lve.jp/ovSmDSRkK9YV/"
+    note: "2026-12-20 道路カメラ再調査。秋田市公式ページが案内する地下道のライブ映像への誘導型。座標は地名からの推定"
