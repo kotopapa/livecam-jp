@@ -29113,3 +29113,157 @@ cameras:
     lat: 31.9209
     lng: 131.4118
     note: "2026-12-20 追加。同社 CAM 1（メイン）。同日 watch で配信中・埋め込み可。CAM 2 は curated-road-interluck-r10-miyazaki"
+
+  # ---- 2026-12-20 道路カメラ再調査（YouTube 中部・近畿。ユーザー判断で採用） ----
+  - id: curated-rd-y-0d51ea8a
+    name: "新倉山浅間公園 忠霊塔（CATV富士五湖）"
+    operator: "CATV富士五湖"
+    video_id: "P0lbn1p9HZQ"
+    category: "scenic"
+    prefecture: "19"
+    lat: 35.5012
+    lng: 138.8014
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「CATV富士五湖 忠霊塔」）。同時配信のあるチャンネルのため video_id。座標は新倉山浅間公園 忠霊塔(NAVITIME・Wikipedia・Maplogs等の座標が一致)。映像の"
+
+  - id: curated-rd-y-917f2eed
+    name: "国道139号 富士見バイパス ENEOS付近（CATV富士五湖）"
+    operator: "CATV富士五湖"
+    video_id: "Czzv0N_pVls"
+    category: "road"
+    prefecture: "19"
+    lat: 35.4858
+    lng: 138.8122
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「CATV富士五湖 富士見バイパス ENEOS付近」）。同時配信のあるチャンネルのため video_id。座標はOSM 富士見バイパス(国道139号)沿いのENEOS。同バイパス沿いにENEOSが2か所(35.4"
+
+  - id: curated-rd-y-0acbb327
+    name: "富士吉田市役所前交差点付近（CATV富士五湖）"
+    operator: "CATV富士五湖"
+    video_id: "C9NIGf-X9ME"
+    category: "road"
+    prefecture: "19"
+    lat: 35.4874
+    lng: 138.8078
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「CATV富士五湖 市役所前交差点付近」）。同時配信のあるチャンネルのため video_id。座標はOSM 富士吉田市役所(way)。「市役所前」の交差点自体は名前検索できず庁舎位置で代用"
+
+  - id: curated-rd-y-1493263a
+    name: "国道20号 上野原地区（上野原市）"
+    operator: "上野原市"
+    video_id: "ghl9m2Ool1o"
+    embed: false
+    category: "road"
+    prefecture: "19"
+    lat: 35.6378
+    lng: 139.1096
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=false を確認（題名「国道20号線付近ライブカメラ」）。同時配信のあるチャンネルのため video_id。座標はGSI 上野原市上野原の代表点。説明に設置場所の具体名なし"
+
+  - id: curated-rd-y-ce232940
+    name: "上野原市役所 中央道方面（上野原市）"
+    operator: "上野原市"
+    video_id: "oALGeebog1o"
+    embed: false
+    category: "scenic"
+    prefecture: "19"
+    lat: 35.6303
+    lng: 139.1086
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=false を確認（題名「中央道方面ライブカメラ」）。同時配信のあるチャンネルのため video_id。座標は説明「上野原市役所に設置したカメラ」。OSM 上野原市役所"
+
+  - id: curated-rd-y-80d24d6e
+    name: "秋山川・県道35号 秋山地区（上野原市）"
+    operator: "上野原市"
+    video_id: "9SDOACZwT9Y"
+    embed: false
+    category: "road"
+    prefecture: "19"
+    lat: 35.5689
+    lng: 139.0673
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=false を確認（題名「秋山川・県道35号線ライブカメラ」）。同時配信のあるチャンネルのため video_id。座標はGSI 上野原市秋山の代表点。説明は「秋山地区」「秋山川および県道35号」のみ"
+
+  - id: curated-rd-y-d751760d
+    name: "国道18号バイパス 軽井沢消防署付近（軽井沢町）"
+    operator: "軽井沢町"
+    video_id: "1UcjSImOE9s"
+    category: "road"
+    prefecture: "20"
+    lat: 36.3382
+    lng: 138.5894
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「国道18号バイパス（軽井沢グリーンライン）消防署付近」）。同時配信のあるチャンネルのため video_id。座標は映像の字幕「軽井沢消防署 国道18号バイパス」。OSM 佐久広域連合 軽井沢消防署"
+
+  - id: curated-rd-y-608209c7
+    name: "中央道 談合坂SA付近（YBS山梨放送）"
+    operator: "YBS山梨放送"
+    video_id: "3rdUZAeQr1c"
+    category: "road"
+    prefecture: "19"
+    lat: 35.6281
+    lng: 139.046
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【中央道ライブカメラ】談合坂SA付近」）。同時配信のあるチャンネルのため video_id。座標はOSM 談合坂SA(上り)。上り(35.6281,139.0460)と下り(35.6325,139."
+
+  - id: curated-rd-y-b3bc506c
+    name: "掛尾交差点（ケーブルテレビ富山）"
+    operator: "ケーブルテレビ富山"
+    video_id: "Zc1D_1Dpxq0"
+    category: "road"
+    prefecture: "16"
+    lat: 36.6668
+    lng: 137.21
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「掛尾交差点ライブカメラ」）。同時配信のあるチャンネルのため video_id。座標はOSM 掛尾町(信号)=掛尾交差点"
+
+  - id: curated-rd-y-98ca85bb
+    name: "富山IC（ケーブルテレビ富山）"
+    operator: "ケーブルテレビ富山"
+    video_id: "pLesrQ-qDjU"
+    category: "road"
+    prefecture: "16"
+    lat: 36.6553
+    lng: 137.2081
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「富山インターチェンジライブカメラ（ケーブルテレビ富山）」）。同時配信のあるチャンネルのため video_id。座標はOSM 富山IC"
+
+  - id: curated-rd-y-c2209195
+    name: "県民会館前交差点（ケーブルテレビ富山）"
+    operator: "ケーブルテレビ富山"
+    video_id: "TtuU0gWxME4"
+    category: "road"
+    prefecture: "16"
+    lat: 36.6945
+    lng: 137.213
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「県民会館前交差点ライブカメラ（ケーブルテレビ富山）」）。同時配信のあるチャンネルのため video_id。座標はOSM 県民会館前(信号)"
+
+  - id: curated-rd-y-8a99347e
+    name: "太子竜野バイパス 太子北IC付近西側（定点カメラチャンネル 兵庫県）"
+    operator: "定点カメラチャンネル 兵庫県"
+    video_id: "Ds0dsdLXApc"
+    category: "road"
+    prefecture: "28"
+    lat: 34.8475
+    lng: 134.5816
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【試験配信中】太子町（太子竜野バイパス）太子北インター付近西側　定点カメラ」）。同時配信のあるチャンネルのため video_id。座標はOSM 太子北ランプ2か所のうち西側(34.8475,134.5816)。題名「太子北インター付近西"
+
+  - id: curated-rd-y-e219d3a1
+    name: "国道2号 姫路 神子岡前交差点付近（定点カメラチャンネル 兵庫県）"
+    operator: "定点カメラチャンネル 兵庫県"
+    video_id: "seLIvh_h8y0"
+    category: "road"
+    prefecture: "28"
+    lat: 34.8383
+    lng: 134.6701
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「【試験配信中】国道2号線　姫路神子岡前交差点付近　定点カメラ」）。同時配信のあるチャンネルのため video_id。座標はOSM 神子岡前(信号)"
+
+  - id: curated-rd-y-e9785562
+    name: "丹波市 市島町 高谷山ライブカメラ（805たんば）"
+    operator: "たんばコミュニティエフエム 805たんば"
+    video_id: "heKJ1tGzKro"
+    category: "scenic"
+    prefecture: "28"
+    lat: 35.216
+    lng: 135.1579
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「兵庫県丹波市/市島町ライブカメラ」）。同時配信のあるチャンネルのため video_id。座標は説明「丹波市市島町岩戸 高谷山(443m) たんばコミュニティFM 高谷山中継所」。GSI 市島町岩"
+
+  - id: curated-rd-y-9802bde3
+    name: "丹波市 高谷山から福知山方面ライブカメラ（805たんば）"
+    operator: "たんばコミュニティエフエム 805たんば"
+    video_id: "uNCGISO4sCM"
+    category: "scenic"
+    prefecture: "28"
+    lat: 35.216
+    lng: 135.1579
+    note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「兵庫県丹波市/福知山市ライブカメラ」）。同時配信のあるチャンネルのため video_id。座標は同じ高谷山中継所(市島町岩戸)。題名は福知山市ライブカメラ。座標は上と同じ"

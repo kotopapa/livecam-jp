@@ -1,5 +1,5 @@
 {
- "version": "2026-12-20T07:56:20Z",
+ "version": "2026-12-20T08:34:18Z",
  "urgent_version": "2026-11-25T10:27:32Z",
  "cameras": [
   {
@@ -1088317,6 +1088317,1602 @@
    "feed": {
     "type": "still_image",
     "url": "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03917.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 京都国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 京都国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-0d51ea8a",
+   "name": "新倉山浅間公園 忠霊塔（CATV富士五湖）",
+   "name_kana": null,
+   "lat": 35.5012,
+   "lng": 138.8014,
+   "coord_accuracy": "approx",
+   "category": "scenic",
+   "prefecture": "19",
+   "country": null,
+   "municipality": "19202",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "P0lbn1p9HZQ",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=P0lbn1p9HZQ"
+   },
+   "operator": "CATV富士五湖",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=P0lbn1p9HZQ",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：CATV富士五湖（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-917f2eed",
+   "name": "国道139号 富士見バイパス ENEOS付近（CATV富士五湖）",
+   "name_kana": null,
+   "lat": 35.4858,
+   "lng": 138.8122,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "19",
+   "country": null,
+   "municipality": "19202",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "Czzv0N_pVls",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=Czzv0N_pVls"
+   },
+   "operator": "CATV富士五湖",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=Czzv0N_pVls",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：CATV富士五湖（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-0acbb327",
+   "name": "富士吉田市役所前交差点付近（CATV富士五湖）",
+   "name_kana": null,
+   "lat": 35.4874,
+   "lng": 138.8078,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "19",
+   "country": null,
+   "municipality": "19202",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "C9NIGf-X9ME",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=C9NIGf-X9ME"
+   },
+   "operator": "CATV富士五湖",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=C9NIGf-X9ME",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：CATV富士五湖（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-1493263a",
+   "name": "国道20号 上野原地区（上野原市）",
+   "name_kana": null,
+   "lat": 35.6378,
+   "lng": 139.1096,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "19",
+   "country": null,
+   "municipality": "19212",
+   "river_or_route": null,
+   "feed": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=ghl9m2Ool1o",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=ghl9m2Ool1o"
+   },
+   "operator": "上野原市",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=ghl9m2Ool1o",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：上野原市（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-ce232940",
+   "name": "上野原市役所 中央道方面（上野原市）",
+   "name_kana": null,
+   "lat": 35.6303,
+   "lng": 139.1086,
+   "coord_accuracy": "approx",
+   "category": "scenic",
+   "prefecture": "19",
+   "country": null,
+   "municipality": "19212",
+   "river_or_route": null,
+   "feed": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=oALGeebog1o",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=oALGeebog1o"
+   },
+   "operator": "上野原市",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=oALGeebog1o",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：上野原市（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-80d24d6e",
+   "name": "秋山川・県道35号 秋山地区（上野原市）",
+   "name_kana": null,
+   "lat": 35.5689,
+   "lng": 139.0673,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "19",
+   "country": null,
+   "municipality": "19212",
+   "river_or_route": null,
+   "feed": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=9SDOACZwT9Y",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=9SDOACZwT9Y"
+   },
+   "operator": "上野原市",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=9SDOACZwT9Y",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：上野原市（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-d751760d",
+   "name": "国道18号バイパス 軽井沢消防署付近（軽井沢町）",
+   "name_kana": null,
+   "lat": 36.3382,
+   "lng": 138.5894,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "20",
+   "country": null,
+   "municipality": "20321",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "1UcjSImOE9s",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=1UcjSImOE9s"
+   },
+   "operator": "軽井沢町",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=1UcjSImOE9s",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：軽井沢町（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-608209c7",
+   "name": "中央道 談合坂SA付近（YBS山梨放送）",
+   "name_kana": null,
+   "lat": 35.6281,
+   "lng": 139.046,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "19",
+   "country": null,
+   "municipality": "19212",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "3rdUZAeQr1c",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=3rdUZAeQr1c"
+   },
+   "operator": "YBS山梨放送",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=3rdUZAeQr1c",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：YBS山梨放送（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-b3bc506c",
+   "name": "掛尾交差点（ケーブルテレビ富山）",
+   "name_kana": null,
+   "lat": 36.6668,
+   "lng": 137.21,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "16",
+   "country": null,
+   "municipality": "16201",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "Zc1D_1Dpxq0",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=Zc1D_1Dpxq0"
+   },
+   "operator": "ケーブルテレビ富山",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=Zc1D_1Dpxq0",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：ケーブルテレビ富山（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-98ca85bb",
+   "name": "富山IC（ケーブルテレビ富山）",
+   "name_kana": null,
+   "lat": 36.6553,
+   "lng": 137.2081,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "16",
+   "country": null,
+   "municipality": "16201",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "pLesrQ-qDjU",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=pLesrQ-qDjU"
+   },
+   "operator": "ケーブルテレビ富山",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=pLesrQ-qDjU",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：ケーブルテレビ富山（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-c2209195",
+   "name": "県民会館前交差点（ケーブルテレビ富山）",
+   "name_kana": null,
+   "lat": 36.6945,
+   "lng": 137.213,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "16",
+   "country": null,
+   "municipality": "16201",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "TtuU0gWxME4",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=TtuU0gWxME4"
+   },
+   "operator": "ケーブルテレビ富山",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=TtuU0gWxME4",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：ケーブルテレビ富山（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-8a99347e",
+   "name": "太子竜野バイパス 太子北IC付近西側（定点カメラチャンネル 兵庫県）",
+   "name_kana": null,
+   "lat": 34.8475,
+   "lng": 134.5816,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28464",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "Ds0dsdLXApc",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=Ds0dsdLXApc"
+   },
+   "operator": "定点カメラチャンネル 兵庫県",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=Ds0dsdLXApc",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：定点カメラチャンネル 兵庫県（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-e219d3a1",
+   "name": "国道2号 姫路 神子岡前交差点付近（定点カメラチャンネル 兵庫県）",
+   "name_kana": null,
+   "lat": 34.8383,
+   "lng": 134.6701,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28201",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "seLIvh_h8y0",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=seLIvh_h8y0"
+   },
+   "operator": "定点カメラチャンネル 兵庫県",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=seLIvh_h8y0",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：定点カメラチャンネル 兵庫県（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-e9785562",
+   "name": "丹波市 市島町 高谷山ライブカメラ（805たんば）",
+   "name_kana": null,
+   "lat": 35.216,
+   "lng": 135.1579,
+   "coord_accuracy": "approx",
+   "category": "scenic",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28223",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "heKJ1tGzKro",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=heKJ1tGzKro"
+   },
+   "operator": "たんばコミュニティエフエム 805たんば",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=heKJ1tGzKro",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：たんばコミュニティエフエム 805たんば（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-9802bde3",
+   "name": "丹波市 高谷山から福知山方面ライブカメラ（805たんば）",
+   "name_kana": null,
+   "lat": 35.216,
+   "lng": 135.1579,
+   "coord_accuracy": "approx",
+   "category": "scenic",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28223",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "uNCGISO4sCM",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=uNCGISO4sCM"
+   },
+   "operator": "たんばコミュニティエフエム 805たんば",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=uNCGISO4sCM",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：たんばコミュニティエフエム 805たんば（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（YouTube、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-nagano-avis-b3cfabf3",
+   "name": "国道152号 上田市 中丸子（上田建設事務所）",
+   "name_kana": null,
+   "lat": 36.3305,
+   "lng": 138.2809,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "20",
+   "country": null,
+   "municipality": "20203",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "http://www.avis.ne.jp/~chouken/ueda/rp016b.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "http://www.avis.ne.jp/~chouken/ueda/"
+   },
+   "operator": "長野県 上田建設事務所",
+   "source": {
+    "page_url": "http://www.avis.ne.jp/~chouken/ueda/",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：長野県 上田建設事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（静止画・誘導型、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-shimoda-db96ad58",
+   "name": "国道414号 河津町梨本（下田土木事務所）",
+   "name_kana": null,
+   "lat": 34.8103,
+   "lng": 138.9246,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "22",
+   "country": null,
+   "municipality": "22302",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://izu-s.pref.shizuoka.jp/shimoda/06_nashimoto/cam_nashimoto.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://izu-s.pref.shizuoka.jp/shimoda/06_nashimoto/"
+   },
+   "operator": "静岡県 下田土木事務所",
+   "source": {
+    "page_url": "https://izu-s.pref.shizuoka.jp/shimoda/06_nashimoto/",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：静岡県 下田土木事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（静止画・誘導型、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-osaka-c04711",
+   "name": "国道2号 神崎大橋大阪側",
+   "name_kana": null,
+   "lat": 34.7133,
+   "lng": 135.4508,
+   "coord_accuracy": "exact",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27113",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C04711.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/osaka/"
+   },
+   "operator": "国土交通省 近畿地方整備局 大阪国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/osaka/",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 大阪国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-osaka-c04710",
+   "name": "国道2号 神崎大橋兵庫側",
+   "name_kana": null,
+   "lat": 34.7143,
+   "lng": 135.4486,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27113",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C04710.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/osaka/"
+   },
+   "operator": "国土交通省 近畿地方整備局 大阪国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/osaka/",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 大阪国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-osaka-c00257",
+   "name": "国道25号 亀ノ瀬奈良側",
+   "name_kana": null,
+   "lat": 34.5812,
+   "lng": 135.6734,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27221",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C00257.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/osaka/"
+   },
+   "operator": "国土交通省 近畿地方整備局 大阪国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/osaka/",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 大阪国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-osaka-c00258",
+   "name": "国道25号 亀ノ瀬大阪側",
+   "name_kana": null,
+   "lat": 34.5824,
+   "lng": 135.6746,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27221",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C00258.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/osaka/"
+   },
+   "operator": "国土交通省 近畿地方整備局 大阪国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/osaka/",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 大阪国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-osaka-c03793",
+   "name": "国道26号 JRアンダーパス南側カメラ",
+   "name_kana": null,
+   "lat": 34.6489,
+   "lng": 135.499,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27122",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C03793.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/osaka/"
+   },
+   "operator": "国土交通省 近畿地方整備局 大阪国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/osaka/",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 大阪国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-osaka-c00272",
+   "name": "国道26号 泉南トンネル大阪側",
+   "name_kana": null,
+   "lat": 34.3603,
+   "lng": 135.2695,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27228",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C00272.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/osaka/"
+   },
+   "operator": "国土交通省 近畿地方整備局 大阪国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/osaka/",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 大阪国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-osaka-c04216",
+   "name": "国道26号 深日トンネル大阪側",
+   "name_kana": null,
+   "lat": 34.3147,
+   "lng": 135.1563,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27366",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C04216.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/osaka/"
+   },
+   "operator": "国土交通省 近畿地方整備局 大阪国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/osaka/",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 大阪国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-osaka-c04712",
+   "name": "国道43号 新伝法大橋",
+   "name_kana": null,
+   "lat": 34.6926,
+   "lng": 135.4472,
+   "coord_accuracy": "exact",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27104",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C04712.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/osaka/"
+   },
+   "operator": "国土交通省 近畿地方整備局 大阪国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/osaka/",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 大阪国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-osaka-c00301",
+   "name": "国道165号 柏原IC付近大阪側",
+   "name_kana": null,
+   "lat": 34.5561,
+   "lng": 135.644,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27221",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C00301.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/osaka/"
+   },
+   "operator": "国土交通省 近畿地方整備局 大阪国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/osaka/",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 大阪国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-osaka-c00302",
+   "name": "国道165号 柏原IC付近奈良側",
+   "name_kana": null,
+   "lat": 34.5573,
+   "lng": 135.6452,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27221",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C00302.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/osaka/"
+   },
+   "operator": "国土交通省 近畿地方整備局 大阪国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/osaka/",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 大阪国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-himeji-c03826",
+   "name": "三津",
+   "name_kana": null,
+   "lat": 35.0221,
+   "lng": 134.5504,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28227",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/himeji/pic/C03826.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/himeji/bousai/livecam/r29.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 姫路河川国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/himeji/bousai/livecam/r29.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 姫路河川国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-shiga-c00202",
+   "name": "国道21号 醒ヶ井",
+   "name_kana": null,
+   "lat": 35.3278,
+   "lng": 136.3453,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "25",
+   "country": null,
+   "municipality": "25214",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/shiga/pic/C00202.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/shiga/live/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 滋賀国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/shiga/live/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 滋賀国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-shiga-c03565",
+   "name": "国道161号 北小松",
+   "name_kana": null,
+   "lat": 35.2594,
+   "lng": 135.9617,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "25",
+   "country": null,
+   "municipality": "25201",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/shiga/pic/C03565.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/shiga/live/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 滋賀国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/shiga/live/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 滋賀国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-hyogo-c04751",
+   "name": "国道175号 西脇トンネル南坑口",
+   "name_kana": null,
+   "lat": 34.9721,
+   "lng": 134.9759,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28213",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/hyogo/pic/C04751.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 兵庫国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 兵庫国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-hyogo-c02511",
+   "name": "国道175号 硯町1",
+   "name_kana": null,
+   "lat": 34.6518,
+   "lng": 134.9788,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28203",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/hyogo/pic/C02511.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 兵庫国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 兵庫国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-hyogo-c04748",
+   "name": "国道175号 硯町2",
+   "name_kana": null,
+   "lat": 34.6508,
+   "lng": 134.9784,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28203",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/hyogo/pic/C04748.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 兵庫国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 兵庫国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-hyogo-c02553",
+   "name": "国道2号 浜手バイパス",
+   "name_kana": null,
+   "lat": 34.6827,
+   "lng": 135.187,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28110",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/hyogo/pic/C02553.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 兵庫国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 兵庫国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-toyooka-c04940",
+   "name": "笠波トンネル鳥取側",
+   "name_kana": null,
+   "lat": 35.4293,
+   "lng": 134.6031,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28585",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/toyooka/pic/C04940.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/toyooka/bosai/road/road-camera.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 豊岡河川国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/toyooka/bosai/road/road-camera.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 豊岡河川国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-toyooka-c04936",
+   "name": "笠波トンネル京都側",
+   "name_kana": null,
+   "lat": 35.4305,
+   "lng": 134.6043,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "28",
+   "country": null,
+   "municipality": "28585",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/toyooka/pic/C04936.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/toyooka/bosai/road/road-camera.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 豊岡河川国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/toyooka/bosai/road/road-camera.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 豊岡河川国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-kyoto-c03913",
+   "name": "京田辺トンネル1",
+   "name_kana": null,
+   "lat": 34.8235,
+   "lng": 135.7227,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27210",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03913.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 京都国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 京都国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-kyoto-c03909",
+   "name": "京田辺トンネル2",
+   "name_kana": null,
+   "lat": 34.8188,
+   "lng": 135.7199,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "27",
+   "country": null,
+   "municipality": "27210",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03909.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 京都国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 京都国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-kyoto-c03924",
+   "name": "千代原口トンネル下り坑外",
+   "name_kana": null,
+   "lat": 34.9826,
+   "lng": 135.6933,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "26",
+   "country": null,
+   "municipality": "26111",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03924.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 京都国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 京都国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-kyoto-c03922",
+   "name": "千代原口トンネル下り1",
+   "name_kana": null,
+   "lat": 34.9838,
+   "lng": 135.6945,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "26",
+   "country": null,
+   "municipality": "26111",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03922.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 京都国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 京都国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-kyoto-c03919",
+   "name": "千代原口トンネル上り1",
+   "name_kana": null,
+   "lat": 34.985,
+   "lng": 135.6957,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "26",
+   "country": null,
+   "municipality": "26111",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03919.jpg",
+    "refresh_sec": 600,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+   },
+   "operator": "国土交通省 近畿地方整備局 京都国道事務所",
+   "source": {
+    "page_url": "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html",
+    "terms_url": "https://www.kkr.mlit.go.jp/link.html",
+    "license": "unknown",
+    "attribution": "映像提供：国土交通省 近畿地方整備局 京都国道事務所"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-20 道路カメラ再調査（国交省 近畿の事務所ページ、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-s-kkr-kyoto-c03921",
+   "name": "千代原口トンネル上り坑外",
+   "name_kana": null,
+   "lat": 34.9862,
+   "lng": 135.6969,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "26",
+   "country": null,
+   "municipality": "26111",
+   "river_or_route": null,
+   "feed": {
+    "type": "still_image",
+    "url": "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03921.jpg",
     "refresh_sec": 600,
     "requires_referer": false,
     "headers": {}

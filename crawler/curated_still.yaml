@@ -89137,3 +89137,331 @@ cameras:
     page_url: "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
     refresh_sec: 600
     note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  # ---- 2026-12-20 道路カメラ再調査（長野・静岡の取りこぼし） ----
+  - id: curated-rd-s-nagano-avis-b3cfabf3
+    name: "国道152号 上田市 中丸子（上田建設事務所）"
+    operator: "長野県 上田建設事務所"
+    category: road
+    prefecture: "20"
+    lat: 36.3305
+    lng: 138.2809
+    image_url: "http://www.avis.ne.jp/~chouken/ueda/rp016b.jpg"
+    page_url: "http://www.avis.ne.jp/~chouken/ueda/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。既収録の配信元の取りこぼし。座標は町名からの推定"
+
+  - id: curated-rd-s-shimoda-db96ad58
+    name: "国道414号 河津町梨本（下田土木事務所）"
+    operator: "静岡県 下田土木事務所"
+    category: road
+    prefecture: "22"
+    lat: 34.8103
+    lng: 138.9246
+    image_url: "https://izu-s.pref.shizuoka.jp/shimoda/06_nashimoto/cam_nashimoto.jpg"
+    page_url: "https://izu-s.pref.shizuoka.jp/shimoda/06_nashimoto/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。既収録の配信元の取りこぼし。座標は町名からの推定"
+
+  # ---- 2026-12-20 道路カメラ再調査（国交省 近畿地方整備局 事務所ページの静止画） ----
+  - id: curated-rd-s-kkr-osaka-c04711
+    name: "国道2号 神崎大橋大阪側"
+    operator: "国土交通省 近畿地方整備局 大阪国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.7133
+    lng: 135.4508
+    accuracy: exact
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C04711.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/osaka/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は名前付き地点の位置"
+
+  - id: curated-rd-s-kkr-osaka-c04710
+    name: "国道2号 神崎大橋兵庫側"
+    operator: "国土交通省 近畿地方整備局 大阪国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.7143
+    lng: 135.4486
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C04710.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/osaka/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-osaka-c00257
+    name: "国道25号 亀ノ瀬奈良側"
+    operator: "国土交通省 近畿地方整備局 大阪国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.5812
+    lng: 135.6734
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C00257.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/osaka/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-osaka-c00258
+    name: "国道25号 亀ノ瀬大阪側"
+    operator: "国土交通省 近畿地方整備局 大阪国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.5824
+    lng: 135.6746
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C00258.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/osaka/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-osaka-c03793
+    name: "国道26号 JRアンダーパス南側カメラ"
+    operator: "国土交通省 近畿地方整備局 大阪国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.6489
+    lng: 135.499
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C03793.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/osaka/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-osaka-c00272
+    name: "国道26号 泉南トンネル大阪側"
+    operator: "国土交通省 近畿地方整備局 大阪国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.3603
+    lng: 135.2695
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C00272.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/osaka/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-osaka-c04216
+    name: "国道26号 深日トンネル大阪側"
+    operator: "国土交通省 近畿地方整備局 大阪国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.3147
+    lng: 135.1563
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C04216.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/osaka/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-osaka-c04712
+    name: "国道43号 新伝法大橋"
+    operator: "国土交通省 近畿地方整備局 大阪国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.6926
+    lng: 135.4472
+    accuracy: exact
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C04712.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/osaka/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は名前付き地点の位置"
+
+  - id: curated-rd-s-kkr-osaka-c00301
+    name: "国道165号 柏原IC付近大阪側"
+    operator: "国土交通省 近畿地方整備局 大阪国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.5561
+    lng: 135.644
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C00301.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/osaka/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-osaka-c00302
+    name: "国道165号 柏原IC付近奈良側"
+    operator: "国土交通省 近畿地方整備局 大阪国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.5573
+    lng: 135.6452
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/osaka/pic/C00302.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/osaka/"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-himeji-c03826
+    name: "三津"
+    operator: "国土交通省 近畿地方整備局 姫路河川国道事務所"
+    category: road
+    prefecture: "28"
+    lat: 35.0221
+    lng: 134.5504
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/himeji/pic/C03826.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/himeji/bousai/livecam/r29.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-shiga-c00202
+    name: "国道21号 醒ヶ井"
+    operator: "国土交通省 近畿地方整備局 滋賀国道事務所"
+    category: road
+    prefecture: "25"
+    lat: 35.3278
+    lng: 136.3453
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/shiga/pic/C00202.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/shiga/live/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-shiga-c03565
+    name: "国道161号 北小松"
+    operator: "国土交通省 近畿地方整備局 滋賀国道事務所"
+    category: road
+    prefecture: "25"
+    lat: 35.2594
+    lng: 135.9617
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/shiga/pic/C03565.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/shiga/live/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-hyogo-c04751
+    name: "国道175号 西脇トンネル南坑口"
+    operator: "国土交通省 近畿地方整備局 兵庫国道事務所"
+    category: road
+    prefecture: "28"
+    lat: 34.9721
+    lng: 134.9759
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/hyogo/pic/C04751.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-hyogo-c02511
+    name: "国道175号 硯町1"
+    operator: "国土交通省 近畿地方整備局 兵庫国道事務所"
+    category: road
+    prefecture: "28"
+    lat: 34.6518
+    lng: 134.9788
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/hyogo/pic/C02511.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-hyogo-c04748
+    name: "国道175号 硯町2"
+    operator: "国土交通省 近畿地方整備局 兵庫国道事務所"
+    category: road
+    prefecture: "28"
+    lat: 34.6508
+    lng: 134.9784
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/hyogo/pic/C04748.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-hyogo-c02553
+    name: "国道2号 浜手バイパス"
+    operator: "国土交通省 近畿地方整備局 兵庫国道事務所"
+    category: road
+    prefecture: "28"
+    lat: 34.6827
+    lng: 135.187
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/hyogo/pic/C02553.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/hyogo/douroinfo/cam/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-toyooka-c04940
+    name: "笠波トンネル鳥取側"
+    operator: "国土交通省 近畿地方整備局 豊岡河川国道事務所"
+    category: road
+    prefecture: "28"
+    lat: 35.4293
+    lng: 134.6031
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/toyooka/pic/C04940.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/toyooka/bosai/road/road-camera.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-toyooka-c04936
+    name: "笠波トンネル京都側"
+    operator: "国土交通省 近畿地方整備局 豊岡河川国道事務所"
+    category: road
+    prefecture: "28"
+    lat: 35.4305
+    lng: 134.6043
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/toyooka/pic/C04936.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/toyooka/bosai/road/road-camera.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-kyoto-c03913
+    name: "京田辺トンネル1"
+    operator: "国土交通省 近畿地方整備局 京都国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.8235
+    lng: 135.7227
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03913.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-kyoto-c03909
+    name: "京田辺トンネル2"
+    operator: "国土交通省 近畿地方整備局 京都国道事務所"
+    category: road
+    prefecture: "27"
+    lat: 34.8188
+    lng: 135.7199
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03909.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-kyoto-c03924
+    name: "千代原口トンネル下り坑外"
+    operator: "国土交通省 近畿地方整備局 京都国道事務所"
+    category: road
+    prefecture: "26"
+    lat: 34.9826
+    lng: 135.6933
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03924.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-kyoto-c03922
+    name: "千代原口トンネル下り1"
+    operator: "国土交通省 近畿地方整備局 京都国道事務所"
+    category: road
+    prefecture: "26"
+    lat: 34.9838
+    lng: 135.6945
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03922.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-kyoto-c03919
+    name: "千代原口トンネル上り1"
+    operator: "国土交通省 近畿地方整備局 京都国道事務所"
+    category: road
+    prefecture: "26"
+    lat: 34.985
+    lng: 135.6957
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03919.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
+
+  - id: curated-rd-s-kkr-kyoto-c03921
+    name: "千代原口トンネル上り坑外"
+    operator: "国土交通省 近畿地方整備局 京都国道事務所"
+    category: road
+    prefecture: "26"
+    lat: 34.9862
+    lng: 135.6969
+    image_url: "https://www.seishiga.kkr.mlit.go.jp/kyoto/pic/C03921.jpg"
+    page_url: "https://www.kkr.mlit.go.jp/kyoto/traffic/livecamera/index.html"
+    refresh_sec: 600
+    note: "2026-12-20 道路カメラ再調査。事務所ページの固定URL静止画（道路情報提供システムに無い地点）。座標は地名からの推定"
