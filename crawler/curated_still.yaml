@@ -89949,10 +89949,9 @@ cameras:
     prefecture: "25"
     lat: 35.115341
     lng: 135.958115
-    feed_type: camidx_latest
+    feed_type: web_page   # 2026-12-20 配信元が古い画像を 40 分以内に消すため、都度解決をやめて誘導型に
     feed_url: "https://www.shiga-dourokousha.or.jp/"
-    camera_ref: "live_picture"
     image_url: "https://www.shiga-dourokousha.or.jp/"
     page_url: "https://www.shiga-dourokousha.or.jp/"
     refresh_sec: 60
-    note: "2026-12-20 道路カメラ再調査。トップページの画像名が毎回変わるため都度解決（crawler/sources/page_latest.py）。座標は守山側料金所付近の推定"
+    note: "2026-12-20 道路カメラ再調査。トップページの画像名が約 1 分ごとに変わり、古い画像は 40 分以内に消えるため誘導型。座標は守山側料金所付近の推定"

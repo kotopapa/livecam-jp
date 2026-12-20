@@ -1,5 +1,5 @@
 {
- "version": "2026-12-20T08:56:34Z",
+ "version": "2026-12-20T09:15:46Z",
  "urgent_version": "2026-11-25T10:27:32Z",
  "cameras": [
   {
@@ -1091080,12 +1091080,11 @@
    "municipality": "25207",
    "river_or_route": null,
    "feed": {
-    "type": "camidx_latest",
+    "type": "web_page",
     "url": "https://www.shiga-dourokousha.or.jp/",
     "refresh_sec": 60,
     "requires_referer": false,
-    "headers": {},
-    "camera_ref": "live_picture"
+    "headers": {}
    },
    "fallback": {
     "type": "web_page",
