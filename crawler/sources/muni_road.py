@@ -22,11 +22,11 @@ MINAMIOGUNI_PAGE = "https://www.town.minamioguni.lg.jp/webcam/"
 # 固定小規模サイト（実地確認済みの直URL・座標は設置交差点の手動指定）
 FIXED_CAMERAS = [
     dict(id="muni-niimi-wl02", name="国道180号 千屋温泉入口", pref="33",
-         operator="新見市", lat=35.058, lng=133.470, route="国道180号",
+         operator="新見市", lat=35.169672, lng=133.410579, route="国道180号",
          feed="https://camera.city.niimi.okayama.jp/gazo/wl02/image.jpg",
          page="https://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/242.html"),
     dict(id="muni-niimi-wl03", name="国道182号 九の坂トンネル", pref="33",
-         operator="新見市", lat=34.923, lng=133.555, route="国道182号",
+         operator="新見市", lat=35.015426, lng=133.416744, route="国道182号",
          feed="https://camera.city.niimi.okayama.jp/gazo/wl03/image.jpg",
          page="https://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/242.html"),
     dict(id="muni-takamori-tateno", name="立野交差点", pref="43",

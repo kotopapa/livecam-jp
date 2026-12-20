@@ -3248,8 +3248,8 @@ cameras:
     operator: "真庭市"
     category: healing
     prefecture: "33"
-    lat: 35.0576
-    lng: 133.7492
+    lat: 35.1905   # 2026-12-20 温泉街の位置に修正（おおよそ）
+    lng: 133.7345
     image_url: "https://www.city.maniwa.lg.jp/live/images/yubarahureai/image2.jpg"
     page_url: "https://www.city.maniwa.lg.jp/site/live-cam/1373.html"
     note: 1分更新・固定URL
@@ -3259,8 +3259,8 @@ cameras:
     operator: "真庭市"
     category: road
     prefecture: "33"
-    lat: 35.0486
-    lng: 133.7488
+    lat: 35.18498   # 2026-12-20 岡山県 冬期道路気象情報システムの掲載位置に修正
+    lng: 133.729935
     image_url: "https://www.city.maniwa.lg.jp/live/images/yubara/image2.jpg"
     page_url: "https://www.city.maniwa.lg.jp/site/live-cam/1365.html"
     note: 1分更新・固定URL
@@ -41311,8 +41311,8 @@ cameras:
     operator: "真庭市"
     category: road
     prefecture: "33"
-    lat: 35.157154
-    lng: 133.616211
+    lat: 35.15742   # 2026-12-20 岡山県 冬期道路気象情報システムの掲載位置に修正
+    lng: 133.6236
     image_url: "https://www.city.maniwa.lg.jp/live/images/mikamo/image2.jpg"
     page_url: "https://www.city.maniwa.lg.jp/site/live-cam/1364.html"
     note: "2026-09-30 全国多角調査 鉱脈追加(veins_muni)。image/jpeg 35KB、1分更新。市設置の道路カメラ（県・国交省系ではない）"
@@ -41322,8 +41322,8 @@ cameras:
     operator: "真庭市"
     category: road
     prefecture: "33"
-    lat: 35.302132
-    lng: 133.648834
+    lat: 35.283127   # 2026-12-20 岡山県 冬期道路気象情報システムの掲載位置に修正
+    lng: 133.695394
     image_url: "https://www.city.maniwa.lg.jp/live/images/root482/image2.jpg"
     page_url: "https://www.city.maniwa.lg.jp/site/live-cam/1366.html"
     note: "2026-09-30 全国多角調査 鉱脈追加(veins_muni)。image/jpeg 31KB、1分更新"
