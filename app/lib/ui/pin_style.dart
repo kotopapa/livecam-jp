@@ -17,6 +17,7 @@ const Map<String, Color> categoryColors = {
   'port': Color(0xFF7B3FE4),    // 港湾=紫
   'scenic': Color(0xFFE07B00),  // 景観=橙（濃）
   'healing': Color(0xFFEC5F9B), // 癒し=ピンク（動物・星空など）
+  'sky': Color(0xFF4A9BEA),     // 空=空色（上空を映すお天気カメラ。2026-12-20 追加）
   'other': Color(0xFF8D6E63),   // その他=茶
 };
 
@@ -33,6 +34,7 @@ IconData? categoryIcon(String key) => switch (key) {
       'port' => Icons.anchor,
       'scenic' => Icons.photo_camera, // 2026-09-27 ユーザー選定（双眼鏡は小さいと判別できなかった）
       'healing' => Icons.pets,
+      'sky' => Icons.cloud,
       _ => Icons.location_city, // 'other' 及び未知キー（街角・施設が多いのでビル群。2026-09-27 ユーザー選定）
     };
 
@@ -147,6 +149,7 @@ const List<String> categoryKeys = [
   'port',
   'scenic',
   'healing',
+  'sky',
   'other',
 ];
 

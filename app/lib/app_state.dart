@@ -144,7 +144,7 @@ class AppState extends ChangeNotifier {
 
   /// 地図のフィルタ（カテゴリ・動画のみ）
   static const Set<String> _allCategories = {
-    'river', 'road', 'volcano', 'dam', 'coast', 'port', 'scenic', 'healing', 'other'
+    'river', 'road', 'volcano', 'dam', 'coast', 'port', 'scenic', 'healing', 'sky', 'other'
   };
   final Set<String> enabledCategories = {..._allCategories};
   bool videoOnly = false;
@@ -212,11 +212,11 @@ class AppState extends ChangeNotifier {
       hideUncertain ||
       favoritesOnly ||
       okOnly ||
-      enabledCategories.length != 9;
+      enabledCategories.length != _allCategories.length;
 
   /// 効いている絞り込み条件の数（地図下部パネルの「絞り込み {count}」表示用）。
   /// 検索語・動画のみ・海外非表示・位置不確か非表示・お気に入りのみ・正常のみを
-  /// それぞれ1、カテゴリが9種未満なら1として数える
+  /// それぞれ1、カテゴリを1つでも外していれば1として数える
   int get activeFilterCount {
     var n = 0;
     if (searchQuery.isNotEmpty) n++;
@@ -225,7 +225,7 @@ class AppState extends ChangeNotifier {
     if (hideUncertain) n++;
     if (favoritesOnly) n++;
     if (okOnly) n++;
-    if (enabledCategories.length != 9) n++;
+    if (enabledCategories.length != _allCategories.length) n++;
     return n;
   }
 

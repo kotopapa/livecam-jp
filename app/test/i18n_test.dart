@@ -345,7 +345,7 @@ void main() {
       ];
       const categories = [
         'river', 'road', 'volcano', 'dam', 'coast', 'port', 'scenic',
-        'healing', 'other',
+        'healing', 'sky', 'other',
       ];
       for (final locale in _allLocales) {
         final l10n = await _load(tester, locale);
@@ -451,7 +451,7 @@ void main() {
         }
         for (final c in [
           'river', 'road', 'volcano', 'dam', 'coast', 'port', 'scenic',
-          'healing', 'other',
+          'healing', 'sky', 'other',
         ]) {
           final s = categoryLabelOf(l10n, c);
           expect(s.length, lessThanOrEqualTo(24),

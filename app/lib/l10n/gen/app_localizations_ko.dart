@@ -164,6 +164,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get categoryHealing => '힐링';
 
   @override
+  String get categorySky => '하늘';
+
+  @override
   String get categoryOther => '기타';
 
   @override

@@ -166,6 +166,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get categoryHealing => 'Thư giãn';
 
   @override
+  String get categorySky => 'Bầu trời';
+
+  @override
   String get categoryOther => 'Khác';
 
   @override

@@ -394,6 +394,12 @@ abstract class AppLocalizations {
   /// **'癒し'**
   String get categoryHealing;
 
+  /// No description provided for @categorySky.
+  ///
+  /// In ja, this message translates to:
+  /// **'空'**
+  String get categorySky;
+
   /// No description provided for @categoryOther.
   ///
   /// In ja, this message translates to:

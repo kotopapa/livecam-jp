@@ -55,7 +55,7 @@ void main() {
   });
 
   group('AppState.clearFilters', () {
-    test('全ての絞り込みを解除し、カテゴリを9種すべて有効に戻す', () {
+    test('全ての絞り込みを解除し、カテゴリをすべて有効に戻す', () {
       final app = _buildApp();
       app.setSearchQuery('渋谷');
       app.setVideoOnly(true);
@@ -78,7 +78,8 @@ void main() {
       expect(app.hideUncertain, isFalse);
       expect(app.favoritesOnly, isFalse);
       expect(app.okOnly, isFalse);
-      expect(app.enabledCategories.length, 9);
+      expect(app.enabledCategories.length, 10);
+      expect(app.enabledCategories, contains('sky'));
       expect(app.hasActiveFilters, isFalse);
       expect(app.activeFilterCount, 0);
     });

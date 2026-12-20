@@ -163,6 +163,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get categoryHealing => '治愈';
 
   @override
+  String get categorySky => '天空';
+
+  @override
   String get categoryOther => '其他';
 
   @override
@@ -3387,6 +3390,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get categoryHealing => '療癒';
+
+  @override
+  String get categorySky => '天空';
 
   @override
   String get categoryOther => '其他';

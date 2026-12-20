@@ -37,6 +37,7 @@ String categoryLabelOf(AppLocalizations l10n, String category) =>
       'port' => l10n.categoryPort,
       'scenic' => l10n.categoryScenic,
       'healing' => l10n.categoryHealing,
+      'sky' => l10n.categorySky,
       _ => l10n.categoryOther,
     };
 

@@ -163,6 +163,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get categoryHealing => '癒し';
 
   @override
+  String get categorySky => '空';
+
+  @override
   String get categoryOther => 'その他';
 
   @override
@@ -3405,6 +3408,9 @@ class AppLocalizationsJaHira extends AppLocalizationsJa {
 
   @override
   String get categoryHealing => 'いやし';
+
+  @override
+  String get categorySky => 'そら';
 
   @override
   String get categoryOther => 'そのほか';

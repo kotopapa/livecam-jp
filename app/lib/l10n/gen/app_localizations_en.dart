@@ -166,6 +166,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get categoryHealing => 'Relaxing';
 
   @override
+  String get categorySky => 'Sky';
+
+  @override
   String get categoryOther => 'Other';
 
   @override
