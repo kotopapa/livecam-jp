@@ -25,6 +25,10 @@ on:
         description: "通知本文"
         required: true
         default: "全国ライブカメラ地図のPush通知テストです。実際の警報ではありません"
+      collapse:
+        description: "同じ値の通知は端末で1件に置き換わる(複数トピックへ同じ通知を送るとき)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -48,6 +52,7 @@ jobs:
           MODE: ${{ inputs.mode }}
           TITLE: ${{ inputs.title }}
           BODY: ${{ inputs.body }}
+          COLLAPSE: ${{ inputs.collapse }}
         run: |
           python - <<'EOF'
           import json, os, requests
@@ -96,9 +101,25 @@ jobs:
               # token未指定のときだけ行う
               raise SystemExit(0)
               r.raise_for_status()
+          import time
+          failed = []
           for topic in os.environ.get("TOPICS", "").split(","):
               topic = topic.strip()
-              if topic:
-                  send_push(token, project, topic,
-                            os.environ["TITLE"], os.environ["BODY"])
+              if not topic:
+                  continue
+              # 1件の失敗で残りを止めない（多数のトピックへ送る途中で 429 が出うる）
+              for attempt in range(3):
+                  try:
+                      send_push(token, project, topic,
+                                os.environ["TITLE"], os.environ["BODY"],
+                                collapse=os.environ.get("COLLAPSE", "").strip())
+                      break
+                  except Exception as e:
+                      print("retry", topic, e)
+                      time.sleep(5 * (attempt + 1))
+              else:
+                  failed.append(topic)
+              time.sleep(0.05)
+          if failed:
+              raise SystemExit(f"送信失敗: {failed}")
           EOF
