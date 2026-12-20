@@ -53,4 +53,42 @@ void main() {
     expect(c.latitude, closeTo(35.005, 1e-9));
     expect(c.longitude, closeTo(139.005, 1e-9));
   });
+
+  group('finestItemsWithin', () {
+    // 0.5度四方の範囲に、0.01度刻みで n 台を並べる
+    List<Camera> grid(int n) => [
+          for (var i = 0; i < n; i++)
+            cam('c$i', 35.0 + (i ~/ 40) * 0.01, 139.0 + (i % 40) * 0.01)
+        ];
+
+    test('上限以内なら低ズームでも全部を個別に出す', () {
+      final items = finestItemsWithin(grid(100), 10,
+          south: 34.9, north: 35.4, west: 138.9, east: 139.5, max: 120)!;
+      expect(items.length, 100);
+      expect(items.every((i) => !i.isCluster), isTrue);
+    });
+
+    test('上限を超えたら細かい束にして、台数は失わない', () {
+      final cams = grid(400);
+      final items = finestItemsWithin(cams, 10,
+          south: 34.9, north: 35.4, west: 138.9, east: 139.5, max: 120)!;
+      expect(items.length, lessThanOrEqualTo(120));
+      expect(items.fold<int>(0, (s, i) => s + i.count), 400);
+      // 従来の束より細かい
+      expect(items.length, greaterThan(clusterCameras(cams, 10).length));
+    });
+
+    test('どの細かさでも収まらなければ null', () {
+      expect(
+          finestItemsWithin(grid(400), 10,
+              south: 34.9, north: 35.4, west: 138.9, east: 139.5, max: 3),
+          isNull);
+    });
+
+    test('範囲から離れたカメラは含めない', () {
+      final items = finestItemsWithin([cam('a', 35.1, 139.1), cam('far', 43.0, 141.3)], 10,
+          south: 34.9, north: 35.4, west: 138.9, east: 139.5, max: 120)!;
+      expect(items.map((i) => i.camera!.id), ['a']);
+    });
+  });
 }

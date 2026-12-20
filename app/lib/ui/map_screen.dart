@@ -3659,6 +3659,27 @@ class _MapScreenState extends State<MapScreen> {
     ];
   }
 
+  /// 画面に出すカメラと束。上限（[_maxCameraMarkers]）に収まるかぎり細かく出す
+  /// （2026-12-20 要望: 市域が見える縮尺では束ねず個別に出してほしい）。
+  /// 画面付近の台数が上限以下なら全部を個別のピンにし、超えるなら束の格子を
+  /// 細かいほうから順に試す（[finestItemsWithin]）。上限は iOS の Google Maps SDK が
+  /// マーカーの数に対して固まるための制約で、これを超えては出さない
+  List<MapItem> _itemsForView(List<Camera> cams) {
+    final b = _visibleBounds;
+    if (b == null || (b.east - b.west).abs() >= 300) {
+      return _cullToViewport(clusterCameras(cams, _zoom));
+    }
+    if (b.east > b.west) {
+      final items = finestItemsWithin(cams, _zoom,
+          south: b.south, north: b.north, west: b.west, east: b.east, max: _maxCameraMarkers);
+      if (items != null) {
+        _lastCullCenter = _center;
+        return items;
+      }
+    }
+    return _cullToViewport(clusterCameras(cams, _zoom));
+  }
+
   /// パンで表示領域が1/4以上動いたらマーカーを再構築する（余白を食い潰す前に）
   void _maybeRebuildForPan() {
     final last = _lastCullCenter;
@@ -4158,7 +4179,7 @@ class _MapScreenState extends State<MapScreen> {
     if (_route != null) {
       cams = cams.where((c) => _routeCameraIds.contains(c.id)).toList();
     }
-    final items = _cullToViewport(clusterCameras(cams, _zoom));
+    final items = _itemsForView(cams);
     // iOS の Google Maps SDK はマーカーを1つ足すたびに全マーカーのアクセシビリティ
     // 情報を作り直す（-[GMSVectorMapView buildVisibleAccessibilityItems]）ため、
     // 一度に数百個を足すと主スレッドが10秒以上止まりウォッチドッグで強制終了される
