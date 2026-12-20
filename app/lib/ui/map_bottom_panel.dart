@@ -82,10 +82,10 @@ class MapCategoryChips extends StatelessWidget {
           key: const Key('map_category_chips'),
           scrollDirection: Axis.horizontal,
           padding: const EdgeInsets.fromLTRB(12, 2, 12, 6),
-          itemCount: categoryKeys.length,
+          itemCount: categoryChipOrder.length,
           separatorBuilder: (_, _) => const SizedBox(width: 8),
           itemBuilder: (context, i) {
-            final key = categoryKeys[i];
+            final key = categoryChipOrder[i];
             final on = selected.contains(key);
             return Semantics(
               button: true,

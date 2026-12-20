@@ -153,6 +153,21 @@ const List<String> categoryKeys = [
   'other',
 ];
 
+/// 地図の検索窓の下に並べるチップの順（よく見られる種類を前に。2026-12-20 ユーザー指定:
+/// 河川・道路はそのまま、景観と空を前へ、火山は後ろへ）
+const List<String> categoryChipOrder = [
+  'river',
+  'road',
+  'scenic',
+  'sky',
+  'coast',
+  'port',
+  'dam',
+  'healing',
+  'volcano',
+  'other',
+];
+
 /// 位置未確定（coord_accuracy が exact 以外）の縁取り色（SPEC 9.2②）
 const Color uncertainBorderColor = Color(0xFFFFC400);
 
