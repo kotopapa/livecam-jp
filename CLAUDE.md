@@ -508,3 +508,13 @@ python site/build.py                            # 配信ファイル生成
 - 地図の検索窓の下に種類のチップ（`MapCategoryChips`、順は `categoryChipOrder`）。何も選んでいなければ全種類、押すとその種類だけ、続けて押すと足す・外す（`AppState.tapCategoryChip`）。下部の「絞り込み」と同じ `enabledCategories` を共有する
 - 地図のピンは、画面付近が 120 個以内なら全部を個別に、超えるなら 120 個に収まるいちばん細かい束にする（`finestItemsWithin`）。120 個の上限は iOS の Google Maps SDK の制約で変えていない。密な地域で全部を個別に出すには、ピンをタイルに描き込む方式が要る（未着手）
 - 手動のお知らせ Push は `push-test.yml` に `collapse`（複数トピックを購読している人にも 1 件にまとめる）を付けて送る。2026-12-20 に関東の雪予報で初めて実施。毎回ユーザーの明示の指示で送る
+
+## 道路カメラの再調査（2026-12-20追記）
+
+- 利用者の指摘「道路のカメラが少ない地域がある」を受けて 8 班で調べ、ユーザー判断で採用した分を追加した。ID は `mlit-roadinfo-8[345]c*`（道路情報提供システムの関東・北陸・中部）、`curated-still-ihighway-*`（SA・PA）、`curated-rd-s-*`（静止画）、`curated-rd-w-*`（誘導型）、`curated-rd-y-*` と `curated-vo-lc24-*`（YouTube）
+- **道路情報提供システムの関東(83)・北陸(84)・中部(85)は、事務所サイト直のパーサが拾っていない地点が約 250 あった**（新潟 107・静岡 50・三重 46・岐阜 33 など）。既存の道路カメラから 300m 以内に無く、名前も一致しない 238 台を `mlit_roadinfo` 型で台帳に直接入れた。`crawler/sources/mlit_roadinfo.py` の BUREAUS は変えていない（週次クロールの対象外のまま。monitor は feed.url ごとに解決するので動く）。この 3 局を調べ直すときは、管理 ID と 300m・名前の照合で差分を出す
+- **近畿地方整備局の事務所ページ（`https://www.seishiga.kkr.mlit.go.jp/<事務所>/pic/C<5桁>.jpg`、固定 URL・10 分更新）には、道路情報提供システムに無い地点がある**（大阪国道は全部。C 番号は同システムの管理 ID `86C<5桁>` と同じ）。座標は公開が無く、名前からの推定
+- **画像ファイル名だけで台帳との重複を判定しない**。`C00200.jpg` のような番号は、和歌山県の河川カメラや関東地整と偶然一致する。重複は画像 URL の完全一致か、ホストまで含めて見る
+- **iHighway の誘導型の座標を IC 名で引くと同名の地名に飛ぶ**（名神 大津IC が熊本県大津町、九州道 広川IC が和歌山県広川町に置かれていた。2026-10-04 の見直しで exact にしていた 2 台）。SA・PA は OpenStreetMap の `highway=services|rest_area` を名前で引き、上り・下りを見分けて置いた
+- 県・市の静止画の出どころ: 岡山県 冬期道路気象 `road-camera.pref.okayama.jp/img/current_poNN.jpg`（20）、熊本県 `asoroadlive.jp/www/cameraimg/camera_<ID>.jpg`（http のみ、17）、大田市 `iot-dataview.ginzan-tv.jp/cam/odacity/camNNN/cam_photo.jpg`（15）、浜松河川国道 国道 474 号 `live_view_road/pc/img/PCR10NNL.jpg`（13。位置はキロポストから IC 間を按分）、山形県 鍋越峠 `pref.yamagata.jp/r347/cmN.jpg`、福島県 大峠 `absv1.f-road.info/ca/cam940Nb.jpg`
+- 県の道路カメラが無い県: 香川・徳島・鹿児島・宮崎・沖縄。徳島県は公開システムを整備中（2027 年に再確認）
