@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../l10n/l10n.dart';
+import 'pin_style.dart';
 
 /// 地図上部に浮かせる検索ピル（Googleマップ風レイアウト。2026-09-27）。
 ///
@@ -50,6 +51,80 @@ class MapSearchPill extends StatelessWidget {
               ),
             ),
           ),
+        ),
+      ),
+    );
+  }
+}
+
+/// 検索ピルの下に並べる、カメラの種類のチップ（横スクロール。2026-12-20 要望:
+/// 種類で絞るたびに下部の「絞り込み」を開くのが手間）。
+///
+/// 何も選んでいなければ全種類を表示。チップを押すとその種類だけになり、
+/// 続けて押すと足す・外す（[selected] が空＝全部表示）
+class MapCategoryChips extends StatelessWidget {
+  const MapCategoryChips({super.key, required this.selected, required this.onTap});
+
+  static const double height = 36;
+
+  final Set<String> selected;
+  final ValueChanged<String> onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final l10n = context.l10n;
+    return MediaQuery.withClampedTextScaling(
+      maxScaleFactor: 1.2,
+      child: SizedBox(
+        height: height + 8,
+        child: ListView.separated(
+          key: const Key('map_category_chips'),
+          scrollDirection: Axis.horizontal,
+          padding: const EdgeInsets.fromLTRB(12, 2, 12, 6),
+          itemCount: categoryKeys.length,
+          separatorBuilder: (_, _) => const SizedBox(width: 8),
+          itemBuilder: (context, i) {
+            final key = categoryKeys[i];
+            final on = selected.contains(key);
+            return Semantics(
+              button: true,
+              selected: on,
+              child: Material(
+                color: on ? scheme.secondaryContainer : scheme.surface,
+                elevation: 2,
+                shadowColor: Colors.black38,
+                shape: StadiumBorder(
+                  side: on ? BorderSide(color: scheme.primary, width: 1.5) : BorderSide.none,
+                ),
+                clipBehavior: Clip.antiAlias,
+                child: InkWell(
+                  key: Key('map_cat_chip_$key'),
+                  onTap: () => onTap(key),
+                  borderRadius: BorderRadius.circular(height / 2),
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(8, 0, 12, 0),
+                    child: Row(mainAxisSize: MainAxisSize.min, children: [
+                      CircleAvatar(
+                        backgroundColor: categoryColor(key),
+                        radius: 10,
+                        child: CategoryGlyph(key, size: 12),
+                      ),
+                      const SizedBox(width: 6),
+                      Text(
+                        categoryLabelOf(l10n, key),
+                        style: TextStyle(
+                          fontSize: 13,
+                          fontWeight: on ? FontWeight.bold : FontWeight.normal,
+                          color: on ? scheme.onSecondaryContainer : scheme.onSurface,
+                        ),
+                      ),
+                    ]),
+                  ),
+                ),
+              ),
+            );
+          },
         ),
       ),
     );

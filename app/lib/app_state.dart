@@ -154,6 +154,26 @@ class AppState extends ChangeNotifier {
   bool okOnly = false; // 現在映っている（state=ok）もののみ
   String searchQuery = '';
 
+  /// 地図の検索窓の下のチップで選んでいる種類。全種類が有効なら空
+  /// （＝何も選んでいない。全部表示）
+  Set<String> get chipSelectedCategories =>
+      enabledCategories.length == _allCategories.length ? const {} : enabledCategories;
+
+  /// 検索窓の下のチップを押したとき。全部表示中ならその種類だけにし、
+  /// すでに絞っていれば足す・外す。1つも残らなければ全部表示に戻す
+  void tapCategoryChip(String category) {
+    if (enabledCategories.length == _allCategories.length) {
+      enabledCategories
+        ..clear()
+        ..add(category);
+    } else if (!enabledCategories.remove(category)) {
+      enabledCategories.add(category);
+    } else if (enabledCategories.isEmpty) {
+      enabledCategories.addAll(_allCategories);
+    }
+    notifyListeners();
+  }
+
   void toggleCategory(String category) {
     if (!enabledCategories.remove(category)) enabledCategories.add(category);
     notifyListeners();

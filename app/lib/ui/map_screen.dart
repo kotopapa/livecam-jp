@@ -4327,13 +4327,26 @@ class _MapScreenState extends State<MapScreen> {
             onTap: () => _openPlaceSearch(context),
           ),
         ),
+        // カメラの種類のチップ（検索ピルの下・横スクロール）
+        Positioned(
+          left: 0,
+          right: 0,
+          top: MediaQuery.of(context).padding.top + 12 + 48 + 6,
+          child: MapCategoryChips(
+            selected: widget.app.chipSelectedCategories,
+            onTap: (key) {
+              Analytics.event('category_chip', params: {'category': key});
+              widget.app.tapCategoryChip(key);
+            },
+          ),
+        ),
         // 「いま起きていること」（発生時だけ検索ピルの下・右端に丸いボタン）。展開中も
         // 地図は触れるままにし、地図を動かしたらボタンに戻す（透明バリアで地図を塞ぐと
         // 「カードが出ている間は地図が触れない」不具合になる。2026-09-27 報告）
         if (_situation != null && _situation!.isNotable) ...[
           Positioned(
             right: 12,
-            top: MediaQuery.of(context).padding.top + 12 + 48 + 8,
+            top: MediaQuery.of(context).padding.top + 12 + 48 + 6 + MapCategoryChips.height + 10,
             child: SituationOverlay(
               situation: _situation!,
               expanded: _situationExpanded,
@@ -5143,7 +5156,7 @@ class _KjDivider extends StatelessWidget {
         // 昔／今のラベル（境界の両側）
         if (vertical)
           Positioned(
-            left: pos - 60, top: MediaQuery.of(context).padding.top + 64, width: 120,
+            left: pos - 60, top: MediaQuery.of(context).padding.top + 64 + 44, width: 120,
             child: IgnorePointer(
                 child: Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [label(oldLabel), label(newLabel)])),
           )

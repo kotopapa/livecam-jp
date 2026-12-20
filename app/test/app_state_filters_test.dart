@@ -54,6 +54,33 @@ void main() {
     });
   });
 
+  group('AppState.tapCategoryChip', () {
+    test('全部表示中に押すとその種類だけになり、続けて押すと足す・外す', () {
+      final app = _buildApp();
+      expect(app.chipSelectedCategories, isEmpty);
+
+      app.tapCategoryChip('sky');
+      expect(app.enabledCategories, {'sky'});
+      expect(app.chipSelectedCategories, {'sky'});
+      expect(app.activeFilterCount, 1);
+
+      app.tapCategoryChip('coast');
+      expect(app.enabledCategories, {'sky', 'coast'});
+
+      app.tapCategoryChip('sky');
+      expect(app.enabledCategories, {'coast'});
+    });
+
+    test('最後の1つを外すと全部表示に戻る', () {
+      final app = _buildApp();
+      app.tapCategoryChip('river');
+      app.tapCategoryChip('river');
+      expect(app.enabledCategories.length, 10);
+      expect(app.chipSelectedCategories, isEmpty);
+      expect(app.activeFilterCount, 0);
+    });
+  });
+
   group('AppState.clearFilters', () {
     test('全ての絞り込みを解除し、カテゴリをすべて有効に戻す', () {
       final app = _buildApp();
