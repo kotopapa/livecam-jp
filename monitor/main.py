@@ -194,6 +194,36 @@ def channel_resolution_order(cams: list[dict], state_all: dict) -> list[dict]:
 BUDGET_SEC = int(os.environ.get("MONITOR_BUDGET_SEC", str(20 * 60)))
 
 
+# 応答の遅い誘導先ページ（1 ページ数秒かかり、台数も多い）。毎回全部を確認すると
+# 時間予算を食うので、1 回の監視では「前回の確認が古い順」に上限までだけ確認する。
+# ウェザーニュースの個別ページは約 3,000 台あり、1 台あたり 1〜2 日に 1 回の確認になる
+SLOW_PAGE_HOSTS = ("weathernews.jp/onebox/livecam",)
+SLOW_PAGE_MAX_PER_RUN = int(os.environ.get("MONITOR_SLOW_PAGE_MAX", "40"))
+
+
+def _is_slow_page(camera: dict) -> bool:
+    url = (camera.get("feed", {}) or {}).get("url") or ""
+    return any(h in url for h in SLOW_PAGE_HOSTS)
+
+
+def limit_slow_pages(cameras: list[dict], state_all: dict, now_iso: str,
+                     max_per_run: int = SLOW_PAGE_MAX_PER_RUN) -> list[dict]:
+    """応答の遅いページのカメラを、前回の確認が古い順に max_per_run 台だけ残す。
+
+    選んだカメラの state に slow_checked_at を書く（確認の成否によらず順番を回すため）。
+    ほかのカメラはそのまま返す。選ばれなかったカメラは前回の結果が保たれる"""
+    slow = [c for c in cameras if _is_slow_page(c)]
+    if len(slow) <= max_per_run:
+        chosen = slow
+    else:
+        slow.sort(key=lambda c: (state_all.get(c["id"]) or {}).get("slow_checked_at") or "")
+        chosen = slow[:max_per_run]
+    keep = {c["id"] for c in chosen}
+    for cid in keep:
+        state_all.setdefault(cid, {})["slow_checked_at"] = now_iso
+    return [c for c in cameras if not _is_slow_page(c) or c["id"] in keep]
+
+
 def run(shard: str | None = None, domestic: bool = False) -> int:
     """domestic=False: 国内限定ホスト以外を確認して status.json に書く（GitHub Actions）。
     domestic=True: 国内限定ホストだけを確認して status_domestic.json に書く（国内の端末）"""
@@ -220,6 +250,8 @@ def run(shard: str | None = None, domestic: bool = False) -> int:
     state_all: dict = {}
     if state_path.exists():
         state_all = json.loads(state_path.read_text(encoding="utf-8"))
+
+    cameras = limit_slow_pages(cameras, state_all, datetime.now(timezone.utc).isoformat())
 
     # 既存statusを読み、今回チェックしない群（シャード外）の結果を保持する
     statuses: dict = {}

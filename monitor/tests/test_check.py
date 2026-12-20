@@ -496,3 +496,23 @@ def test_youtube_video_oembed_without_metadata_is_marked():
     # 題名が入っていれば、これまでどおり印なしの保留
     r = check_camera(FakeSession([FakeResponse(200, _OEMBED_FULL), shell]), _yt_camera(), state)
     assert "_oembed_empty" not in r and r["state"] == "unknown"
+
+
+def test_slow_pages_are_checked_oldest_first_up_to_the_limit():
+    # ウェザーニュースの個別ページは応答が遅く台数が多いので、1 回の監視では古い順に上限まで
+    from monitor.main import limit_slow_pages
+
+    wn = lambda i: {"id": f"w{i}", "feed": {"url": f"https://weathernews.jp/onebox/livecam/kanto/tokyo/{i}/"}}
+    other = {"id": "o", "feed": {"url": "https://example.jp/a.jpg"}}
+    cams = [wn(1), other, wn(2), wn(3)]
+    state = {"w1": {"slow_checked_at": "2026-12-20T02:00:00+00:00"},
+             "w3": {"slow_checked_at": "2026-12-19T00:00:00+00:00"}}
+    got = limit_slow_pages(cams, state, "2026-12-20T06:00:00+00:00", max_per_run=2)
+    assert [c["id"] for c in got] == ["o", "w2", "w3"]      # 未確認 → 古い順。ほかのカメラは残る
+    assert state["w2"]["slow_checked_at"] == "2026-12-20T06:00:00+00:00"
+    assert state["w1"]["slow_checked_at"] == "2026-12-20T02:00:00+00:00"
+    # 次の回は w1 が先頭に来る
+    got = limit_slow_pages(cams, state, "2026-12-20T06:30:00+00:00", max_per_run=1)
+    assert [c["id"] for c in got] == ["w1", "o"]
+    # 上限以内なら全部
+    assert len(limit_slow_pages(cams, {}, "x", max_per_run=10)) == 4

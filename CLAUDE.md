@@ -498,3 +498,13 @@ python site/build.py                            # 配信ファイル生成
 - オンボーディングの挿絵は WebP（q92、各 40KB。PNG は各 280KB だった）。Flutter は WebP を標準で表示できる
 - 未使用の依存を外した: cupertino_icons（フォント 257KB が同梱されていた）、youtube_player_iframe（埋め込みは自前の WebView）。`image` パッケージは `lib/util/png_encoder.dart`（RGBA→PNG の最小エンコーダ、zlib は dart:io）で置き換えた（タイルの切り出しで iOS の Google Maps SDK が Flutter 標準の PNG を受け付けない問題の回避に使っていた）
 - 残りの内訳（arm64）: libflutter.so 11.8MB（エンジン。削れない）・libapp.so 11.1MB（Dart コード）・classes.dex 7.4MB（Firebase 3 種・AdMob・Maps・Billing。R8 の minify/shrink は有効）。**`--split-debug-info` を付けると libapp.so は 9.4MB（−1.6MB）になるが、Crashlytics の Dart スタックトレースが読めなくなるため、採用するなら `firebase crashlytics:symbols:upload` をリリース手順に組み込む必要がある**（未採用）
+
+## カテゴリ「空」とウェザーニュースのカメラ（2026-12-20追記）
+
+- **カテゴリ `sky`（空）を 1.7.12 で追加**。上空を映すお天気カメラ用で、ウェザーニュースのライブカメラ（ID `curated-wni-<camid小文字>`、curated_still.yaml、個別ページへの誘導型）に付けている。名前で海岸・港湾・道路と分かるものはその種類のまま
+- **アプリは知らないカテゴリのカメラを地図に出さない**（`AppState.enabledCategories` に含まれるものだけ表示）。1.7.11 以前では `sky` のカメラが見えない。今後カテゴリを足すときは、先にアプリを公開してから台帳を切り替える。公式サイト（site/build.py の LP_CATS）は知らないカテゴリを other に数えるので落ちない
+- ウェザーニュースは規約で転載・転用に事前許諾が要るため、画像は載せず誘導型だけ（2026-12-20 ユーザー判断で全件採用。既存カメラと 500m 以内で同名のものは重複として外した）。座標は配信元の値が小数 3 桁なので approx、municipality は配信元の市区町村コード
+- **応答の遅い誘導先ページは 1 回の監視で古い順に 40 台まで**（`monitor/main.py` の `SLOW_PAGE_HOSTS` / `limit_slow_pages`）。ウェザーニュースの個別ページは初回の応答に数秒かかり約 3,000 台あるので、全部を毎回確認すると時間予算を食う。1 台あたり 1〜2 日に 1 回の確認になる
+- 地図の検索窓の下に種類のチップ（`MapCategoryChips`、順は `categoryChipOrder`）。何も選んでいなければ全種類、押すとその種類だけ、続けて押すと足す・外す（`AppState.tapCategoryChip`）。下部の「絞り込み」と同じ `enabledCategories` を共有する
+- 地図のピンは、画面付近が 120 個以内なら全部を個別に、超えるなら 120 個に収まるいちばん細かい束にする（`finestItemsWithin`）。120 個の上限は iOS の Google Maps SDK の制約で変えていない。密な地域で全部を個別に出すには、ピンをタイルに描き込む方式が要る（未着手）
+- 手動のお知らせ Push は `push-test.yml` に `collapse`（複数トピックを購読している人にも 1 件にまとめる）を付けて送る。2026-12-20 に関東の雪予報で初めて実施。毎回ユーザーの明示の指示で送る
