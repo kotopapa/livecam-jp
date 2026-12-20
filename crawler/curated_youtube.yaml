@@ -2754,7 +2754,7 @@ cameras:
     prefecture: "14"
     lat: 35.319
     lng: 139.551
-    note: "鶴岡八幡宮参道段葛。同chに第2(UrZWLQSjOuQ)・第3(5bEHNKM2H2k)あり"
+    note: "鶴岡八幡宮参道段葛。同chに第2・第3は 2026-12-21 に別カメラとして収録"
 
   # 2026-10-28 チャンネル登録化（旧 hxKBnoLH0uk → Z9Q9akr7QSE。同チャンネルが複数拠点を同時配信するので題名に「材木座海岸」を含む枠だけを選ぶ）
   - id: curated-r2-8dd282ef
@@ -29268,3 +29268,75 @@ cameras:
     lat: 35.216
     lng: 135.1579
     note: "2026-12-20 道路カメラ再調査。同日 watch で配信中・playableInEmbed=true を確認（題名「兵庫県丹波市/福知山市ライブカメラ」）。同時配信のあるチャンネルのため video_id。座標は同じ高谷山中継所(市島町岩戸)。題名は福知山市ライブカメラ。座標は上と同じ"
+
+  # ---- 2026-12-21 藤沢周辺の YouTube 調査（ユーザー判断で採用） ----
+  - id: curated-vo-lc24-14-036d21ab
+    name: "藤沢市川名（ライブカメラ）"
+    operator: "livecamera24.jp 形式のチャンネル（運営者未確認）"
+    channel_id: "UChG9HRGqQjTzcQI6PG6Q5fw"
+    category: "road"
+    prefecture: "14"
+    lat: 35.33519
+    lng: 139.497162
+    note: "2026-12-21 藤沢周辺の YouTube 調査。同日 watch で配信中・playableInEmbed=true を確認。日替わり枠の可能性があるため channel_id。座標は町名の代表点（推定）"
+
+  - id: curated-vo-lc24-14-f4c12049
+    name: "平塚市平塚 東海道（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCMhGcR5HHwPKyeOBnRrevCQ"
+    category: "road"
+    prefecture: "14"
+    lat: 35.32658
+    lng: 139.339294
+    note: "2026-12-21 藤沢周辺の YouTube 調査。同日 watch で配信中・playableInEmbed=true を確認。日替わり枠の可能性があるため channel_id。座標は町名の代表点（推定）"
+
+  - id: curated-vo-lc24-14-d641029a
+    name: "大和市福田（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCWT0ZSeNmEu-8e-Okzf70sA"
+    category: "road"
+    prefecture: "14"
+    lat: 35.451729
+    lng: 139.463974
+    note: "2026-12-21 藤沢周辺の YouTube 調査。同日 watch で配信中・playableInEmbed=true を確認。日替わり枠の可能性があるため channel_id。座標は町名の代表点（推定）"
+
+  - id: curated-vo-lc24-14-bcd29b43
+    name: "平塚市小鍋島（livecamera24）"
+    operator: "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）"
+    channel_id: "UCaI4toLNWKWHCE2XEgQqwgA"
+    category: "other"
+    prefecture: "14"
+    lat: 35.376118
+    lng: 139.331665
+    note: "2026-12-21 藤沢周辺の YouTube 調査。同日 watch で配信中・playableInEmbed=true を確認。日替わり枠の可能性があるため channel_id。座標は町名の代表点（推定）"
+
+  - id: curated-vo-lc24-14-0769ac8a
+    name: "鎌倉市 海沿い（ライブカメラ）"
+    operator: "livecamera24.jp 形式のチャンネル（運営者未確認）"
+    channel_id: "UCO_sehtKBKmIw6aizF2_xKA"
+    embed: false
+    category: "coast"
+    prefecture: "14"
+    lat: 35.3035
+    lng: 139.527
+    note: "2026-12-21 藤沢周辺の YouTube 調査。同日 watch で配信中・playableInEmbed=false を確認。日替わり枠の可能性があるため channel_id。座標は映像からの推定（海岸沿いの道路。地点は未特定）"
+
+  - id: curated-rd-y-d530bfed
+    name: "鎌倉 若宮大路 段葛（第2・鎌倉駅方面）"
+    operator: "置石fm."
+    video_id: "UrZWLQSjOuQ"
+    category: "scenic"
+    prefecture: "14"
+    lat: 35.3192
+    lng: 139.5511
+    note: "2026-12-21 藤沢周辺の YouTube 調査。同日 watch で配信中・playableInEmbed=true を確認。同時配信のあるチャンネルのため video_id。座標は既収録の第1カメラ付近（推定）"
+
+  - id: curated-rd-y-cd563c98
+    name: "鎌倉 若宮大路 段葛（第3・俯瞰）"
+    operator: "置石fm."
+    video_id: "XX4VTy0Z4K0"
+    category: "scenic"
+    prefecture: "14"
+    lat: 35.3194
+    lng: 139.5513
+    note: "2026-12-21 藤沢周辺の YouTube 調査。同日 watch で配信中・playableInEmbed=true を確認。同時配信のあるチャンネルのため video_id。座標は既収録の第1カメラ付近（推定）"

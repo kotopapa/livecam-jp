@@ -1,5 +1,5 @@
 {
- "version": "2026-12-20T19:35:47Z",
+ "version": "2026-12-20T19:49:01Z",
  "urgent_version": "2026-11-25T10:27:32Z",
  "cameras": [
   {
@@ -1091101,6 +1091101,272 @@
     "status": "approved",
     "reviewed_at": "2026-12-20",
     "note": "bulk: 2026-12-20 道路カメラ再調査（都度解決型、ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-vo-lc24-14-036d21ab",
+   "name": "藤沢市川名（ライブカメラ）",
+   "name_kana": null,
+   "lat": 35.33519,
+   "lng": 139.497162,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "14",
+   "country": null,
+   "municipality": "14205",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_channel",
+    "url": "UChG9HRGqQjTzcQI6PG6Q5fw",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/channel/UChG9HRGqQjTzcQI6PG6Q5fw/live"
+   },
+   "operator": "livecamera24.jp 形式のチャンネル（運営者未確認）",
+   "source": {
+    "page_url": "https://www.youtube.com/channel/UChG9HRGqQjTzcQI6PG6Q5fw/live",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：livecamera24.jp 形式のチャンネル（運営者未確認）（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-21 藤沢周辺の YouTube 調査（ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-vo-lc24-14-f4c12049",
+   "name": "平塚市平塚 東海道（livecamera24）",
+   "name_kana": null,
+   "lat": 35.32658,
+   "lng": 139.339294,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "14",
+   "country": null,
+   "municipality": "14203",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_channel",
+    "url": "UCMhGcR5HHwPKyeOBnRrevCQ",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/channel/UCMhGcR5HHwPKyeOBnRrevCQ/live"
+   },
+   "operator": "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）",
+   "source": {
+    "page_url": "https://www.youtube.com/channel/UCMhGcR5HHwPKyeOBnRrevCQ/live",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-21 藤沢周辺の YouTube 調査（ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-vo-lc24-14-d641029a",
+   "name": "大和市福田（livecamera24）",
+   "name_kana": null,
+   "lat": 35.451729,
+   "lng": 139.463974,
+   "coord_accuracy": "approx",
+   "category": "road",
+   "prefecture": "14",
+   "country": null,
+   "municipality": "14213",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_channel",
+    "url": "UCWT0ZSeNmEu-8e-Okzf70sA",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/channel/UCWT0ZSeNmEu-8e-Okzf70sA/live"
+   },
+   "operator": "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）",
+   "source": {
+    "page_url": "https://www.youtube.com/channel/UCWT0ZSeNmEu-8e-Okzf70sA/live",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-21 藤沢周辺の YouTube 調査（ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-vo-lc24-14-bcd29b43",
+   "name": "平塚市小鍋島（livecamera24）",
+   "name_kana": null,
+   "lat": 35.376118,
+   "lng": 139.331665,
+   "coord_accuracy": "approx",
+   "category": "other",
+   "prefecture": "14",
+   "country": null,
+   "municipality": "14203",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_channel",
+    "url": "UCaI4toLNWKWHCE2XEgQqwgA",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/channel/UCaI4toLNWKWHCE2XEgQqwgA/live"
+   },
+   "operator": "livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）",
+   "source": {
+    "page_url": "https://www.youtube.com/channel/UCaI4toLNWKWHCE2XEgQqwgA/live",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：livecamera24.jp（運営会社未特定。2026-09-30 ユーザー判断で全数採用）（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-21 藤沢周辺の YouTube 調査（ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-vo-lc24-14-0769ac8a",
+   "name": "鎌倉市 海沿い（ライブカメラ）",
+   "name_kana": null,
+   "lat": 35.3035,
+   "lng": 139.527,
+   "coord_accuracy": "approx",
+   "category": "coast",
+   "prefecture": "14",
+   "country": null,
+   "municipality": "14204",
+   "river_or_route": null,
+   "feed": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/channel/UCO_sehtKBKmIw6aizF2_xKA/live",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/channel/UCO_sehtKBKmIw6aizF2_xKA/live"
+   },
+   "operator": "livecamera24.jp 形式のチャンネル（運営者未確認）",
+   "source": {
+    "page_url": "https://www.youtube.com/channel/UCO_sehtKBKmIw6aizF2_xKA/live",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：livecamera24.jp 形式のチャンネル（運営者未確認）（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-21 藤沢周辺の YouTube 調査（ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-d530bfed",
+   "name": "鎌倉 若宮大路 段葛（第2・鎌倉駅方面）",
+   "name_kana": null,
+   "lat": 35.3192,
+   "lng": 139.5511,
+   "coord_accuracy": "approx",
+   "category": "scenic",
+   "prefecture": "14",
+   "country": null,
+   "municipality": "14204",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "UrZWLQSjOuQ",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=UrZWLQSjOuQ"
+   },
+   "operator": "置石fm.",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=UrZWLQSjOuQ",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：置石fm.（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-21 藤沢周辺の YouTube 調査（ユーザー判断）"
+   },
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20"
+  },
+  {
+   "id": "curated-rd-y-cd563c98",
+   "name": "鎌倉 若宮大路 段葛（第3・俯瞰）",
+   "name_kana": null,
+   "lat": 35.3194,
+   "lng": 139.5513,
+   "coord_accuracy": "approx",
+   "category": "scenic",
+   "prefecture": "14",
+   "country": null,
+   "municipality": "14204",
+   "river_or_route": null,
+   "feed": {
+    "type": "youtube_video",
+    "url": "XX4VTy0Z4K0",
+    "refresh_sec": null,
+    "requires_referer": false,
+    "headers": {}
+   },
+   "fallback": {
+    "type": "web_page",
+    "url": "https://www.youtube.com/watch?v=XX4VTy0Z4K0"
+   },
+   "operator": "置石fm.",
+   "source": {
+    "page_url": "https://www.youtube.com/watch?v=XX4VTy0Z4K0",
+    "terms_url": null,
+    "license": "unknown",
+    "attribution": "映像提供：置石fm.（YouTubeライブ）"
+   },
+   "review": {
+    "status": "approved",
+    "reviewed_at": "2026-12-20",
+    "note": "bulk: 2026-12-21 藤沢周辺の YouTube 調査（ユーザー判断）"
    },
    "first_seen": "2026-12-20",
    "last_updated": "2026-12-20"
