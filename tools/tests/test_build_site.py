@@ -54,16 +54,18 @@ def test_slim_camera_keeps_values():
 
 def test_delivery_version(monkeypatch):
     monkeypatch.delenv("URGENT_PUBLISH", raising=False)
-    assert build.delivery_version("2026-10-07T12:34:56Z") == "2026-10-07"
+    assert build.delivery_version("2026-10-07T12:34:56Z", today="2026-10-07") == "2026-10-07"
     monkeypatch.setenv("URGENT_PUBLISH", "0")
-    assert build.delivery_version("2026-10-07T12:34:56Z") == "2026-10-07"
+    assert build.delivery_version("2026-10-07T12:34:56Z", today="2026-10-07") == "2026-10-07"
     monkeypatch.setenv("URGENT_PUBLISH", "1")
     assert build.delivery_version("2026-10-07T12:34:56Z") == "2026-10-07T12:34:56Z"
     # 台帳の urgent_version が現在の version と一致するあいだは完全な時刻（定期 publish でも戻らない）
     monkeypatch.delenv("URGENT_PUBLISH", raising=False)
     assert build.delivery_version("2026-10-07T12:34:56Z", "2026-10-07T12:34:56Z") == "2026-10-07T12:34:56Z"
     # 台帳が次に変わると自動で日次に戻る
-    assert build.delivery_version("2026-10-07T15:00:00Z", "2026-10-07T12:34:56Z") == "2026-10-07"
+    assert build.delivery_version("2026-10-07T15:00:00Z", "2026-10-07T12:34:56Z", today="2026-10-07") == "2026-10-07"
+    # 日付が変わったら完全な時刻の版に切り替える（同じ日の後の変更を届ける）
+    assert build.delivery_version("2026-10-07T15:00:00Z", today="2026-10-08") == "2026-10-07T15:00:00Z"
 
 
 def test_status_lite():

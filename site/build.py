@@ -62,19 +62,27 @@ def slim_camera(record: dict) -> dict:
     return {k: v for k, v in out.items() if not _is_empty(v)}
 
 
-def delivery_version(version: str | None, urgent_version: str | None = None) -> str | None:
+def delivery_version(version: str | None, urgent_version: str | None = None,
+                     today: str | None = None) -> str | None:
     """台帳の配信用版番号。アプリは版番号の一致だけで再取得を判断するので、
-    UTC 時刻の日付部分だけにして再取得を1日1回にまとめる。
+    台帳を変えた当日（UTC）は日付部分だけにして、その日の再取得を1回にまとめる。
+    日付が変わったら完全な時刻の版に切り替える（2026-12-21: 日付だけのままだと、
+    同じ日の 2 回目以降の変更が、次に台帳を変える日まで端末に届かなかった。12/20 に
+    追加したカテゴリ「空」2,910 台が、その日の早い版を取った端末に出なかった）。
     緊急の即時配信は台帳の `urgent_version` に現在の version と同じ値を入れて push する
     （tools/mark_urgent.py）。一致するあいだは完全な時刻で出すので、30分ごとの publish で
     日付だけの版に戻ることがない（2026-10-10: URGENT_PUBLISH=1 の手動起動は2分後の
-    定期 publish に上書きされ、利用者に届かなかった）。台帳が次に変わると自動で日次に戻る。
+    定期 publish に上書きされ、利用者に届かなかった）。
     URGENT_PUBLISH=1 は互換のため残す（その1回だけ）"""
     if not version:
         return version
     if os.environ.get("URGENT_PUBLISH") == "1" or (urgent_version and urgent_version == version):
         return version
-    return version.split("T", 1)[0]
+    day = version.split("T", 1)[0]
+    if today is None:
+        from datetime import datetime, timezone
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    return day if today <= day else version
 
 
 def build_status_lite(status: dict) -> dict:
