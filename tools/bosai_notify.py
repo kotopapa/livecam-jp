@@ -104,6 +104,15 @@ def send_push(token: str, project: str, topic: str,
     print(f"push sent [{topic}] {title} / {body}")
 
 
+def content_collapse(topic: str, title: str, body: str) -> str:
+    """全国・都道府県トピックの通知をまとめる目印。宛先と文面から作るので、同じ発表を
+    誤って 2 回送っても同じ値になり、端末で 1 件に置き換わる（2026-12-26）。
+    文面が違えば別の値なので、別の発表は別の通知として並ぶ"""
+    import hashlib
+    digest = hashlib.sha1(f"{topic}|{title}|{body}".encode("utf-8")).hexdigest()
+    return f"w-{digest[:20]}"
+
+
 def _fetch_json(url: str):
     """気象庁JSONを取得。HTTPエラー・非JSON応答(メンテ画面等)は None を返し、
     呼び出し側でそのチェックだけ見送る（1系統の障害で通知処理全体を落とさない）"""
@@ -464,13 +473,15 @@ def main() -> int:
         token, project = fcm_token(json.loads(sa_raw))
         for eid, title, body, topics in quake_events:
             for topic in topics:
-                send_push(token, project, topic, title, body, tab="quake")
+                send_push(token, project, topic, title, body, tab="quake",
+                          collapse=f"quake-{eid}"[:64])
             state["notified_quakes"].append(eid)
             changed = True
         # 同一チェック内の複数発表はトピックごとに1通へ集約する
         # (全国購読者への連打防止)。special=レベル5 / danger=レベル4 / snow=大雪・暴風雪の警報
         for topic, title, body in aggregate_warning_pushes(warning_events):
-            send_push(token, project, topic, title, body, tab="warning")
+            send_push(token, project, topic, title, body, tab="warning",
+                      collapse=content_collapse(topic, title, body))
             changed = True
         if muni_events:
             # 市区町村単位は通数が多い。1通の失敗で残りと状態の保存を止めない

@@ -527,3 +527,15 @@ def test_snow_report_stamps_use_report_time():
         events, {}, bosai_notify.snow_report_stamps(reports))
     assert first[0][3] == again[0][3] == "snow-32-202612260738"
     assert bosai_notify.snow_report_stamps(None) == {}
+
+
+def test_content_collapse_same_for_resend():
+    """同じ宛先・同じ文面なら同じ目印（2 回送っても 1 件に置き換わる）。違えば別"""
+    a = bosai_notify.content_collapse("snow-warning-32", "大雪警報が発表されました", "島根県に大雪警報")
+    assert a == bosai_notify.content_collapse(
+        "snow-warning-32", "大雪警報が発表されました", "島根県に大雪警報")
+    assert a != bosai_notify.content_collapse(
+        "snow-warning", "大雪警報が発表されました", "島根県に大雪警報")
+    assert a != bosai_notify.content_collapse(
+        "snow-warning-32", "大雪警報が発表されました", "島根県に暴風雪警報")
+    assert len(a.encode()) <= 64  # apns-collapse-id の上限
