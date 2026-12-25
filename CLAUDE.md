@@ -284,7 +284,7 @@ python site/build.py                            # 配信ファイル生成
 
 - **本番トピック（special-warning / danger-warning / snow-warning / quake* とその都道府県別）へテスト送信をしてはならない**。一般ユーザー700人超に「【テスト】」通知が届く事故を起こした。切り分けは必ず `push-test.yml` の **mode=send + token指定（直接送信のみ）** で行う。トピック経路の確認が必要なときは、本番と別のテスト専用トピック（例: `test-only`。アプリは購読しない）を使うか、ユーザーに事前に確認を取る
 - push-test.yml は token 指定時にトピックへ送らないよう修正済み。topics の既定値も空
-- **bosai-notify.yml の checkout は `ref: main` を付ける（2026-12-26）**。既定は起動時点のコミットなので、前の回が長引いて待たされた回が、前の回の保存した通知状態（`data/bosai_notify_state.json`）を読まずに同じ通知を送り直す。島根県の大雪警報が 1 分おきに 2 通届いた（前の回の checkout が 16 分かかった）。状態ファイルを読んで動く workflow を足すときも同じ
+- **bosai-notify.yml の checkout は `ref: main` を付ける（2026-12-26）**。既定は起動時点のコミットなので、前の回が長引いて待たされた回が、前の回の保存した通知状態（`data/bosai_notify_state.json`）を読まずに同じ通知を送り直す。島根県の大雪警報が 1 分おきに 2 通届いた（前の回の checkout が 16 分かかった）。状態ファイルを読んで動く workflow を足すときも同じ。市区町村通知の collapse の識別子も、送信時刻の分から警報の発表時刻（`snow_report_stamps`）に変えた。同じ発表を 2 回送っても端末で 1 件に置き換わる
 
 ## ハザードマップ・避難場所の知見（2026-08-30追記）
 

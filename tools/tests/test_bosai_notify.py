@@ -509,3 +509,21 @@ def test_snow_municipality_fetch_failure_keeps_state():
     events, current = bosai_notify.check_snow_municipalities(
         {"active_snow_muni": ["1522200:06"]}, None)
     assert events == [] and current is None
+
+
+def test_snow_report_stamps_use_report_time():
+    """collapse の識別子は警報の発表時刻。同じ発表を 2 回送っても同じ値になる"""
+    reports = _muni_reports({
+        "3220100": [{"code": "06", "status": "発表"}],
+        "3120100": [{"code": "10", "status": "発表"}],  # 雪の警報ではない
+    })
+    for rep in reports:
+        rep["reportDatetime"] = "2026-12-26T07:38:00+09:00"
+    stamps = bosai_notify.snow_report_stamps(reports)
+    assert stamps == {"32": "202612260738"}
+    events = [("3220100", "06", "大雪警報")]
+    first = bosai_notify.municipality_pushes(events, {}, stamps)
+    again = bosai_notify.municipality_pushes(
+        events, {}, bosai_notify.snow_report_stamps(reports))
+    assert first[0][3] == again[0][3] == "snow-32-202612260738"
+    assert bosai_notify.snow_report_stamps(None) == {}

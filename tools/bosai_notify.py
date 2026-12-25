@@ -237,11 +237,31 @@ def check_snow_municipalities(state: dict, reports: list | None
     return out, sorted(current)
 
 
+def snow_report_stamps(reports: list | None) -> dict[str, str]:
+    """都道府県ごとの、大雪警報・暴風雪警報を含む最新報の発表時刻（数字 12 桁）。
+    市区町村通知の collapse に入れる。送信時刻ではなく発表時刻を使うので、同じ発表を
+    誤って 2 回送っても端末では 1 件に置き換わる（2026-12-26: 送信時刻の「分」を
+    入れていたため、1 分おきに送られた同じ通知が 2 件並んだ）"""
+    stamps: dict[str, str] = {}
+    for rep in _latest_reports(reports or []):
+        dt = "".join(ch for ch in str(rep.get("reportDatetime", "")) if ch.isdigit())[:12]
+        if not dt:
+            continue
+        for area in (rep.get("warning") or {}).get("class20Items") or []:
+            pref = str(area.get("areaCode", ""))[:2]
+            for w in area.get("kinds") or []:
+                status = w.get("status", "")
+                if (w.get("code", "") in SNOW_WARNINGS and status != "解除"
+                        and "なし" not in status and dt > stamps.get(pref, "")):
+                    stamps[pref] = dt
+    return stamps
+
+
 MUNI_NAMES_SHOWN = 4
 
 
 def municipality_pushes(events: list[tuple[str, str, str]],
-                        names: dict[str, str], stamp: str = ""
+                        names: dict[str, str], stamp: str | dict[str, str] = ""
                         ) -> list[tuple[str, str, str, str]]:
     """市区町村単位の通知を作る。返り値: [(topic, title, body, collapse)]。
 
@@ -251,7 +271,8 @@ def municipality_pushes(events: list[tuple[str, str, str]],
     本文は、そのトピックの市区町村を先頭に、同じ県で同時に発表された市区町村を並べる。
     どの1通が残っても、選んだ市区町村が含まれた文面になる。
     names: 市町村等コード→名称（引けないときは都道府県名だけにする）
-    stamp: collapse に入れる発表回の識別子（回が変われば別の通知として並ぶ）"""
+    stamp: collapse に入れる発表回の識別子（回が変われば別の通知として並ぶ）。
+           都道府県コード→識別子の辞書でも渡せる（snow_report_stamps）"""
     by_pref: dict[str, dict[str, set[str]]] = {}
     for code, _, name in events:
         by_pref.setdefault(code[:2], {}).setdefault(code, set()).add(name)
@@ -260,7 +281,8 @@ def municipality_pushes(events: list[tuple[str, str, str]],
         areas = by_pref[pref]
         kinds = "・".join(sorted(set().union(*areas.values())))
         title = f"{kinds}が発表されました"
-        collapse = f"snow-{pref}-{stamp}" if stamp else f"snow-{pref}"
+        st = stamp.get(pref, "") if isinstance(stamp, dict) else stamp
+        collapse = f"snow-{pref}-{st}" if st else f"snow-{pref}"
         for code in sorted(areas):
             ordered = [code] + [c for c in sorted(areas) if c != code]
             shown = [names.get(c, "") for c in ordered]
@@ -453,9 +475,9 @@ def main() -> int:
         if muni_events:
             # 市区町村単位は通数が多い。1通の失敗で残りと状態の保存を止めない
             # （止めると次回に全通を送り直してしまう）
-            stamp = datetime.now(JST).strftime("%Y%m%d%H%M")
             for topic, title, body, collapse in municipality_pushes(
-                    muni_events, fetch_municipality_names(), stamp):
+                    muni_events, fetch_municipality_names(),
+                    snow_report_stamps(reports)):
                 try:
                     send_push(token, project, topic, title, body,
                               tab="warning", collapse=collapse)
