@@ -17,7 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     environment: production  # Secret は保護ブランチ（main）からの実行だけが使える（2026-10-13）
     steps:
+      # 必ず main の最新を取る。既定では「起動された時点のコミット」を取るので、
+      # 前の回が長引いて待たされた回は、前の回が保存した通知状態を知らずに同じ通知を
+      # もう一度送る（2026-12-26 島根県の大雪警報が 1 分おきに 2 通届いた。前の回の
+      # checkout が 16 分かかり、その間に起動された回が古い状態で動いた）
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
