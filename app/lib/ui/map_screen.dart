@@ -42,6 +42,7 @@ import 'bosai_screen.dart' show NearbyCamerasScreen, tintedSurface;
 import 'detail_screen.dart';
 import 'favorites_screen.dart';
 import 'map_bottom_panel.dart';
+import 'weather_vote_panel.dart';
 import 'route_cameras_screen.dart';
 import 'situation_card.dart';
 import 'elevation_label.dart';
@@ -499,7 +500,9 @@ class _MapScreenState extends State<MapScreen> {
   /// 下部シート（Googleマップ風の折りたたみシート）の展開状態（既定は圧縮）。
   /// 地図ドラッグ中は強制的に畳み、離したらこの値に戻す（2026-09-27）
   bool? _sheetExpandedPref;
-  bool get _sheetExpanded => _sheetExpandedPref ?? true;
+  /// 起動直後は畳んでおき、空いた所に「現在地の気象情報＋みんなの天気」を出す
+  /// （2026-12-26 ユーザー要望。それまでは開いた状態で始めていた）
+  bool get _sheetExpanded => _sheetExpandedPref ?? false;
   /// ルート沿いカメラ（RouteCorridor）。null なら通常表示
   RouteResult? _route;
   List<CorridorCamera> _routeCameras = const [];
@@ -4543,6 +4546,8 @@ class _MapScreenState extends State<MapScreen> {
               textScaler: MediaQuery.textScalerOf(context).clamp(maxScaleFactor: 1.2),
             ),
           ),
+        // 現在地の気象情報と天気投票。現在地が分からなければ何も出ない
+        WeatherVotePanel(app: widget.app),
         AnimatedSize(
           duration: const Duration(milliseconds: 180),
           curve: Curves.easeOut,

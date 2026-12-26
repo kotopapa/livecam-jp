@@ -3376,4 +3376,48 @@ class AppLocalizationsVi extends AppLocalizations {
   String tsunamiFromCoast(String km) {
     return 'Cách bờ biển $km km';
   }
+
+  @override
+  String wvTitle(String area) {
+    return 'Thời tiết mọi người báo ($area)';
+  }
+
+  @override
+  String wvNowCount(int n) {
+    return 'Hiện tại: $n';
+  }
+
+  @override
+  String wvMuniCount(String name, int n) {
+    return '$name: $n';
+  }
+
+  @override
+  String get wvEmpty => 'Chưa có báo cáo. Thời tiết bây giờ thế nào?';
+
+  @override
+  String get wvNow => 'Bây giờ';
+
+  @override
+  String get wvFailed => 'Không gửi được báo cáo';
+
+  @override
+  String wvVoteFor(String kind) {
+    return 'Báo $kind';
+  }
+
+  @override
+  String get wvSun => 'Nắng';
+
+  @override
+  String get wvCloud => 'Nhiều mây';
+
+  @override
+  String get wvRain => 'Mưa';
+
+  @override
+  String get wvSnow => 'Tuyết';
+
+  @override
+  String get wvThunder => 'Sấm';
 }

@@ -1,0 +1,21 @@
+// Firestore のセキュリティ規則（控え。反映は Firebase コンソールか firebaserules API で行う）
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /views/{day}/cams/{cam} {
+      allow create, update: if true;
+      allow read, delete: if false;
+    }
+    match /favs/all/cams/{cam} {
+      allow create, update: if true;
+      allow read, delete: if false;
+    }
+    // みんなの天気（天気投票）。文書は「JST日付_一次細分区域コード」。
+    // アプリは自分の区域の文書を 1 件ずつ読む（一覧は不可）
+    match /wvotes/{doc} {
+      allow get: if doc.matches('^[0-9]{8}_[0-9]{6}$');
+      allow create, update: if doc.matches('^[0-9]{8}_[0-9]{6}$');
+      allow list, delete: if false;
+    }
+  }
+}

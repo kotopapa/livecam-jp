@@ -3231,6 +3231,50 @@ class AppLocalizationsZh extends AppLocalizations {
   String tsunamiFromCoast(String km) {
     return '距海岸$km公里';
   }
+
+  @override
+  String wvTitle(String area) {
+    return '大家的天气（$area）';
+  }
+
+  @override
+  String wvNowCount(int n) {
+    return '现在 $n人';
+  }
+
+  @override
+  String wvMuniCount(String name, int n) {
+    return '其中$name $n人';
+  }
+
+  @override
+  String get wvEmpty => '还没有投票。现在天气如何？';
+
+  @override
+  String get wvNow => '现在';
+
+  @override
+  String get wvFailed => '投票发送失败';
+
+  @override
+  String wvVoteFor(String kind) {
+    return '投票：$kind';
+  }
+
+  @override
+  String get wvSun => '晴';
+
+  @override
+  String get wvCloud => '阴';
+
+  @override
+  String get wvRain => '雨';
+
+  @override
+  String get wvSnow => '雪';
+
+  @override
+  String get wvThunder => '雷';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -6460,4 +6504,48 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String tsunamiFromCoast(String km) {
     return '距海岸 $km 公里';
   }
+
+  @override
+  String wvTitle(String area) {
+    return '大家的天氣（$area）';
+  }
+
+  @override
+  String wvNowCount(int n) {
+    return '現在 $n人';
+  }
+
+  @override
+  String wvMuniCount(String name, int n) {
+    return '其中$name $n人';
+  }
+
+  @override
+  String get wvEmpty => '還沒有投票。現在天氣如何？';
+
+  @override
+  String get wvNow => '現在';
+
+  @override
+  String get wvFailed => '投票傳送失敗';
+
+  @override
+  String wvVoteFor(String kind) {
+    return '投票：$kind';
+  }
+
+  @override
+  String get wvSun => '晴';
+
+  @override
+  String get wvCloud => '陰';
+
+  @override
+  String get wvRain => '雨';
+
+  @override
+  String get wvSnow => '雪';
+
+  @override
+  String get wvThunder => '雷';
 }

@@ -3246,6 +3246,50 @@ class AppLocalizationsJa extends AppLocalizations {
   String tsunamiFromCoast(String km) {
     return '海岸から${km}km';
   }
+
+  @override
+  String wvTitle(String area) {
+    return 'みんなの天気（$area）';
+  }
+
+  @override
+  String wvNowCount(int n) {
+    return 'いま $n人';
+  }
+
+  @override
+  String wvMuniCount(String name, int n) {
+    return 'うち$name $n人';
+  }
+
+  @override
+  String get wvEmpty => 'まだ投票がありません。いまの天気は？';
+
+  @override
+  String get wvNow => 'いま';
+
+  @override
+  String get wvFailed => '投票を送れませんでした';
+
+  @override
+  String wvVoteFor(String kind) {
+    return '$kindに投票';
+  }
+
+  @override
+  String get wvSun => '晴れ';
+
+  @override
+  String get wvCloud => 'くもり';
+
+  @override
+  String get wvRain => '雨';
+
+  @override
+  String get wvSnow => '雪';
+
+  @override
+  String get wvThunder => '雷';
 }
 
 /// The translations for Japanese, using the Hiragana script (`ja_Hira`).
@@ -6540,4 +6584,48 @@ class AppLocalizationsJaHira extends AppLocalizationsJa {
   String tsunamiFromCoast(String km) {
     return 'うみから ${km}km';
   }
+
+  @override
+  String wvTitle(String area) {
+    return 'みんなの てんき（$area）';
+  }
+
+  @override
+  String wvNowCount(int n) {
+    return 'いま $nにん';
+  }
+
+  @override
+  String wvMuniCount(String name, int n) {
+    return 'うち$name $nにん';
+  }
+
+  @override
+  String get wvEmpty => 'まだ とうひょうが ありません。いまの てんきは？';
+
+  @override
+  String get wvNow => 'いま';
+
+  @override
+  String get wvFailed => 'とうひょうを おくれませんでした';
+
+  @override
+  String wvVoteFor(String kind) {
+    return '$kindに とうひょう';
+  }
+
+  @override
+  String get wvSun => 'はれ';
+
+  @override
+  String get wvCloud => 'くもり';
+
+  @override
+  String get wvRain => 'あめ';
+
+  @override
+  String get wvSnow => 'ゆき';
+
+  @override
+  String get wvThunder => 'かみなり';
 }

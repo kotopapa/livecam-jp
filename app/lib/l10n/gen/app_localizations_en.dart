@@ -3365,4 +3365,48 @@ class AppLocalizationsEn extends AppLocalizations {
   String tsunamiFromCoast(String km) {
     return '$km km from the coast';
   }
+
+  @override
+  String wvTitle(String area) {
+    return 'Weather reports ($area)';
+  }
+
+  @override
+  String wvNowCount(int n) {
+    return 'Now: $n';
+  }
+
+  @override
+  String wvMuniCount(String name, int n) {
+    return '$name: $n';
+  }
+
+  @override
+  String get wvEmpty => 'No reports yet. What\'s the weather now?';
+
+  @override
+  String get wvNow => 'Now';
+
+  @override
+  String get wvFailed => 'Couldn\'t send your report';
+
+  @override
+  String wvVoteFor(String kind) {
+    return 'Report $kind';
+  }
+
+  @override
+  String get wvSun => 'Sunny';
+
+  @override
+  String get wvCloud => 'Cloudy';
+
+  @override
+  String get wvRain => 'Rain';
+
+  @override
+  String get wvSnow => 'Snow';
+
+  @override
+  String get wvThunder => 'Thunder';
 }

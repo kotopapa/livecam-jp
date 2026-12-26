@@ -5775,6 +5775,78 @@ abstract class AppLocalizations {
   /// In ja, this message translates to:
   /// **'海岸から{km}km'**
   String tsunamiFromCoast(String km);
+
+  /// No description provided for @wvTitle.
+  ///
+  /// In ja, this message translates to:
+  /// **'みんなの天気（{area}）'**
+  String wvTitle(String area);
+
+  /// No description provided for @wvNowCount.
+  ///
+  /// In ja, this message translates to:
+  /// **'いま {n}人'**
+  String wvNowCount(int n);
+
+  /// No description provided for @wvMuniCount.
+  ///
+  /// In ja, this message translates to:
+  /// **'うち{name} {n}人'**
+  String wvMuniCount(String name, int n);
+
+  /// No description provided for @wvEmpty.
+  ///
+  /// In ja, this message translates to:
+  /// **'まだ投票がありません。いまの天気は？'**
+  String get wvEmpty;
+
+  /// No description provided for @wvNow.
+  ///
+  /// In ja, this message translates to:
+  /// **'いま'**
+  String get wvNow;
+
+  /// No description provided for @wvFailed.
+  ///
+  /// In ja, this message translates to:
+  /// **'投票を送れませんでした'**
+  String get wvFailed;
+
+  /// No description provided for @wvVoteFor.
+  ///
+  /// In ja, this message translates to:
+  /// **'{kind}に投票'**
+  String wvVoteFor(String kind);
+
+  /// No description provided for @wvSun.
+  ///
+  /// In ja, this message translates to:
+  /// **'晴れ'**
+  String get wvSun;
+
+  /// No description provided for @wvCloud.
+  ///
+  /// In ja, this message translates to:
+  /// **'くもり'**
+  String get wvCloud;
+
+  /// No description provided for @wvRain.
+  ///
+  /// In ja, this message translates to:
+  /// **'雨'**
+  String get wvRain;
+
+  /// No description provided for @wvSnow.
+  ///
+  /// In ja, this message translates to:
+  /// **'雪'**
+  String get wvSnow;
+
+  /// No description provided for @wvThunder.
+  ///
+  /// In ja, this message translates to:
+  /// **'雷'**
+  String get wvThunder;
 }
 
 class _AppLocalizationsDelegate

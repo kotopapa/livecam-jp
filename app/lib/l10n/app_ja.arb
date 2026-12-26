@@ -2906,5 +2906,29 @@
   "tsunamiFromCoast": "海岸から{km}km",
   "@tsunamiFromCoast": {
     "placeholders": {"km": {"type": "String"}}
-  }
+  },
+  "wvTitle": "みんなの天気（{area}）",
+  "@wvTitle": {
+    "placeholders": {"area": {"type": "String"}}
+  },
+  "wvNowCount": "いま {n}人",
+  "@wvNowCount": {
+    "placeholders": {"n": {"type": "int"}}
+  },
+  "wvMuniCount": "うち{name} {n}人",
+  "@wvMuniCount": {
+    "placeholders": {"name": {"type": "String"}, "n": {"type": "int"}}
+  },
+  "wvEmpty": "まだ投票がありません。いまの天気は？",
+  "wvNow": "いま",
+  "wvFailed": "投票を送れませんでした",
+  "wvVoteFor": "{kind}に投票",
+  "@wvVoteFor": {
+    "placeholders": {"kind": {"type": "String"}}
+  },
+  "wvSun": "晴れ",
+  "wvCloud": "くもり",
+  "wvRain": "雨",
+  "wvSnow": "雪",
+  "wvThunder": "雷"
 }

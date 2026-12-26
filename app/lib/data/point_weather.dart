@@ -992,7 +992,22 @@ class PointWeathers {
     );
   }
 
-  static Future<AmedasNow?> _fetchAmedas(Camera c, http.Client cl) async {
+  static Future<AmedasNow?> _fetchAmedas(Camera c, http.Client cl) =>
+      _amedasAt(c.lat!, c.lng!, cl);
+
+  /// 座標の最寄りのアメダス実況（地図下部の「現在地の天気」用。失敗は null）
+  static Future<AmedasNow?> amedasAt(double lat, double lng, {http.Client? client}) async {
+    final cl = client ?? http.Client();
+    try {
+      return await _amedasAt(lat, lng, cl);
+    } catch (_) {
+      return null;
+    } finally {
+      if (client == null) cl.close();
+    }
+  }
+
+  static Future<AmedasNow?> _amedasAt(double lat, double lng, http.Client cl) async {
     final stations = await _loadStations();
     if (stations.isEmpty) return null;
     final lt = await _getText('$_amedasBase/data/latest_time.txt', cl);
@@ -1008,7 +1023,7 @@ class PointWeathers {
       m = (key, j);
       _amedasMap = m;
     }
-    return nearestAmedas(m.$2, stations, c.lat!, c.lng!, at);
+    return nearestAmedas(m.$2, stations, lat, lng, at);
   }
 
   /// 3つの情報源を並列に取る。1つでも取れれば返し、全部無ければ null

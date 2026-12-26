@@ -32,7 +32,7 @@ footer { margin-top: 3em; font-size: .85rem; color: #777; }
 <li><strong>国土地理院</strong>（ハザードマップ（重ねるハザードマップ）タイル、指定緊急避難場所データの取得。個人情報は送信しません）</li>
 <li><strong>今昔マップ on the web（谷謙二／今昔マップ運営委員会）</strong>（昔の地図レイヤーの地図タイルの取得。個人情報は送信しません）</li>
 <li><strong>各カメラ提供元のサーバー</strong>（カメラ画像の取得。国土交通省・自治体・放送局・民間事業者等）</li>
-<li><strong>Google Firebase（Firestore）</strong>（全国ランキングのための匿名の閲覧カウント送信。下記参照）</li>
+<li><strong>Google Firebase（Firestore）</strong>（全国ランキングのための匿名の閲覧カウント送信、みんなの天気の集計。下記参照）</li>
 <li><strong>Google Firebase（Crashlytics）</strong>（アプリの安定性向上のためのクラッシュ情報の収集。下記参照）</li>
 <li><strong>Google Firebase（Analytics）</strong>（アプリの利用状況の統計的な把握。下記参照）</li>
 </ul>
@@ -49,6 +49,9 @@ footer { margin-top: 3em; font-size: .85rem; color: #777; }
 <h2>3-5. 地図の表示（Google Maps Platform）</h2>
 <p>本アプリの地図は <strong>Google Maps Platform（Maps SDK for iOS / Android）</strong>で表示しています。地図の表示にあたり、表示中の地図の範囲・端末のモデル名とOSバージョン・IPアドレス等が Google に送信されます。また、地名・施設名の検索には <strong>Places API</strong>、ルート沿いのカメラ表示の経路計算には <strong>Routes API</strong>（いずれも Google Maps Platform）を利用しており、入力した検索語・地図の中心付近の座標・出発地と目的地の座標が Google に送信されます。Google で見つからない場合は国土地理院の住所検索および openrouteservice（© OpenStreetMap contributors）に同じ内容を送信して代替します。位置情報の利用を許可している場合は、地図上の現在地表示のために Google Maps Platform が端末の位置情報を利用します。これらの情報の取り扱いは <a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a> および <a href="https://cloud.google.com/maps-platform/terms?hl=ja">Google Maps Platform 利用規約</a> に従います。開発者が Google から個人を特定する情報を受け取ることはありません。</p>
 
+<h2>3-6. みんなの天気（天気の投票）</h2>
+<p>地図の下部に表示する「みんなの天気」では、天気のマークを押したときに、<strong>お住まいの地域の区域コード（気象庁の一次細分区域と市区町村のコード）と、選んだ天気の種類のみ</strong>を Google Firebase（Firestore）に送信して集計します。端末の緯度・経度、端末ID、氏名などユーザーを識別する情報は送信・保存しません。市区町村は、位置情報の利用を許可している場合に限り、端末が最後に取得した位置から国土地理院の逆ジオコーダで求めます。送信された数は、同じ区域の利用者に天気の集計として表示する目的のみに使用します。</p>
+
 <h2>4. お気に入り等の設定情報</h2>
 <p>お気に入り登録・アプリ内の設定は端末内にのみ保存され、外部へ送信されません。</p>
 
@@ -62,6 +65,6 @@ footer { margin-top: 3em; font-size: .85rem; color: #777; }
 <h2>7. 改定</h2>
 <p>本ポリシーは必要に応じて改定されることがあります。重要な変更がある場合は本ページで告知します。</p>
 
-<footer>制定日: 2026年8月19日（2026年8月20日改定: クラッシュ情報収集の追記／2026年9月7日改定: 利用状況の統計の追記／2026年9月27日改定: 地図表示を Google Maps Platform に変更）<br>全国ライブカメラ地図 開発者</footer>
+<footer>制定日: 2026年8月19日（2026年8月20日改定: クラッシュ情報収集の追記／2026年9月7日改定: 利用状況の統計の追記／2026年9月27日改定: 地図表示を Google Maps Platform に変更／2026年12月26日改定: みんなの天気の追記）<br>全国ライブカメラ地図 開発者</footer>
 </body>
 </html>

@@ -3260,4 +3260,48 @@ class AppLocalizationsKo extends AppLocalizations {
   String tsunamiFromCoast(String km) {
     return '해안에서 ${km}km';
   }
+
+  @override
+  String wvTitle(String area) {
+    return '모두의 날씨 ($area)';
+  }
+
+  @override
+  String wvNowCount(int n) {
+    return '지금 $n명';
+  }
+
+  @override
+  String wvMuniCount(String name, int n) {
+    return '$name $n명';
+  }
+
+  @override
+  String get wvEmpty => '아직 투표가 없습니다. 지금 날씨는?';
+
+  @override
+  String get wvNow => '지금';
+
+  @override
+  String get wvFailed => '투표를 보내지 못했습니다';
+
+  @override
+  String wvVoteFor(String kind) {
+    return '$kind에 투표';
+  }
+
+  @override
+  String get wvSun => '맑음';
+
+  @override
+  String get wvCloud => '흐림';
+
+  @override
+  String get wvRain => '비';
+
+  @override
+  String get wvSnow => '눈';
+
+  @override
+  String get wvThunder => '천둥';
 }
