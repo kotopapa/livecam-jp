@@ -78,6 +78,14 @@ void main() {
         [null, null, VoteKind.rain, null, VoteKind.rain, VoteKind.snow]);
   });
 
+  test('最後のコマ「いま」は、いまの数と同じ範囲も見る', () {
+    final t = VoteTally()
+      ..addDocument('20261226', _doc({'t33': {'n': 1}}), '14205'); // 16:30
+    final now = DateTime(2026, 12, 26, 17, 0);
+    expect(t.nowCounts(now), {VoteKind.snow: 1});
+    expect(t.timeline(now).last.$2, VoteKind.snow);
+  });
+
   test('1 時間以内の押し直しは前の票を引いて足す', () async {
     SharedPreferences.setMockInitialValues({});
     final bodies = <Map<String, dynamic>>[];
@@ -231,7 +239,7 @@ void main() {
               viewMuni: viewMuni,
               areaLoader: (m) async => HereArea(
                   muni: m,
-                  muniName: '上越市',
+                  muniName: m.startsWith('15') ? '上越市' : '横浜市中区',
                   area: m.startsWith('15') ? '150010' : '140010',
                   areaName: m.startsWith('15') ? '新潟県上越' : '神奈川県東部',
                   areaEnName: ''),
@@ -254,15 +262,19 @@ void main() {
     await tester.pumpWidget(build('14104'));
     await tester.pump(const Duration(seconds: 2));
     await tester.pumpAndSettle();
-    expect(find.text('藤沢市'), findsOneWidget);
+    // 1 行目は見ている市区町村に替わるが、票は現在地の区域のままで投票もできる
+    expect(find.text('横浜市中区'), findsOneWidget);
+    expect(find.byKey(const Key('weather_vote_back_here')), findsNothing);
+    expect(find.text('まだ投票がありません。いまの天気は？'), findsOneWidget);
 
     // 別の区域へ動かすと、止めて 1 秒後にその区域の票を出す
     await tester.pumpWidget(build('15222'));
     await tester.pump(const Duration(milliseconds: 500));
-    expect(find.text('藤沢市'), findsOneWidget);
+    expect(find.text('上越市'), findsNothing);
     await tester.pump(const Duration(seconds: 1));
     await tester.pumpAndSettle();
-    expect(find.text('新潟県上越'), findsOneWidget);
+    expect(find.text('上越市'), findsOneWidget);
+    expect(find.text('みんなの天気（新潟県上越）'), findsOneWidget);
     expect(find.text('いま 4人'), findsOneWidget);
     // 見るだけ: 押しても投票されない
     await tester.tap(find.byKey(const Key('weather_vote_snow')));

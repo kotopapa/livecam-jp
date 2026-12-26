@@ -138,7 +138,13 @@ class VoteTally {
     final out = <(DateTime, VoteKind?)>[];
     for (var i = hours - 1; i >= 0; i--) {
       final h = top.subtract(Duration(hours: i));
-      final counts = _sum(area, [VoteSlot.of(h), VoteSlot.of(h.add(const Duration(minutes: 30)))]);
+      // 最後のコマ「いま」は、上に出す「いま」の数（現在の枠＋1 つ前）と同じ範囲も含める
+      // （17:00 ちょうどに、16:30 の票が「いま 1人」なのにコマが空になっていた）
+      final counts = _sum(area, {
+        VoteSlot.of(h),
+        VoteSlot.of(h.add(const Duration(minutes: 30))),
+        if (i == 0) ...nowSlots(wall),
+      });
       VoteKind? best;
       for (final k in VoteKind.values.reversed) {
         final n = counts[k] ?? 0;

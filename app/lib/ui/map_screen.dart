@@ -4561,7 +4561,11 @@ class _MapScreenState extends State<MapScreen> {
             ),
           ),
         // 現在地の気象情報と天気投票。現在地が分からなければ何も出ない
-        WeatherVotePanel(app: widget.app, viewMuni: _voteViewMuni),
+        WeatherVotePanel(
+            app: widget.app,
+            viewMuni: _voteViewMuni,
+            viewLat: _center.latitude,
+            viewLng: _center.longitude),
         AnimatedSize(
           duration: const Duration(milliseconds: 180),
           curve: Curves.easeOut,
