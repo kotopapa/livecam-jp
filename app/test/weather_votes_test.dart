@@ -270,7 +270,11 @@ void main() {
     // 別の区域へ動かすと、止めて 1 秒後にその区域の票を出す
     await tester.pumpWidget(build('15222'));
     await tester.pump(const Duration(milliseconds: 500));
-    expect(find.text('上越市'), findsNothing);
+    // 名前はすぐ替わり、現在地の名前には戻らない。票は読めるまで「まだありません」を出さない
+    expect(find.text('上越市'), findsOneWidget);
+    expect(find.text('藤沢市'), findsNothing);
+    expect(find.text('この区域の投票はまだありません'), findsNothing);
+    expect(find.text('みんなの天気（新潟県上越）'), findsOneWidget);
     await tester.pump(const Duration(seconds: 1));
     await tester.pumpAndSettle();
     expect(find.text('上越市'), findsOneWidget);

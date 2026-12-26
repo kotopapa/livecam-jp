@@ -177,6 +177,7 @@ class VoteBody extends StatelessWidget {
     this.onVote,
     this.showMuni = false,
     this.hideWhenEmpty = false,
+    this.loading = false,
   });
   final HereArea area;
   final VoteTally? tally;
@@ -190,6 +191,9 @@ class VoteBody extends StatelessWidget {
 
   /// 6 時間ぶんの票が 1 つも無ければ何も出さない（カメラ詳細）
   final bool hideWhenEmpty;
+
+  /// 票を読んでいる途中（見出しだけ出す）
+  final bool loading;
 
   @override
   Widget build(BuildContext context) {
@@ -206,6 +210,7 @@ class VoteBody extends StatelessWidget {
     final sub = TextStyle(fontSize: 11, color: scheme.onSurfaceVariant);
     // 見るだけの区域で、いまの票も過去の票も無ければ 1 行だけ
     final bare = readOnly && total == 0 && !hasHistory;
+    final waiting = loading && readOnly;
     return Column(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -215,7 +220,7 @@ class VoteBody extends StatelessWidget {
           child: Row(children: [
             Expanded(
               child: Text(
-                  total > 0 || (readOnly && !bare)
+                  total > 0 || waiting || (readOnly && !bare)
                       ? l.wvTitle(area.label(ja))
                       : (readOnly ? l.wvEmptyOther : l.wvEmpty),
                   maxLines: total == 0 ? 2 : 1,
@@ -230,7 +235,7 @@ class VoteBody extends StatelessWidget {
                   style: sub.copyWith(fontWeight: FontWeight.bold, color: scheme.onSurface)),
           ]),
         ),
-        if (!bare)
+        if (!bare && !waiting)
           Row(children: [
             for (final k in VoteKind.values)
               Expanded(
@@ -243,7 +248,7 @@ class VoteBody extends StatelessWidget {
                 ),
               ),
           ]),
-        if (hasHistory)
+        if (hasHistory && !waiting)
           Padding(
             padding: const EdgeInsets.only(top: 4),
             child: Row(key: const Key('weather_vote_timeline'), children: [
@@ -401,6 +406,9 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   double? _placeTemp;
   MuniWarnings? _placeWarn;
   VoteTally? _viewTally;
+
+  /// 見ている区域の票を読んでいる途中（「投票はまだありません」を出さない）
+  bool _viewLoading = false;
   Timer? _viewTimer;
 
   /// 「現在地」を押して戻した区域（同じ区域を見ているあいだは現在地を出す）
@@ -441,45 +449,64 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
 
   void _scheduleView() {
     _viewTimer?.cancel();
-    if (widget.viewMuni == null) {
+    final muni = widget.viewMuni;
+    if (muni == null) {
       if (_place != null) setState(() => _place = null);
       return;
     }
-    _viewTimer = Timer(_viewDelay, _loadView);
+    _resolvePlace(muni);
   }
 
-  Future<void> _loadView() async {
-    final muni = widget.viewMuni;
-    if (muni == null || !WeatherVotes.enabled) return;
-    bool stale() => !mounted || widget.viewMuni != muni;
+  bool _stale(String muni) => !mounted || widget.viewMuni != muni;
+
+  /// 見ている場所の名前はすぐ替える（通信なし）。気温・警報・票は、地図を止めて少し
+  /// 待ってから読む。読めるまでは前の場所の値や現在地の値を出さず、空けておく
+  /// （2026-12-26 利用者指摘: 移動のたびに一瞬、現在地の名前・気温・注意報が出ていた）
+  Future<void> _resolvePlace(String muni) async {
+    if (!WeatherVotes.enabled) return;
     try {
       final area = await (widget.areaLoader ?? loadAreaOfMunicipality)(muni);
-      if (stale()) return;
+      if (_stale(muni)) return;
       if (area == null) {
         if (_place != null) setState(() => _place = null);
         return;
       }
-      // 区域が現在地と違うときだけ、その区域の票を読む
       final other = area.area != _here?.area;
-      var tally = _viewTally;
-      if (other && area.area != _place?.area) {
-        tally = await _votes.fetch(area.area, area.muni, nowJst: _wall());
-        if (stale()) return;
-      }
       setState(() {
         if (_place?.muni != muni) {
           _placeTemp = null;
           _placeWarn = null;
         }
+        if (other && area.area != _place?.area) {
+          _viewTally = null;
+          _viewLoading = true;
+        }
         _place = area;
-        if (other) _viewTally = tally;
         if (_viewDismissed != area.area) _viewDismissed = null;
       });
+      _viewTimer?.cancel();
+      _viewTimer = Timer(_viewDelay, () => _loadView(area));
+    } catch (_) {}
+  }
+
+  Future<void> _loadView(HereArea area) async {
+    final muni = area.muni;
+    if (_stale(muni)) return;
+    try {
+      // 区域が現在地と違うときだけ、その区域の票を読む
+      if (area.area != _here?.area && _viewLoading) {
+        final tally = await _votes.fetch(area.area, area.muni, nowJst: _wall());
+        if (_stale(muni)) return;
+        setState(() {
+          _viewTally = tally;
+          _viewLoading = false;
+        });
+      }
       if (!widget.loadExtras || muni == _here?.muni) return;
       final lat = widget.viewLat, lng = widget.viewLng;
       final amedas = lat == null || lng == null ? null : await PointWeathers.amedasAt(lat, lng);
       final warn = await MuniWarnings.fetchForMunicipality(muni).catchError((_) => null);
-      if (stale()) return;
+      if (_stale(muni)) return;
       setState(() {
         _placeTemp = amedas?.temp;
         _placeWarn = warn;
@@ -569,7 +596,8 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   Widget build(BuildContext context) {
     final here = _here;
     // 1 行目に出す場所: 地図で見ている市区町村（「現在地」で戻した区域と、引いて見ているときは現在地）
-    final seen = widget.viewMuni != null && _place?.muni == widget.viewMuni ? _place : null;
+    // 次の場所の名前が決まるまでは、前に見ていた場所のまま（現在地には戻さない）
+    final seen = widget.viewMuni != null ? _place : null;
     final shown = seen != null && (here == null || _viewDismissed != seen.area) ? seen : here;
     if (shown == null) return const SizedBox.shrink();
     // 区域が現在地と違えば、票は見るだけ
@@ -675,7 +703,7 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
             Padding(
               padding: const EdgeInsets.only(right: 8),
               child: viewing
-                  ? VoteBody(area: shown, tally: _viewTally, wall: _wall())
+                  ? VoteBody(area: shown, tally: _viewTally, wall: _wall(), loading: _viewLoading)
                   : VoteBody(
                       // 同じ区域の別の市区町村を見ているときも、票は現在地の区域のもの
                       area: here!,
