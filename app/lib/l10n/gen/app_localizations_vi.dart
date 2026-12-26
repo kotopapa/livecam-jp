@@ -3420,4 +3420,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get wvThunder => 'Sấm';
+
+  @override
+  String get wvEmptyOther => 'Khu vực này chưa có báo cáo';
+
+  @override
+  String get wvBackToHere => 'Vị trí của tôi';
 }

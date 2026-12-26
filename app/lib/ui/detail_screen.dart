@@ -290,6 +290,7 @@ class _DetailScreenState extends State<DetailScreen> {
             // この地点の天気（気象庁。国内カメラのみ。取れなければ区切り線ごと出ない）
             if (PointWeathers.appliesTo(camera))
               PointWeatherCard(
+                showAreaVotes: true,
                 camera: camera,
                 resumeTick: app.resumeTick,
                 onOpenWarningTab: () {

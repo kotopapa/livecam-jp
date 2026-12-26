@@ -3275,6 +3275,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get wvThunder => '雷';
+
+  @override
+  String get wvEmptyOther => '该区域还没有投票';
+
+  @override
+  String get wvBackToHere => '当前位置';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -6548,4 +6554,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get wvThunder => '雷';
+
+  @override
+  String get wvEmptyOther => '此區域還沒有投票';
+
+  @override
+  String get wvBackToHere => '目前位置';
 }

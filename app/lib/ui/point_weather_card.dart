@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../data/muni_warnings.dart';
+import 'weather_vote_panel.dart' show AreaVotesSection;
 import '../data/point_weather.dart';
 import '../data/warning_levels.dart';
 import '../l10n/l10n.dart';
@@ -296,7 +297,11 @@ class PointWeatherCard extends StatefulWidget {
       this.warningLoader = _defaultWarningLoader,
       this.onOpenWarningTab,
       this.resumeTick,
+      this.showAreaVotes = false,
       this.now});
+
+  /// その区域の「みんなの天気」を下に添える（カメラ詳細で true）
+  final bool showAreaVotes;
 
   /// 市区町村に発表中の警報・注意報（取れなくても他の部分は出す）
   final MuniWarningLoader warningLoader;
@@ -701,6 +706,12 @@ class _PointWeatherCardState extends State<PointWeatherCard> {
           ],
           Text(l.pwSource, style: muted),
           if (issuedText != null) Text(issuedText, style: muted),
+          // その区域のみんなの天気（見るだけ。直近 6 時間に票があるときだけ出る）
+          if (widget.showAreaVotes)
+            Padding(
+              padding: const EdgeInsets.only(top: 10),
+              child: AreaVotesSection(municipality: widget.camera.municipality),
+            ),
           const Divider(height: 24),
         ]);
       },

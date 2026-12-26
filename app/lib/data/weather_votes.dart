@@ -241,26 +241,49 @@ class WeatherVotes {
     return first == today ? [today] : [first, today];
   }
 
-  /// 区域の集計を読む。取得できなければ null（文書が無いのは票が無いだけなので空の集計）
-  Future<VoteTally?> fetch(String area, String muni, {DateTime? nowJst}) async {
+  /// 読んだ文書の控え（文書名 → 取得時刻と中身。無い文書は null を控える）。
+  /// カメラ詳細や地図の移動先で同じ区域を続けて見ても、[cacheTtl] の間は読み直さない
+  static final Map<String, (DateTime, Object?)> _docs = {};
+  static const cacheTtl = Duration(minutes: 4);
+
+  static void resetCache() => _docs.clear();
+
+  /// 区域の集計を読む。取得できなければ null（文書が無いのは票が無いだけなので空の集計）。
+  /// [maxAge] より新しい控えがあれば通信しない
+  Future<VoteTally?> fetch(String area, String muni,
+      {DateTime? nowJst, Duration maxAge = cacheTtl}) async {
     if (!enabled || !validCodes(area, muni)) return null;
     final wall = nowJst ?? jstNow();
-    final cl = _client ?? http.Client();
+    http.Client? opened;
     try {
       final tally = VoteTally();
       for (final day in daysOf(wall)) {
-        final uri = Uri.parse('https://firestore.googleapis.com/v1/$_base/$_collection/'
-            '${docId(day, area)}?key=$firebaseApiKey');
-        final r = await cl.get(uri).timeout(const Duration(seconds: 10));
-        if (r.statusCode == 404) continue;
-        if (r.statusCode != 200) return null;
-        tally.addDocument(day, jsonDecode(utf8.decode(r.bodyBytes)), muni);
+        final id = docId(day, area);
+        final hit = _docs[id];
+        Object? doc;
+        if (hit != null && DateTime.now().difference(hit.$1) < maxAge) {
+          doc = hit.$2;
+        } else {
+          final cl = _client ?? (opened ??= http.Client());
+          final uri = Uri.parse('https://firestore.googleapis.com/v1/$_base/$_collection/'
+              '$id?key=$firebaseApiKey');
+          final r = await cl.get(uri).timeout(const Duration(seconds: 10));
+          if (r.statusCode == 404) {
+            doc = null;
+          } else if (r.statusCode == 200) {
+            doc = jsonDecode(utf8.decode(r.bodyBytes));
+          } else {
+            return null;
+          }
+          _docs[id] = (DateTime.now(), doc);
+        }
+        tally.addDocument(day, doc, muni);
       }
       return tally;
     } catch (_) {
       return null;
     } finally {
-      if (_client == null) cl.close();
+      opened?.close();
     }
   }
 
@@ -302,6 +325,9 @@ class WeatherVotes {
           .timeout(const Duration(seconds: 10));
       if (r.statusCode != 200) return null;
       // 移し替えでも「1 時間 1 票」の起点は最初の票のまま（押し直しで延ばさない）
+      // 控えには自分の票が入っていないので、次は読み直す
+      _docs.remove(docId(slot.day, area));
+      if (prev != null) _docs.remove(docId(prev.slot.day, prev.area));
       final mine = MyVote(at: prev?.at ?? at, slot: slot, area: area, muni: muni, kind: kind);
       await (await _p()).setString(_myVoteKey, jsonEncode(mine.toJson()));
       return mine;

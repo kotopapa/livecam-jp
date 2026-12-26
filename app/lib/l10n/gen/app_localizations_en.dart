@@ -3409,4 +3409,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get wvThunder => 'Thunder';
+
+  @override
+  String get wvEmptyOther => 'No reports in this area yet';
+
+  @override
+  String get wvBackToHere => 'My area';
 }

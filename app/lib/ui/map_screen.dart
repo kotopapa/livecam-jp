@@ -4167,6 +4167,20 @@ class _MapScreenState extends State<MapScreen> {
     if (!wasProgrammatic) _savePosition();
     _requestLayerDataForView();
     _updateKjRegion();
+    _updateVoteViewMuni();
+  }
+
+  /// みんなの天気で「見ている区域」に使う市区町村。地図の中心に近いカメラから決める。
+  /// 広く引いているとき（県をまたいで見ているとき）は出さない
+  String? _voteViewMuni;
+  static const _voteViewMinZoom = 9.0;
+
+  void _updateVoteViewMuni() {
+    final muni = _zoom < _voteViewMinZoom
+        ? null
+        : nearestMunicipality(
+            widget.app.repository.cameras, _center.latitude, _center.longitude);
+    if (muni != _voteViewMuni && mounted) setState(() => _voteViewMuni = muni);
   }
 
   Widget _mapStackSized(BuildContext context) {
@@ -4547,7 +4561,7 @@ class _MapScreenState extends State<MapScreen> {
             ),
           ),
         // 現在地の気象情報と天気投票。現在地が分からなければ何も出ない
-        WeatherVotePanel(app: widget.app),
+        WeatherVotePanel(app: widget.app, viewMuni: _voteViewMuni),
         AnimatedSize(
           duration: const Duration(milliseconds: 180),
           curve: Curves.easeOut,

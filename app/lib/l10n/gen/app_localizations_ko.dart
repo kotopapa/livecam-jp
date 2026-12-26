@@ -3304,4 +3304,10 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get wvThunder => '천둥';
+
+  @override
+  String get wvEmptyOther => '이 지역에는 아직 투표가 없습니다';
+
+  @override
+  String get wvBackToHere => '현재 위치';
 }

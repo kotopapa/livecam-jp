@@ -5847,6 +5847,18 @@ abstract class AppLocalizations {
   /// In ja, this message translates to:
   /// **'雷'**
   String get wvThunder;
+
+  /// No description provided for @wvEmptyOther.
+  ///
+  /// In ja, this message translates to:
+  /// **'この区域の投票はまだありません'**
+  String get wvEmptyOther;
+
+  /// No description provided for @wvBackToHere.
+  ///
+  /// In ja, this message translates to:
+  /// **'現在地'**
+  String get wvBackToHere;
 }
 
 class _AppLocalizationsDelegate

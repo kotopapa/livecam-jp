@@ -10,6 +10,7 @@ import 'package:livecam_jp/data/cache_store.dart';
 import 'package:livecam_jp/data/camera_repository.dart';
 import 'package:livecam_jp/data/weather_votes.dart';
 import 'package:livecam_jp/l10n/gen/app_localizations.dart';
+import 'package:livecam_jp/models/camera.dart';
 import 'package:livecam_jp/ui/weather_vote_panel.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dart:io';
@@ -40,6 +41,8 @@ Map<String, dynamic> _doc(Map<String, Map<String, int>> area,
     };
 
 void main() {
+  setUp(WeatherVotes.resetCache);
+
   test('枠は JST の 30 分刻み', () {
     expect(VoteSlot.of(DateTime(2026, 12, 26, 13, 29)), const VoteSlot('20261226', 26));
     expect(VoteSlot.of(DateTime(2026, 12, 26, 13, 30)), const VoteSlot('20261226', 27));
@@ -170,5 +173,151 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('weather_vote_snow')), findsNothing);
     await tester.pumpWidget(const SizedBox());
+  });
+
+  test('地図の中心に近いカメラの市区町村を選ぶ。遠ければ null', () {
+    Camera cam(String id, double lat, double lng, String? muni, {String pref = '14'}) =>
+        Camera(
+          id: id, name: id, category: 'river', prefecture: pref,
+          municipality: muni, lat: lat, lng: lng,
+          feed: Feed(type: FeedType.stillImage, url: 'https://example.jp/a.jpg'),
+          operator: 'x', attribution: 'x', sourcePageUrl: 'https://example.jp/',
+          coordAccuracy: CoordAccuracy.exact,
+        );
+    final cams = [
+      cam('a', 35.34, 139.49, '14205'),
+      cam('b', 35.45, 139.64, '14104'),
+      cam('w', 35.341, 139.491, null, pref: '99'),
+    ];
+    expect(nearestMunicipality(cams, 35.35, 139.50), '14205');
+    expect(nearestMunicipality(cams, 35.44, 139.63), '14104');
+    expect(nearestMunicipality(cams, 33.0, 135.0), isNull);
+  });
+
+  testWidgets('地図を別の区域へ動かすと見るだけの表示になり、「現在地」で戻る', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    var posts = 0;
+    final gets = <String>[];
+    final votes = WeatherVotes(
+        client: MockClient((req) async {
+          if (req.method == 'GET') {
+            gets.add(req.url.pathSegments.last);
+            if (req.url.path.contains('_150010')) {
+              return http.Response(
+                  jsonEncode(_doc({
+                    for (var i = 0; i < 48; i++) 't$i': {'n': 2}
+                  })),
+                  200);
+            }
+            return http.Response('{}', 404);
+          }
+          posts++;
+          return http.Response('{}', 200);
+        }),
+        prefs: prefs);
+    final app = AppState(CameraRepository(
+        api: ApiClient(client: MockClient((_) async => http.Response('', 404))),
+        cache: CacheStore(Directory.systemTemp)));
+    Widget build(String? viewMuni) => MaterialApp(
+          locale: const Locale('ja'),
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          home: Scaffold(
+            body: WeatherVotePanel(
+              app: app,
+              votes: votes,
+              loadExtras: false,
+              viewMuni: viewMuni,
+              areaLoader: (m) async => HereArea(
+                  muni: m,
+                  muniName: '上越市',
+                  area: m.startsWith('15') ? '150010' : '140010',
+                  areaName: m.startsWith('15') ? '新潟県上越' : '神奈川県東部',
+                  areaEnName: ''),
+              hereLoader: () async => const HereArea(
+                  lat: 35.34,
+                  lng: 139.49,
+                  muni: '14205',
+                  muniName: '藤沢市',
+                  area: '140010',
+                  areaName: '神奈川県東部',
+                  areaEnName: ''),
+            ),
+          ),
+        );
+    await tester.pumpWidget(build(null));
+    await tester.pumpAndSettle();
+    expect(find.text('藤沢市'), findsOneWidget);
+
+    // 同じ区域の中を動かしても現在地のまま
+    await tester.pumpWidget(build('14104'));
+    await tester.pump(const Duration(seconds: 2));
+    await tester.pumpAndSettle();
+    expect(find.text('藤沢市'), findsOneWidget);
+
+    // 別の区域へ動かすと、止めて 1 秒後にその区域の票を出す
+    await tester.pumpWidget(build('15222'));
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.text('藤沢市'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 1));
+    await tester.pumpAndSettle();
+    expect(find.text('新潟県上越'), findsOneWidget);
+    expect(find.text('いま 4人'), findsOneWidget);
+    // 見るだけ: 押しても投票されない
+    await tester.tap(find.byKey(const Key('weather_vote_snow')));
+    await tester.pumpAndSettle();
+    expect(posts, 0);
+
+    // 「現在地」で戻る。戻した区域を見ているあいだは現在地のまま
+    await tester.tap(find.byKey(const Key('weather_vote_back_here')));
+    await tester.pumpAndSettle();
+    expect(find.text('藤沢市'), findsOneWidget);
+    await tester.tap(find.byKey(const Key('weather_vote_snow')));
+    await tester.pumpAndSettle();
+    expect(posts, 1);
+
+    // 引いて見ると（viewMuni が null）現在地
+    await tester.pumpWidget(build(null));
+    await tester.pumpAndSettle();
+    expect(find.text('藤沢市'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('カメラ詳細用: 票があれば出し、無ければ何も出さない', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    Future<void> pump(bool has) async {
+      WeatherVotes.resetCache();
+      final votes = WeatherVotes(
+          client: MockClient((req) async => has
+              ? http.Response(
+                  jsonEncode(_doc({
+                    for (var i = 0; i < 48; i++) 't$i': {'r': 1}
+                  })),
+                  200)
+              : http.Response('{}', 404)));
+      await tester.pumpWidget(MaterialApp(
+        locale: const Locale('ja'),
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: Scaffold(
+          body: AreaVotesSection(
+            key: ValueKey(has),
+            municipality: '14205',
+            votes: votes,
+            areaLoader: (m) async => HereArea(
+                muni: m, muniName: '藤沢市', area: '140010', areaName: '神奈川県東部', areaEnName: ''),
+          ),
+        ),
+      ));
+      await tester.pumpAndSettle();
+    }
+
+    await pump(false);
+    expect(find.byKey(const Key('area_votes_section')), findsNothing);
+    await pump(true);
+    expect(find.byKey(const Key('area_votes_section')), findsOneWidget);
+    expect(find.text('みんなの天気（神奈川県東部）'), findsOneWidget);
+    expect(find.text('いま 2人'), findsOneWidget);
   });
 }

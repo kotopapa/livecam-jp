@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -15,23 +16,24 @@ import '../data/viewer_area.dart';
 import '../data/warning_levels.dart';
 import '../data/weather_votes.dart';
 import '../l10n/l10n.dart';
+import '../models/camera.dart';
 import '../util/geo.dart';
 import '../util/jst.dart';
 import 'point_weather_card.dart' show WeatherIcon, WxKind;
 
-/// 現在地（市区町村と一次細分区域）
+/// 市区町村と、その一次細分区域（現在地のときは座標も持つ）
 class HereArea {
   const HereArea({
-    required this.lat,
-    required this.lng,
+    this.lat,
+    this.lng,
     required this.muni,
     required this.muniName,
     required this.area,
     required this.areaName,
     required this.areaEnName,
   });
-  final double lat;
-  final double lng;
+  final double? lat;
+  final double? lng;
 
   /// JIS 5桁
   final String muni;
@@ -41,9 +43,54 @@ class HereArea {
   final String area;
   final String areaName;
   final String areaEnName;
+
+  String label(bool ja) => ja || areaEnName.isEmpty ? areaName : areaEnName;
 }
 
 typedef HereAreaLoader = Future<HereArea?> Function();
+typedef MuniAreaLoader = Future<HereArea?> Function(String muni);
+
+/// 市区町村コード（JIS 5桁）から区域を求める（カメラ詳細・地図の移動先）。引けなければ null
+Future<HereArea?> loadAreaOfMunicipality(String muni, {double? lat, double? lng}) async {
+  await JmaAreaNames.load();
+  final area = JmaAreaNames.class10Of(muni);
+  if (area == null) return null;
+  await MunicipalityNames.load();
+  final office = JmaAreaNames.officeNameOf(area.office);
+  return HereArea(
+    lat: lat,
+    lng: lng,
+    muni: muni,
+    muniName: MunicipalityNames.nameOf(muni) ?? '',
+    area: area.code,
+    // 区域名は「東部」だけなので府県名を前に付ける（「神奈川県東部」）
+    areaName: '${office?.name ?? ''}${area.name}',
+    areaEnName: [office?.enName ?? '', area.enName].where((e) => e.isNotEmpty).join(' '),
+  );
+}
+
+/// 地図の中心 ([lat], [lng]) にいちばん近い国内カメラの市区町村（JIS 5桁）。
+/// 台帳にある情報だけで決める（地図を動かすたびに逆ジオコーダを呼ばない）。
+/// [maxKm] 以内にカメラが無ければ null（海上・国外）
+String? nearestMunicipality(Iterable<Camera> cameras, double lat, double lng,
+    {double maxKm = 30}) {
+  String? best;
+  var bestD = double.infinity;
+  final k = math.cos(lat * math.pi / 180);
+  for (final c in cameras) {
+    final m = c.municipality;
+    final clat = c.lat, clng = c.lng;
+    if (m == null || m.length != 5 || c.isWorld || clat == null || clng == null) continue;
+    final dy = clat - lat, dx = (clng - lng) * k;
+    final d = dx * dx + dy * dy;
+    if (d < bestD) {
+      bestD = d;
+      best = m;
+    }
+  }
+  if (best == null) return null;
+  return math.sqrt(bestD) * 111.0 <= maxKm ? best : null;
+}
 
 /// 最後の既知位置から現在地の区域を求める。位置情報の許可は新たに求めない。
 /// 逆ジオコーダは、前回から 1km 以上動いたときだけ呼ぶ（結果は端末に控える）
@@ -57,12 +104,8 @@ Future<HereArea?> loadHereArea() async {
     final j = jsonDecode(prefs.getString(key) ?? 'null');
     if (j is Map &&
         j['muni'] is String &&
-        distanceMeters(
-              (j['lat'] as num).toDouble(),
-              (j['lng'] as num).toDouble(),
-              pos.latitude,
-              pos.longitude,
-            ) <
+        distanceMeters((j['lat'] as num).toDouble(), (j['lng'] as num).toDouble(),
+                pos.latitude, pos.longitude) <
             1000) {
       muni = j['muni'] as String;
     }
@@ -71,28 +114,9 @@ Future<HereArea?> loadHereArea() async {
     muni = await ViewerArea().municipalityOf(pos.latitude, pos.longitude);
     if (muni == null) return null;
     await prefs.setString(
-      key,
-      jsonEncode({'lat': pos.latitude, 'lng': pos.longitude, 'muni': muni}),
-    );
+        key, jsonEncode({'lat': pos.latitude, 'lng': pos.longitude, 'muni': muni}));
   }
-  await JmaAreaNames.load();
-  final area = JmaAreaNames.class10Of(muni);
-  if (area == null) return null;
-  await MunicipalityNames.load();
-  final office = JmaAreaNames.officeNameOf(area.office);
-  return HereArea(
-    lat: pos.latitude,
-    lng: pos.longitude,
-    muni: muni,
-    muniName: MunicipalityNames.nameOf(muni) ?? '',
-    area: area.code,
-    // 区域名は「東部」だけなので府県名を前に付ける（「神奈川県東部」）
-    areaName: '${office?.name ?? ''}${area.name}',
-    areaEnName: [
-      office?.enName ?? '',
-      area.enName,
-    ].where((e) => e.isNotEmpty).join(' '),
-  );
+  return loadAreaOfMunicipality(muni, lat: pos.latitude, lng: pos.longitude);
 }
 
 WxKind _wx(VoteKind k) => switch (k) {
@@ -141,24 +165,199 @@ class _WxTile extends StatelessWidget {
   }
 }
 
+/// 票の数（マークの行）と 6 時間の移り変わり。[onVote] が null なら見るだけ
+class VoteBody extends StatelessWidget {
+  const VoteBody({
+    super.key,
+    required this.area,
+    required this.tally,
+    required this.wall,
+    this.mine,
+    this.sending,
+    this.onVote,
+    this.showMuni = false,
+    this.hideWhenEmpty = false,
+  });
+  final HereArea area;
+  final VoteTally? tally;
+  final DateTime wall;
+  final VoteKind? mine;
+  final VoteKind? sending;
+  final ValueChanged<VoteKind>? onVote;
+
+  /// 「うち藤沢市 3人」を添える（現在地のとき）
+  final bool showMuni;
+
+  /// 6 時間ぶんの票が 1 つも無ければ何も出さない（カメラ詳細）
+  final bool hideWhenEmpty;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final scheme = Theme.of(context).colorScheme;
+    final ja = Localizations.localeOf(context).languageCode == 'ja';
+    final counts = tally?.nowCounts(wall) ?? const <VoteKind, int>{};
+    final total = counts.values.fold(0, (a, b) => a + b);
+    final muniTotal = tally?.nowMuniTotal(wall) ?? 0;
+    final timeline = tally?.timeline(wall) ?? const <(DateTime, VoteKind?)>[];
+    final hasHistory = timeline.any((e) => e.$2 != null);
+    if (hideWhenEmpty && !hasHistory) return const SizedBox.shrink();
+    final readOnly = onVote == null;
+    final sub = TextStyle(fontSize: 11, color: scheme.onSurfaceVariant);
+    // 見るだけの区域で、いまの票も過去の票も無ければ 1 行だけ
+    final bare = readOnly && total == 0 && !hasHistory;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Padding(
+          padding: const EdgeInsets.only(bottom: 4),
+          child: Row(children: [
+            Expanded(
+              child: Text(
+                  total > 0 || (readOnly && !bare)
+                      ? l.wvTitle(area.label(ja))
+                      : (readOnly ? l.wvEmptyOther : l.wvEmpty),
+                  maxLines: total == 0 ? 2 : 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: sub),
+            ),
+            if (total > 0)
+              Text(
+                  showMuni && muniTotal > 0 && muniTotal < total && ja && area.muniName.isNotEmpty
+                      ? '${l.wvNowCount(total)}（${l.wvMuniCount(area.muniName, muniTotal)}）'
+                      : l.wvNowCount(total),
+                  style: sub.copyWith(fontWeight: FontWeight.bold, color: scheme.onSurface)),
+          ]),
+        ),
+        if (!bare)
+          Row(children: [
+            for (final k in VoteKind.values)
+              Expanded(
+                child: _VoteButton(
+                  kind: k,
+                  count: total == 0 && !readOnly ? null : (counts[k] ?? 0),
+                  mine: mine == k,
+                  sending: sending == k,
+                  onTap: readOnly ? null : () => onVote!(k),
+                ),
+              ),
+          ]),
+        if (hasHistory)
+          Padding(
+            padding: const EdgeInsets.only(top: 4),
+            child: Row(key: const Key('weather_vote_timeline'), children: [
+              for (var i = 0; i < timeline.length; i++)
+                Expanded(
+                  child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                    timeline[i].$2 == null
+                        ? Container(
+                            width: 16,
+                            height: 16,
+                            decoration: BoxDecoration(
+                                border: Border.all(color: scheme.outlineVariant),
+                                borderRadius: BorderRadius.circular(4)),
+                          )
+                        : _WxTile(timeline[i].$2!, size: 16),
+                    const SizedBox(width: 3),
+                    Flexible(
+                      child: Text(
+                          i == timeline.length - 1 ? l.wvNow : '${timeline[i].$1.hour}:00',
+                          maxLines: 1,
+                          overflow: TextOverflow.clip,
+                          softWrap: false,
+                          style: sub.copyWith(fontSize: 10)),
+                    ),
+                  ]),
+                ),
+            ]),
+          ),
+      ],
+    );
+  }
+}
+
+/// カメラ詳細の天気カードに添える、その区域のみんなの天気（見るだけ）。
+/// 直近 6 時間に票が無ければ何も出さない
+class AreaVotesSection extends StatefulWidget {
+  const AreaVotesSection({super.key, required this.municipality, this.votes, this.areaLoader});
+  final String? municipality;
+  final WeatherVotes? votes;
+  final MuniAreaLoader? areaLoader;
+
+  @override
+  State<AreaVotesSection> createState() => _AreaVotesSectionState();
+}
+
+class _AreaVotesSectionState extends State<AreaVotesSection> {
+  HereArea? _area;
+  VoteTally? _tally;
+
+  @override
+  void initState() {
+    super.initState();
+    _load();
+  }
+
+  Future<void> _load() async {
+    final muni = widget.municipality;
+    if (muni == null || muni.length != 5 || !WeatherVotes.enabled) return;
+    try {
+      final area = await (widget.areaLoader ?? loadAreaOfMunicipality)(muni);
+      if (area == null) return;
+      final tally = await (widget.votes ?? WeatherVotes()).fetch(area.area, area.muni);
+      if (!mounted || tally == null) return;
+      setState(() {
+        _area = area;
+        _tally = tally;
+      });
+    } catch (_) {}
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final area = _area;
+    if (area == null) return const SizedBox.shrink();
+    final body = VoteBody(area: area, tally: _tally, wall: jstNow(), hideWhenEmpty: true);
+    if (!(_tally?.timeline(jstNow()).any((e) => e.$2 != null) ?? false)) {
+      return const SizedBox.shrink();
+    }
+    return Padding(
+      key: const Key('area_votes_section'),
+      padding: const EdgeInsets.only(bottom: 12),
+      child: body,
+    );
+  }
+}
+
 /// 地図の下部シートに置く「現在地の気象情報＋みんなの天気」（2026-12-26）。
 ///
 /// 1 行目は現在地の市区町村・気温（最寄りのアメダス）・発表中の警報の段階。
 /// その下に、同じ一次細分区域の人が押した天気の数（直近 30〜60 分）と、
 /// 6 時間ぶんの移り変わり。天気のマークを押すとそのまま投票になる。
-/// 現在地が分からない（位置情報が未許可・国外）ときは何も出さない
+///
+/// 地図を別の区域へ動かすと（[viewMuni] ＝ 地図の中心に近いカメラの市区町村）、
+/// その区域の票を見るだけの表示に替わる。投票できるのは現在地の区域だけ
+/// （離れた場所の天気に投票できると集計の意味がなくなる）。「現在地」を押すと戻る。
+/// 現在地が分からず、見ている区域も無いときは何も出さない
 class WeatherVotePanel extends StatefulWidget {
   const WeatherVotePanel({
     super.key,
     required this.app,
+    this.viewMuni,
     this.hereLoader = loadHereArea,
+    this.areaLoader,
     this.votes,
     this.loadExtras = true,
     this.now,
   });
 
   final AppState app;
+
+  /// 地図で見ている場所の市区町村（JIS 5桁）。引いて見ているときなどは null
+  final String? viewMuni;
   final HereAreaLoader hereLoader;
+  final MuniAreaLoader? areaLoader;
   final WeatherVotes? votes;
 
   /// 気温と警報も取る（テストでは false）
@@ -175,6 +374,9 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   static const _collapsedKey = 'weather_vote_collapsed';
   static const _refreshEvery = Duration(minutes: 5);
 
+  /// 地図を止めてから移動先の区域を読むまでの待ち
+  static const _viewDelay = Duration(seconds: 1);
+
   late final WeatherVotes _votes = widget.votes ?? WeatherVotes();
   HereArea? _here;
   VoteTally? _tally;
@@ -186,20 +388,27 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   VoteKind? _sending;
   Timer? _timer;
 
+  /// 地図で見ている区域とその票
+  HereArea? _view;
+  VoteTally? _viewTally;
+  Timer? _viewTimer;
+
+  /// 「現在地」を押して戻した区域（同じ区域を見ているあいだは現在地を出す）
+  String? _viewDismissed;
+
   DateTime _wall() => widget.now?.call() ?? jstNow();
 
   @override
   void initState() {
     super.initState();
     widget.app.resumeTick.addListener(_load);
-    SharedPreferences.getInstance()
-        .then((p) {
-          if (mounted && (p.getBool(_collapsedKey) ?? false)) {
-            setState(() => _collapsed = true);
-          }
-        })
-        .catchError((_) {});
+    SharedPreferences.getInstance().then((p) {
+      if (mounted && (p.getBool(_collapsedKey) ?? false)) {
+        setState(() => _collapsed = true);
+      }
+    }).catchError((_) {});
     _load();
+    _scheduleView();
     // 通信節約中は定期更新しない（復帰時と投票の直後だけ読み直す）
     _timer = Timer.periodic(_refreshEvery, (_) {
       if (!widget.app.dataSaverActive) _load();
@@ -207,10 +416,47 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   }
 
   @override
+  void didUpdateWidget(WeatherVotePanel old) {
+    super.didUpdateWidget(old);
+    if (old.viewMuni != widget.viewMuni) _scheduleView();
+  }
+
+  @override
   void dispose() {
     _timer?.cancel();
+    _viewTimer?.cancel();
     widget.app.resumeTick.removeListener(_load);
     super.dispose();
+  }
+
+  void _scheduleView() {
+    _viewTimer?.cancel();
+    if (widget.viewMuni == null) {
+      if (_view != null) setState(() => _view = null);
+      return;
+    }
+    _viewTimer = Timer(_viewDelay, _loadView);
+  }
+
+  Future<void> _loadView() async {
+    final muni = widget.viewMuni;
+    if (muni == null || !WeatherVotes.enabled) return;
+    try {
+      final area = await (widget.areaLoader ?? loadAreaOfMunicipality)(muni);
+      if (!mounted || widget.viewMuni != muni) return;
+      if (area == null || area.area == _here?.area) {
+        if (_view != null) setState(() => _view = null);
+        return;
+      }
+      if (area.area == _view?.area) return;
+      final tally = await _votes.fetch(area.area, area.muni, nowJst: _wall());
+      if (!mounted || widget.viewMuni != muni) return;
+      setState(() {
+        _view = area;
+        _viewTally = tally;
+        if (_viewDismissed != area.area) _viewDismissed = null;
+      });
+    } catch (_) {}
   }
 
   Future<void> _load() async {
@@ -227,14 +473,19 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
         _tally = null;
         _mine = null;
       }
-      setState(() => _here = here);
+      setState(() {
+        _here = here;
+        if (_view?.area == here.area) _view = null;
+      });
       final wall = _wall();
-      final tallyF = _votes.fetch(here.area, here.muni, nowJst: wall);
+      // 定期更新と復帰のたびに読み直す（控えは使わない）
+      final tallyF = _votes.fetch(here.area, here.muni, nowJst: wall, maxAge: Duration.zero);
       final mineF = _votes.myVote(here.area);
-      final tempF = widget.loadExtras
-          ? PointWeathers.amedasAt(here.lat, here.lng)
+      final extras = widget.loadExtras && here.lat != null && here.lng != null;
+      final tempF = extras
+          ? PointWeathers.amedasAt(here.lat!, here.lng!)
           : Future<AmedasNow?>.value();
-      final warnF = widget.loadExtras
+      final warnF = extras
           ? MuniWarnings.fetchForMunicipality(here.muni).catchError((_) => null)
           : Future<MuniWarnings?>.value();
       final tally = await tallyF;
@@ -266,9 +517,8 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
     if (!mounted) return;
     if (mine == null) {
       setState(() => _sending = null);
-      ScaffoldMessenger.maybeOf(
-        context,
-      )?.showSnackBar(SnackBar(content: Text(context.l10n.wvFailed)));
+      ScaffoldMessenger.maybeOf(context)
+          ?.showSnackBar(SnackBar(content: Text(context.l10n.wvFailed)));
       return;
     }
     setState(() {
@@ -280,228 +530,137 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
       t.add(mine.slot, mine.kind, 1);
       _mine = mine;
     });
-    Analytics.event(
-      'weather_vote',
-      params: {'kind': kind.name, 'changed': prev == null ? 0 : 1},
-    );
+    Analytics.event('weather_vote', params: {'kind': kind.name, 'changed': prev == null ? 0 : 1});
   }
 
   Future<void> _toggle() async {
     setState(() => _collapsed = !_collapsed);
     try {
-      (await SharedPreferences.getInstance()).setBool(
-        _collapsedKey,
-        _collapsed,
-      );
+      (await SharedPreferences.getInstance()).setBool(_collapsedKey, _collapsed);
     } catch (_) {}
   }
 
   @override
   Widget build(BuildContext context) {
     final here = _here;
-    if (here == null) return const SizedBox.shrink();
+    final view = _view;
+    // 見ている区域を出すのは、現在地と違う区域で、「現在地」で戻していないとき
+    final viewing = view != null && (here == null || _viewDismissed != view.area);
+    final shown = viewing ? view : here;
+    if (shown == null) return const SizedBox.shrink();
     final l = context.l10n;
     final scheme = Theme.of(context).colorScheme;
     final ja = Localizations.localeOf(context).languageCode == 'ja';
-    final wall = _wall();
-    final tally = _tally;
-    final counts = tally?.nowCounts(wall) ?? const <VoteKind, int>{};
-    final total = counts.values.fold(0, (a, b) => a + b);
-    final muniTotal = tally?.nowMuniTotal(wall) ?? 0;
-    final timeline = tally?.timeline(wall) ?? const <(DateTime, VoteKind?)>[];
-    final hasHistory = timeline.any((e) => e.$2 != null);
-    final place = ja && here.muniName.isNotEmpty
-        ? here.muniName
-        : (here.areaEnName.isNotEmpty ? here.areaEnName : here.areaName);
-    final areaLabel = ja || here.areaEnName.isEmpty
-        ? here.areaName
-        : here.areaEnName;
-    final w = _warnings;
+    final place = viewing
+        ? shown.label(ja)
+        : (ja && shown.muniName.isNotEmpty ? shown.muniName : shown.label(ja));
+    final w = viewing ? null : _warnings;
     final level = w?.topLevel ?? 0;
-    final sub = TextStyle(fontSize: 11, color: scheme.onSurfaceVariant);
+    const bold = TextStyle(fontSize: 13, fontWeight: FontWeight.bold);
 
     return MediaQuery.withClampedTextScaling(
       maxScaleFactor: 1.2,
       child: Padding(
         key: const Key('weather_vote_panel'),
         padding: const EdgeInsets.fromLTRB(14, 0, 6, 6),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Divider(height: 1, color: scheme.outlineVariant),
-            // 1 行目: 現在地・気温・警報の段階。行を押すと投票の欄を畳む
-            InkWell(
-              key: const Key('weather_vote_toggle'),
-              onTap: _toggle,
-              child: SizedBox(
-                height: 32,
-                child: Row(
-                  children: [
-                    Expanded(
-                      child: Row(
-                        children: [
-                          Icon(Icons.near_me, size: 14, color: scheme.primary),
-                          const SizedBox(width: 4),
-                          Flexible(
-                            child: Text(
-                              place,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: const TextStyle(
-                                fontSize: 13,
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
-                          ),
-                          if (_temp != null) ...[
-                            const SizedBox(width: 8),
-                            Text(
-                              '${_temp!.toStringAsFixed(1)}℃',
-                              style: const TextStyle(
-                                fontSize: 13,
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
-                          ],
-                          if (w != null && level > 0) ...[
-                            const SizedBox(width: 8),
-                            InkWell(
-                              key: const Key('weather_vote_warning'),
-                              borderRadius: BorderRadius.circular(10),
-                              onTap: () {
-                                widget.app.navigationRequest.value = null;
-                                widget.app.navigationRequest.value =
-                                    'bosai/warning';
-                              },
-                              child: Container(
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 8,
-                                  vertical: 2,
-                                ),
-                                decoration: BoxDecoration(
-                                  color: warningBadgeColor(level),
-                                  borderRadius: BorderRadius.circular(10),
-                                ),
-                                child: Text(
-                                  l.pwWarnBadge(switch (level) {
+        child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          Divider(height: 1, color: scheme.outlineVariant),
+          // 1 行目: 場所・気温・警報の段階。行を押すと投票の欄を畳む
+          InkWell(
+            key: const Key('weather_vote_toggle'),
+            onTap: _toggle,
+            child: SizedBox(
+              height: 32,
+              child: Row(children: [
+                Expanded(
+                  child: Row(children: [
+                    Icon(viewing ? Icons.map_outlined : Icons.near_me,
+                        size: 14, color: scheme.primary),
+                    const SizedBox(width: 4),
+                    Flexible(
+                      child: Text(place,
+                          key: const Key('weather_vote_place'),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: bold),
+                    ),
+                    if (!viewing && _temp != null) ...[
+                      const SizedBox(width: 8),
+                      Text('${_temp!.toStringAsFixed(1)}℃', style: bold),
+                    ],
+                    if (w != null && level > 0) ...[
+                      const SizedBox(width: 8),
+                      InkWell(
+                        key: const Key('weather_vote_warning'),
+                        borderRadius: BorderRadius.circular(10),
+                        onTap: () {
+                          widget.app.navigationRequest.value = null;
+                          widget.app.navigationRequest.value = 'bosai/warning';
+                        },
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                          decoration: BoxDecoration(
+                              color: warningBadgeColor(level),
+                              borderRadius: BorderRadius.circular(10)),
+                          child: Text(
+                              l.pwWarnBadge(
+                                  switch (level) {
                                     5 => l.pwLevel5,
                                     4 => l.pwLevel4,
                                     3 => l.pwLevel3,
                                     _ => l.pwLevel2,
-                                  }, '$level'),
-                                  style: TextStyle(
-                                    fontSize: 11,
-                                    fontWeight: FontWeight.bold,
-                                    color: warningBadgeTextColor(level),
-                                  ),
-                                ),
-                              ),
-                            ),
-                          ],
-                        ],
-                      ),
-                    ),
-                    Icon(
-                      _collapsed ? Icons.expand_more : Icons.expand_less,
-                      size: 20,
-                      color: scheme.onSurfaceVariant,
-                    ),
-                    const SizedBox(width: 4),
-                  ],
-                ),
-              ),
-            ),
-            if (!_collapsed) ...[
-              Padding(
-                padding: const EdgeInsets.only(right: 8, bottom: 4),
-                child: Row(
-                  children: [
-                    Expanded(
-                      child: Text(
-                        total == 0 ? l.wvEmpty : l.wvTitle(areaLabel),
-                        maxLines: total == 0 ? 2 : 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: sub,
-                      ),
-                    ),
-                    if (total > 0)
-                      Text(
-                        muniTotal > 0 &&
-                                muniTotal < total &&
-                                ja &&
-                                here.muniName.isNotEmpty
-                            ? '${l.wvNowCount(total)}（${l.wvMuniCount(here.muniName, muniTotal)}）'
-                            : l.wvNowCount(total),
-                        style: sub.copyWith(
-                          fontWeight: FontWeight.bold,
-                          color: scheme.onSurface,
+                                  },
+                                  '$level'),
+                              style: TextStyle(
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.bold,
+                                  color: warningBadgeTextColor(level))),
                         ),
                       ),
-                  ],
-                ),
-              ),
-              Padding(
-                padding: const EdgeInsets.only(right: 8),
-                child: Row(
-                  children: [
-                    for (final k in VoteKind.values)
-                      Expanded(
-                        child: _VoteButton(
-                          kind: k,
-                          count: total == 0 ? null : (counts[k] ?? 0),
-                          mine: _mine?.kind == k,
-                          sending: _sending == k,
-                          onTap: () => _vote(k),
-                        ),
-                      ),
-                  ],
-                ),
-              ),
-              if (hasHistory)
-                Padding(
-                  padding: const EdgeInsets.only(top: 4, right: 8),
-                  child: Row(
-                    key: const Key('weather_vote_timeline'),
-                    children: [
-                      for (var i = 0; i < timeline.length; i++)
-                        Expanded(
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              timeline[i].$2 == null
-                                  ? Container(
-                                      width: 16,
-                                      height: 16,
-                                      decoration: BoxDecoration(
-                                        border: Border.all(
-                                          color: scheme.outlineVariant,
-                                        ),
-                                        borderRadius: BorderRadius.circular(4),
-                                      ),
-                                    )
-                                  : _WxTile(timeline[i].$2!, size: 16),
-                              const SizedBox(width: 3),
-                              Flexible(
-                                child: Text(
-                                  i == timeline.length - 1
-                                      ? l.wvNow
-                                      : '${timeline[i].$1.hour}:00',
-                                  maxLines: 1,
-                                  overflow: TextOverflow.clip,
-                                  softWrap: false,
-                                  style: sub.copyWith(fontSize: 10),
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
                     ],
-                  ),
+                  ]),
                 ),
-            ],
-          ],
-        ),
+                // 見ている区域から現在地の表示へ戻す
+                if (viewing && here != null)
+                  InkWell(
+                    key: const Key('weather_vote_back_here'),
+                    borderRadius: BorderRadius.circular(12),
+                    onTap: () => setState(() => _viewDismissed = view.area),
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                      decoration: BoxDecoration(
+                          border: Border.all(color: scheme.outline),
+                          borderRadius: BorderRadius.circular(12)),
+                      child: Row(mainAxisSize: MainAxisSize.min, children: [
+                        Icon(Icons.near_me, size: 12, color: scheme.primary),
+                        const SizedBox(width: 3),
+                        Text(l.wvBackToHere, style: const TextStyle(fontSize: 11)),
+                      ]),
+                    ),
+                  ),
+                const SizedBox(width: 4),
+                Icon(_collapsed ? Icons.expand_more : Icons.expand_less,
+                    size: 20, color: scheme.onSurfaceVariant),
+                const SizedBox(width: 4),
+              ]),
+            ),
+          ),
+          if (!_collapsed)
+            Padding(
+              padding: const EdgeInsets.only(right: 8),
+              child: viewing
+                  ? VoteBody(area: shown, tally: _viewTally, wall: _wall())
+                  : VoteBody(
+                      area: shown,
+                      tally: _tally,
+                      wall: _wall(),
+                      mine: _mine?.kind,
+                      sending: _sending,
+                      onVote: _vote,
+                      showMuni: true,
+                    ),
+            ),
+        ]),
       ),
     );
   }
@@ -521,16 +680,17 @@ class _VoteButton extends StatelessWidget {
   final int? count;
   final bool mine;
   final bool sending;
-  final VoidCallback onTap;
+  /// null なら押せない（現在地以外の区域は見るだけ）
+  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final l = context.l10n;
     return Semantics(
-      button: true,
+      button: onTap != null,
       selected: mine,
-      label: l.wvVoteFor(voteKindLabel(l, kind)),
+      label: onTap != null ? l.wvVoteFor(voteKindLabel(l, kind)) : voteKindLabel(l, kind),
       child: InkWell(
         key: Key('weather_vote_${kind.name}'),
         onTap: onTap,

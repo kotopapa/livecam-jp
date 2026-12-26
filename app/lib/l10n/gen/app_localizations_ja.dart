@@ -3290,6 +3290,12 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get wvThunder => '雷';
+
+  @override
+  String get wvEmptyOther => 'この区域の投票はまだありません';
+
+  @override
+  String get wvBackToHere => '現在地';
 }
 
 /// The translations for Japanese, using the Hiragana script (`ja_Hira`).
@@ -6628,4 +6634,10 @@ class AppLocalizationsJaHira extends AppLocalizationsJa {
 
   @override
   String get wvThunder => 'かみなり';
+
+  @override
+  String get wvEmptyOther => 'この ちいきの とうひょうは まだ ありません';
+
+  @override
+  String get wvBackToHere => 'いまいる ばしょ';
 }
