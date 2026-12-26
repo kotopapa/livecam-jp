@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26T07:23:14Z",
+ "version": "2026-12-26T07:44:14Z",
  "sources": [
   {
    "id": "mlit",
@@ -7,7 +7,7 @@
    "operator": "国土交通省",
    "url": "https://www.road-info-prvs.mlit.go.jp/roadinfo/",
    "attribution": "出典：国土交通省 道路情報提供システム",
-   "fetched_at": "2026-12-26T07:23:14Z",
+   "fetched_at": "2026-12-26T07:44:14Z",
    "items": [
     {
      "id": "24409e04739b4118",
@@ -82072,6 +82072,17 @@
    "content": "進入禁止",
    "cause": "吹雪",
    "start": "2026年12月26日 15:30",
+   "status": "実施中"
+  },
+  "24409e17148ee093": {
+   "kind": "通行止（国道）",
+   "route": "国道359号",
+   "direction": "上下",
+   "from": "石川・富山県境内山峠",
+   "to": "金沢市宮野町",
+   "content": "通行止",
+   "cause": "事故",
+   "start": "2026年12月26日 16:00",
    "status": "実施中"
   }
  }
