@@ -419,7 +419,7 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   @override
   void initState() {
     super.initState();
-    widget.app.resumeTick.addListener(_load);
+    widget.app.resumeTick.addListener(_reload);
     SharedPreferences.getInstance().then((p) {
       if (mounted && (p.getBool(_collapsedKey) ?? false)) {
         setState(() => _collapsed = true);
@@ -429,7 +429,7 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
     _scheduleView();
     // 通信節約中は定期更新しない（復帰時と投票の直後だけ読み直す）
     _timer = Timer.periodic(_refreshEvery, (_) {
-      if (!widget.app.dataSaverActive) _load();
+      if (!widget.app.dataSaverActive) _reload();
     });
   }
 
@@ -443,7 +443,7 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   void dispose() {
     _timer?.cancel();
     _viewTimer?.cancel();
-    widget.app.resumeTick.removeListener(_load);
+    widget.app.resumeTick.removeListener(_reload);
     super.dispose();
   }
 
@@ -486,6 +486,25 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
       });
       _viewTimer?.cancel();
       _viewTimer = Timer(_viewDelay, () => _loadView(area));
+    } catch (_) {}
+  }
+
+  /// 定期更新と復帰のとき。現在地に加えて、地図で見ている別の区域の票も読み直す
+  /// （地図を動かさずに見続けていると、票が古いまま残っていた）
+  void _reload() {
+    _load();
+    _refreshView();
+  }
+
+  Future<void> _refreshView() async {
+    final area = _place;
+    if (area == null || !WeatherVotes.enabled) return;
+    if (area.area == _here?.area || _viewDismissed == area.area || _viewLoading) return;
+    try {
+      final tally =
+          await _votes.fetch(area.area, area.muni, nowJst: _wall(), maxAge: Duration.zero);
+      if (_stale(area.muni) || _place?.area != area.area || tally == null) return;
+      setState(() => _viewTally = tally);
     } catch (_) {}
   }
 

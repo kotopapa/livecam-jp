@@ -206,6 +206,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     final prefs = await SharedPreferences.getInstance();
     var posts = 0;
+    var perSlot = 2;
     final gets = <String>[];
     final votes = WeatherVotes(
         client: MockClient((req) async {
@@ -214,7 +215,7 @@ void main() {
             if (req.url.path.contains('_150010')) {
               return http.Response(
                   jsonEncode(_doc({
-                    for (var i = 0; i < 48; i++) 't$i': {'n': 2}
+                    for (var i = 0; i < 48; i++) 't$i': {'n': perSlot}
                   })),
                   200);
             }
@@ -280,6 +281,11 @@ void main() {
     expect(find.text('上越市'), findsOneWidget);
     expect(find.text('みんなの天気（新潟県上越）'), findsOneWidget);
     expect(find.text('いま 4人'), findsOneWidget);
+    // 地図を動かさなくても、5 分ごとの更新で見ている区域の票を読み直す
+    perSlot = 3;
+    await tester.pump(const Duration(minutes: 5));
+    await tester.pumpAndSettle();
+    expect(find.text('いま 6人'), findsOneWidget);
     // 見るだけ: 押しても投票されない
     await tester.tap(find.byKey(const Key('weather_vote_snow')));
     await tester.pumpAndSettle();
