@@ -2317,8 +2317,10 @@ cameras:
     live_match: 春日北交差点
     category: road
     prefecture: "32"
-    lat: 35.478
-    lng: 133.045
+    # 2026-12-27 座標修正: 城北通りと県道 37 号の交差点の北東角（旧 35.478, 133.045 は約 900m 南）
+    lat: 35.48626
+    lng: 133.04318
+    accuracy: exact
 
   # 2026-10-28 チャンネル登録化（旧 mspMbWuEbxk。同チャンネルが複数拠点を同時配信するので題名に「宍道湖大橋」を含む枠だけを選ぶ）
   - id: curated-mable-shinjiko-ohashi
