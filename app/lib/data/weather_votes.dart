@@ -120,9 +120,16 @@ class VoteTally {
     return out;
   }
 
-  /// 「いま」の枠（現在の 30 分枠と 1 つ前）
-  static List<VoteSlot> nowSlots(DateTime wall) =>
-      [VoteSlot.of(wall), VoteSlot.of(wall.subtract(const Duration(minutes: 30)))];
+  /// 「いま」に数える 30 分枠の数（現在の枠を含む）。3 なら票は 60〜90 分残る。
+  /// 2（30〜60 分）では利用者が少ないうちは 0 の時間が大半で、自分の票の印（1 時間）
+  /// より先に数が消えていた（2026-12-27）。票が集まるようになったら 2 に戻すと正確
+  static const nowSlotCount = 3;
+
+  /// 「いま」の枠（現在の 30 分枠と、その前の枠）
+  static List<VoteSlot> nowSlots(DateTime wall) => [
+        for (var i = 0; i < nowSlotCount; i++)
+          VoteSlot.of(wall.subtract(Duration(minutes: 30 * i))),
+      ];
 
   /// 「いま」の種類ごとの数（区域）
   Map<VoteKind, int> nowCounts(DateTime wall) => _sum(area, nowSlots(wall));
@@ -142,7 +149,7 @@ class VoteTally {
     final out = <(DateTime, VoteKind?)>[];
     for (var i = hours - 1; i >= 0; i--) {
       final h = top.subtract(Duration(hours: i));
-      // 最後のコマ「いま」は、上に出す「いま」の数（現在の枠＋1 つ前）と同じ範囲も含める
+      // 最後のコマ「いま」は、上に出す「いま」の数（[nowSlots]）と同じ範囲も含める
       // （17:00 ちょうどに、16:30 の票が「いま 1人」なのにコマが空になっていた）
       final counts = _sum(area, {
         VoteSlot.of(h),

@@ -54,14 +54,15 @@ void main() {
     expect(WeatherVotes.daysOf(DateTime(2026, 12, 26, 3)), ['20261225', '20261226']);
   });
 
-  test('いまの数は現在の枠と 1 つ前、移り変わりは 1 時間ごとの最多', () {
+  test('いまの数は現在の枠と前の 2 つ（60〜90 分）、移り変わりは 1 時間ごとの最多', () {
     final t = VoteTally()
       ..addDocument(
           '20261226',
           _doc({
             't27': {'n': 4, 'c': 1}, // 13:30
             't26': {'n': 3}, // 13:00
-            't25': {'r': 9}, // 12:30（いまには入らない）
+            't25': {'s': 1}, // 12:30（いまに入る）
+            't24': {'r': 9}, // 12:00（いまには入らない）
             't20': {'c': 2, 'r': 2}, // 10:00（同数は荒れているほう）
             't19': {'s': -1}, // 負は 0 とみなす
           }, muni: {
@@ -69,7 +70,10 @@ void main() {
           }),
           '14205');
     final now = DateTime(2026, 12, 26, 13, 40);
-    expect(t.nowCounts(now), {VoteKind.snow: 7, VoteKind.cloud: 1});
+    expect(t.nowCounts(now), {VoteKind.snow: 7, VoteKind.cloud: 1, VoteKind.sun: 1});
+    // 14:00 になると 13:00 の枠までが「いま」
+    expect(t.nowCounts(DateTime(2026, 12, 26, 14, 0)), {VoteKind.snow: 7, VoteKind.cloud: 1});
+    expect(t.nowCounts(DateTime(2026, 12, 26, 15, 0)), isEmpty);
     expect(t.nowMuniTotal(now), 2);
     final tl = t.timeline(now);
     expect(tl.length, 6);
@@ -310,12 +314,12 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('上越市'), findsOneWidget);
     expect(find.text('みんなの天気（新潟県上越）'), findsOneWidget);
-    expect(find.text('いま 4人'), findsOneWidget);
+    expect(find.text('いま 6人'), findsOneWidget);
     // 地図を動かさなくても、5 分ごとの更新で見ている区域の票を読み直す
     perSlot = 3;
     await tester.pump(const Duration(minutes: 5));
     await tester.pumpAndSettle();
-    expect(find.text('いま 6人'), findsOneWidget);
+    expect(find.text('いま 9人'), findsOneWidget);
     // 見るだけ: 押しても投票されない
     await tester.tap(find.byKey(const Key('weather_vote_snow')));
     await tester.pumpAndSettle();
@@ -370,6 +374,6 @@ void main() {
     await pump(true);
     expect(find.byKey(const Key('area_votes_section')), findsOneWidget);
     expect(find.text('みんなの天気（神奈川県東部）'), findsOneWidget);
-    expect(find.text('いま 2人'), findsOneWidget);
+    expect(find.text('いま 3人'), findsOneWidget);
   });
 }
