@@ -3425,5 +3425,10 @@ class AppLocalizationsVi extends AppLocalizations {
   String get wvEmptyOther => 'Khu vực này chưa có báo cáo';
 
   @override
+  String wvHourCount(int h, int n) {
+    return '$h giờ: $n';
+  }
+
+  @override
   String get wvBackToHere => 'Vị trí của tôi';
 }

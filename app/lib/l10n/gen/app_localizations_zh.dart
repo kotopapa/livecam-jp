@@ -3280,6 +3280,11 @@ class AppLocalizationsZh extends AppLocalizations {
   String get wvEmptyOther => '该区域还没有投票';
 
   @override
+  String wvHourCount(int h, int n) {
+    return '$h点 $n人';
+  }
+
+  @override
   String get wvBackToHere => '当前位置';
 }
 
@@ -6557,6 +6562,11 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get wvEmptyOther => '此區域還沒有投票';
+
+  @override
+  String wvHourCount(int h, int n) {
+    return '$h點 $n人';
+  }
 
   @override
   String get wvBackToHere => '目前位置';

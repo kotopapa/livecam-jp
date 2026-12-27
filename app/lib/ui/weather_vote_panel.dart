@@ -165,8 +165,9 @@ class _WxTile extends StatelessWidget {
   }
 }
 
-/// 票の数（マークの行）と 6 時間の移り変わり。[onVote] が null なら見るだけ
-class VoteBody extends StatelessWidget {
+/// 票の数（マークの行）と 6 時間の移り変わり。[onVote] が null なら見るだけ。
+/// 移り変わりの時刻を押すと、マークの行がその時間帯の内訳に替わる（「いま」で戻る）
+class VoteBody extends StatefulWidget {
   const VoteBody({
     super.key,
     required this.area,
@@ -196,15 +197,41 @@ class VoteBody extends StatelessWidget {
   final bool loading;
 
   @override
+  State<VoteBody> createState() => _VoteBodyState();
+}
+
+class _VoteBodyState extends State<VoteBody> {
+  /// 内訳を見ている過去の時（null なら「いま」）
+  DateTime? _hour;
+
+  @override
+  void didUpdateWidget(VoteBody old) {
+    super.didUpdateWidget(old);
+    // 区域が替わったら「いま」に戻す
+    if (old.area.area != widget.area.area) _hour = null;
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final area = widget.area, tally = widget.tally, wall = widget.wall;
+    final mine = widget.mine, sending = widget.sending, onVote = widget.onVote;
+    final showMuni = widget.showMuni, hideWhenEmpty = widget.hideWhenEmpty;
+    final loading = widget.loading;
     final l = context.l10n;
     final scheme = Theme.of(context).colorScheme;
     final ja = Localizations.localeOf(context).languageCode == 'ja';
-    final counts = tally?.nowCounts(wall) ?? const <VoteKind, int>{};
-    final total = counts.values.fold(0, (a, b) => a + b);
-    final muniTotal = tally?.nowMuniTotal(wall) ?? 0;
     final timeline = tally?.timeline(wall) ?? const <(DateTime, VoteKind?)>[];
     final hasHistory = timeline.any((e) => e.$2 != null);
+    // 選んだ時が 6 時間の窓から外れたら「いま」に戻す
+    final past = hasHistory &&
+            _hour != null &&
+            timeline.take(timeline.length - 1).any((e) => e.$1 == _hour)
+        ? _hour
+        : null;
+    final counts = (past != null ? tally?.hourCounts(past) : tally?.nowCounts(wall)) ??
+        const <VoteKind, int>{};
+    final total = counts.values.fold(0, (a, b) => a + b);
+    final muniTotal = past != null ? 0 : (tally?.nowMuniTotal(wall) ?? 0);
     if (hideWhenEmpty && !hasHistory) return const SizedBox.shrink();
     final readOnly = onVote == null;
     final sub = TextStyle(fontSize: 11, color: scheme.onSurfaceVariant);
@@ -220,14 +247,18 @@ class VoteBody extends StatelessWidget {
           child: Row(children: [
             Expanded(
               child: Text(
-                  total > 0 || waiting || (readOnly && !bare)
+                  total > 0 || past != null || waiting || (readOnly && !bare)
                       ? l.wvTitle(area.label(ja))
                       : (readOnly ? l.wvEmptyOther : l.wvEmpty),
-                  maxLines: total == 0 ? 2 : 1,
+                  maxLines: total == 0 && past == null ? 2 : 1,
                   overflow: TextOverflow.ellipsis,
                   style: sub),
             ),
-            if (total > 0)
+            if (past != null)
+              Text(l.wvHourCount(past.hour, total),
+                  key: const Key('weather_vote_hour_count'),
+                  style: sub.copyWith(fontWeight: FontWeight.bold, color: scheme.onSurface))
+            else if (total > 0)
               Text(
                   showMuni && muniTotal > 0 && muniTotal < total && ja && area.muniName.isNotEmpty
                       ? '${l.wvNowCount(total)}（${l.wvMuniCount(area.muniName, muniTotal)}）'
@@ -241,43 +272,74 @@ class VoteBody extends StatelessWidget {
               Expanded(
                 child: _VoteButton(
                   kind: k,
-                  count: total == 0 && !readOnly ? null : (counts[k] ?? 0),
-                  mine: mine == k,
+                  count: total == 0 && !readOnly && past == null ? null : (counts[k] ?? 0),
+                  mine: past == null && mine == k,
                   sending: sending == k,
-                  onTap: readOnly ? null : () => onVote!(k),
+                  // 過去の内訳を見ているあいだは投票せず、「いま」に戻すだけ
+                  onTap: past != null
+                      ? () => setState(() => _hour = null)
+                      : (readOnly ? null : () => onVote(k)),
                 ),
               ),
           ]),
         if (hasHistory && !waiting)
-          Padding(
-            padding: const EdgeInsets.only(top: 4),
-            child: Row(key: const Key('weather_vote_timeline'), children: [
-              for (var i = 0; i < timeline.length; i++)
-                Expanded(
-                  child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-                    timeline[i].$2 == null
-                        ? Container(
-                            width: 16,
-                            height: 16,
-                            decoration: BoxDecoration(
-                                border: Border.all(color: scheme.outlineVariant),
-                                borderRadius: BorderRadius.circular(4)),
-                          )
-                        : _WxTile(timeline[i].$2!, size: 16),
-                    const SizedBox(width: 3),
-                    Flexible(
-                      child: Text(
-                          i == timeline.length - 1 ? l.wvNow : '${timeline[i].$1.hour}:00',
-                          maxLines: 1,
-                          overflow: TextOverflow.clip,
-                          softWrap: false,
-                          style: sub.copyWith(fontSize: 10)),
-                    ),
-                  ]),
-                ),
-            ]),
-          ),
+          Row(key: const Key('weather_vote_timeline'), children: [
+            for (var i = 0; i < timeline.length; i++)
+              Expanded(child: _hourCell(context, timeline, i, past, sub)),
+          ]),
       ],
+    );
+  }
+
+  /// 移り変わりの 1 コマ。押すとその時間帯の内訳、最後の「いま」か同じコマで戻る
+  Widget _hourCell(BuildContext context, List<(DateTime, VoteKind?)> timeline, int i,
+      DateTime? past, TextStyle sub) {
+    final l = context.l10n;
+    final scheme = Theme.of(context).colorScheme;
+    final last = i == timeline.length - 1;
+    final (hour, kind) = timeline[i];
+    final selected = last ? past == null : past == hour;
+    final label = last ? l.wvNow : '${hour.hour}:00';
+    return Semantics(
+      button: true,
+      selected: selected,
+      label: kind == null ? label : '$label ${voteKindLabel(l, kind)}',
+      excludeSemantics: true,
+      child: InkWell(
+        key: Key('weather_vote_hour_$i'),
+        borderRadius: BorderRadius.circular(8),
+        onTap: () => setState(() => _hour = last || selected ? null : hour),
+        child: Container(
+          height: 28,
+          margin: const EdgeInsets.only(top: 2, left: 1, right: 1),
+          decoration: BoxDecoration(
+            color: selected ? scheme.secondaryContainer.withValues(alpha: 0.7) : null,
+            borderRadius: BorderRadius.circular(8),
+          ),
+          child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+            kind == null
+                ? Container(
+                    width: 16,
+                    height: 16,
+                    decoration: BoxDecoration(
+                        border: Border.all(color: scheme.outlineVariant),
+                        borderRadius: BorderRadius.circular(4)),
+                  )
+                : _WxTile(kind, size: 16),
+            const SizedBox(width: 3),
+            Flexible(
+              child: Text(label,
+                  maxLines: 1,
+                  overflow: TextOverflow.clip,
+                  softWrap: false,
+                  style: sub.copyWith(
+                      fontSize: 10,
+                      fontWeight: selected ? FontWeight.bold : null,
+                      color: selected ? scheme.onSurface : null)),
+            ),
+          ]),
+        ),
+      ),
     );
   }
 }

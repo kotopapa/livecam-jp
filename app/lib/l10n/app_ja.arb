@@ -2932,5 +2932,9 @@
   "wvSnow": "雪",
   "wvThunder": "雷",
   "wvEmptyOther": "この区域の投票はまだありません",
+  "wvHourCount": "{h}時台 {n}人",
+  "@wvHourCount": {
+    "placeholders": {"h": {"type": "int"}, "n": {"type": "int"}}
+  },
   "wvBackToHere": "現在地"
 }

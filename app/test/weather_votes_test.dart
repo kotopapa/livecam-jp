@@ -176,11 +176,41 @@ void main() {
     expect(find.text('いま 1人'), findsOneWidget);
     expect(find.byKey(const Key('weather_vote_timeline')), findsOneWidget);
 
+    // 移り変わりの時刻を押すと、その時間帯の内訳に替わる（票の無い時は 0人）
+    await tester.tap(find.byKey(const Key('weather_vote_hour_0')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('weather_vote_hour_count')), findsOneWidget);
+    expect(find.textContaining('時台 0人'), findsOneWidget);
+    expect(find.text('いま 1人'), findsNothing);
+    // 過去を見ているあいだにマークを押しても投票されず、「いま」に戻る
+    await tester.tap(find.byKey(const Key('weather_vote_rain')));
+    await tester.pumpAndSettle();
+    expect(posts, 1);
+    expect(find.text('いま 1人'), findsOneWidget);
+    // 「いま」のコマでも戻る
+    await tester.tap(find.byKey(const Key('weather_vote_hour_1')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('weather_vote_hour_count')), findsOneWidget);
+    await tester.tap(find.byKey(const Key('weather_vote_hour_5')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('weather_vote_hour_count')), findsNothing);
+    expect(find.text('いま 1人'), findsOneWidget);
+
     // 行を押すと畳む
     await tester.tap(find.byKey(const Key('weather_vote_toggle')));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('weather_vote_snow')), findsNothing);
     await tester.pumpWidget(const SizedBox());
+  });
+
+  test('時間帯の内訳は、その時の 2 つの枠の合計', () {
+    final t = VoteTally();
+    final h = DateTime(2026, 12, 27, 8);
+    t.add(VoteSlot.of(h), VoteKind.sun, 3);
+    t.add(VoteSlot.of(h.add(const Duration(minutes: 30))), VoteKind.rain, 2);
+    t.add(VoteSlot.of(h.add(const Duration(hours: 1))), VoteKind.snow, 5);
+    expect(t.hourCounts(h), {VoteKind.sun: 3, VoteKind.rain: 2});
+    expect(t.hourCounts(DateTime(2026, 12, 27, 7)), isEmpty);
   });
 
   test('地図の中心に近いカメラの市区町村を選ぶ。遠ければ null', () {

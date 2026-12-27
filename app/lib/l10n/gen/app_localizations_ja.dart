@@ -3295,6 +3295,11 @@ class AppLocalizationsJa extends AppLocalizations {
   String get wvEmptyOther => 'この区域の投票はまだありません';
 
   @override
+  String wvHourCount(int h, int n) {
+    return '$h時台 $n人';
+  }
+
+  @override
   String get wvBackToHere => '現在地';
 }
 
@@ -6637,6 +6642,11 @@ class AppLocalizationsJaHira extends AppLocalizationsJa {
 
   @override
   String get wvEmptyOther => 'この ちいきの とうひょうは まだ ありません';
+
+  @override
+  String wvHourCount(int h, int n) {
+    return '$hじだい $nにん';
+  }
 
   @override
   String get wvBackToHere => 'いまいる ばしょ';

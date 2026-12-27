@@ -3309,5 +3309,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get wvEmptyOther => '이 지역에는 아직 투표가 없습니다';
 
   @override
+  String wvHourCount(int h, int n) {
+    return '$h시대 $n명';
+  }
+
+  @override
   String get wvBackToHere => '현재 위치';
 }

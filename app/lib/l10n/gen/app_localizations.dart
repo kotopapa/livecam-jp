@@ -5854,6 +5854,12 @@ abstract class AppLocalizations {
   /// **'この区域の投票はまだありません'**
   String get wvEmptyOther;
 
+  /// No description provided for @wvHourCount.
+  ///
+  /// In ja, this message translates to:
+  /// **'{h}時台 {n}人'**
+  String wvHourCount(int h, int n);
+
   /// No description provided for @wvBackToHere.
   ///
   /// In ja, this message translates to:

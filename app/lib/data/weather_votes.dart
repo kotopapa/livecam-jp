@@ -127,6 +127,10 @@ class VoteTally {
   /// 「いま」の種類ごとの数（区域）
   Map<VoteKind, int> nowCounts(DateTime wall) => _sum(area, nowSlots(wall));
 
+  /// [hour]（正時）から 1 時間ぶんの種類ごとの数（区域）
+  Map<VoteKind, int> hourCounts(DateTime hour) =>
+      _sum(area, [VoteSlot.of(hour), VoteSlot.of(hour.add(const Duration(minutes: 30)))]);
+
   /// 「いま」の自分の市区町村の票数
   int nowMuniTotal(DateTime wall) =>
       _sum(muni, nowSlots(wall)).values.fold(0, (a, b) => a + b);

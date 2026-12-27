@@ -3414,5 +3414,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get wvEmptyOther => 'No reports in this area yet';
 
   @override
+  String wvHourCount(int h, int n) {
+    return '$h:00–$h:59: $n';
+  }
+
+  @override
   String get wvBackToHere => 'My area';
 }
