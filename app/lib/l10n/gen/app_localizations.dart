@@ -5865,6 +5865,12 @@ abstract class AppLocalizations {
   /// In ja, this message translates to:
   /// **'現在地'**
   String get wvBackToHere;
+
+  /// No description provided for @wvNation.
+  ///
+  /// In ja, this message translates to:
+  /// **'全国ではこの6時間に {n}人'**
+  String wvNation(int n);
 }
 
 class _AppLocalizationsDelegate

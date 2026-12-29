@@ -165,6 +165,15 @@ class _WxTile extends StatelessWidget {
   }
 }
 
+/// 全国の直近 6 時間（区域の「いま」に票が無いときに出す）
+class NationLine {
+  const NationLine(this.total, this.items);
+  final int total;
+
+  /// 新しい順の（場所の名前, 票）。多くて 3 件
+  final List<(String, NationVote)> items;
+}
+
 /// 票の数（マークの行）と 6 時間の移り変わり。[onVote] が null なら見るだけ。
 /// 移り変わりの時刻を押すと、マークの行がその時間帯の内訳に替わる（「いま」で戻る）
 class VoteBody extends StatefulWidget {
@@ -179,7 +188,11 @@ class VoteBody extends StatefulWidget {
     this.showMuni = false,
     this.hideWhenEmpty = false,
     this.loading = false,
+    this.nation,
   });
+
+  /// 全国の直近 6 時間。区域の「いま」に票が無いときだけ出す
+  final NationLine? nation;
   final HereArea area;
   final VoteTally? tally;
   final DateTime wall;
@@ -287,7 +300,51 @@ class _VoteBodyState extends State<VoteBody> {
             for (var i = 0; i < timeline.length; i++)
               Expanded(child: _hourCell(context, timeline, i, past, sub)),
           ]),
+        if (widget.nation != null &&
+            widget.nation!.total > 0 &&
+            total == 0 &&
+            past == null &&
+            !waiting)
+          _nationRow(context, widget.nation!, sub),
       ],
+    );
+  }
+
+  /// 「全国ではこの6時間に 8人」と、新しい順の市区町村（マーク・名前・時刻）
+  Widget _nationRow(BuildContext context, NationLine nation, TextStyle sub) {
+    final l = context.l10n;
+    final scheme = Theme.of(context).colorScheme;
+    return Padding(
+      key: const Key('weather_vote_nation'),
+      padding: const EdgeInsets.only(top: 6),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Text(l.wvNation(nation.total), style: sub),
+        const SizedBox(height: 3),
+        Row(children: [
+          for (final (name, v) in nation.items)
+            Flexible(
+              child: Padding(
+                padding: const EdgeInsets.only(right: 10),
+                child: Semantics(
+                  label: '$name ${voteKindLabel(l, v.kind)} ${v.timeLabel}',
+                  excludeSemantics: true,
+                  child: Row(mainAxisSize: MainAxisSize.min, children: [
+                    _WxTile(v.kind, size: 16),
+                    const SizedBox(width: 4),
+                    Flexible(
+                      child: Text(name,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: sub.copyWith(color: scheme.onSurface)),
+                    ),
+                    const SizedBox(width: 4),
+                    Text(v.timeLabel, style: sub.copyWith(fontSize: 10)),
+                  ]),
+                ),
+              ),
+            ),
+        ]),
+      ]),
     );
   }
 
@@ -469,6 +526,10 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   MuniWarnings? _placeWarn;
   VoteTally? _viewTally;
 
+  /// 全国の直近 6 時間（区域の「いま」に票が無いときに出す）
+  NationLine? _nation;
+  bool _nationLoading = false;
+
   /// 見ている区域の票を読んでいる途中（「投票はまだありません」を出さない）
   bool _viewLoading = false;
   Timer? _viewTimer;
@@ -488,6 +549,7 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
       }
     }).catchError((_) {});
     _load();
+    _loadNation();
     _scheduleView();
     // 通信節約中は定期更新しない（復帰時と投票の直後だけ読み直す）
     _timer = Timer.periodic(_refreshEvery, (_) {
@@ -556,6 +618,35 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   void _reload() {
     _load();
     _refreshView();
+    _loadNation();
+  }
+
+  /// 全国の直近 6 時間を読み、新しい順に 3 件の名前を引く
+  Future<void> _loadNation() async {
+    if (_nationLoading || !WeatherVotes.enabled) return;
+    _nationLoading = true;
+    try {
+      final now = await _votes.fetchNation(nowJst: _wall());
+      if (!mounted || now == null) return;
+      final ja = Localizations.localeOf(context).languageCode == 'ja';
+      final items = <(String, NationVote)>[];
+      for (final v in now.recent) {
+        if (items.length >= 3) break;
+        final a = await (widget.areaLoader ?? loadAreaOfMunicipality)(v.muni);
+        if (!mounted) return;
+        if (a == null) continue;
+        // 「北佐久郡軽井沢町」は郡名を外して短くする（幅が限られる）
+        final name = ja && a.muniName.isNotEmpty
+            ? a.muniName.replaceFirst(RegExp(r'^.+郡(?=.+[町村]$)'), '')
+            : a.label(ja);
+        if (name.isNotEmpty) items.add((name, v));
+      }
+      setState(() => _nation = NationLine(now.total, items));
+    } catch (_) {
+      // 取れなければ前の表示のまま
+    } finally {
+      _nationLoading = false;
+    }
   }
 
   Future<void> _refreshView() async {
@@ -784,7 +875,12 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
             Padding(
               padding: const EdgeInsets.only(right: 8),
               child: viewing
-                  ? VoteBody(area: shown, tally: _viewTally, wall: _wall(), loading: _viewLoading)
+                  ? VoteBody(
+                      area: shown,
+                      tally: _viewTally,
+                      wall: _wall(),
+                      loading: _viewLoading,
+                      nation: _nation)
                   : VoteBody(
                       // 同じ区域の別の市区町村を見ているときも、票は現在地の区域のもの
                       area: here!,
@@ -794,6 +890,7 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
                       sending: _sending,
                       onVote: _vote,
                       showMuni: atHere,
+                      nation: _nation,
                     ),
             ),
         ]),

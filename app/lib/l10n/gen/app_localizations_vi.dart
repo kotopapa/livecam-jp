@@ -3431,4 +3431,9 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get wvBackToHere => 'Vị trí của tôi';
+
+  @override
+  String wvNation(int n) {
+    return 'Cả nước 6 giờ qua: $n';
+  }
 }

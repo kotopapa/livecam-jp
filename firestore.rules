@@ -11,7 +11,8 @@ service cloud.firestore {
       allow read, delete: if false;
     }
     // みんなの天気（天気投票）。文書は「JST日付_一次細分区域コード」。
-    // アプリは自分の区域の文書を 1 件ずつ読む（一覧は不可）
+    // アプリは自分の区域の文書を 1 件ずつ読む（一覧は不可）。
+    // 全国ぶんは区域コード 000000 の文書（1.7.15〜。同じ規則に収まる）
     match /wvotes/{doc} {
       allow get: if doc.matches('^[0-9]{8}_[0-9]{6}$');
       allow create, update: if doc.matches('^[0-9]{8}_[0-9]{6}$');

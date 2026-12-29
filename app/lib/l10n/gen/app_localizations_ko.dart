@@ -3315,4 +3315,9 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get wvBackToHere => '현재 위치';
+
+  @override
+  String wvNation(int n) {
+    return '전국 최근 6시간 $n명';
+  }
 }

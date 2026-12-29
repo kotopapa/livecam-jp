@@ -3420,4 +3420,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get wvBackToHere => 'My area';
+
+  @override
+  String wvNation(int n) {
+    return 'Nationwide, last 6 hours: $n';
+  }
 }

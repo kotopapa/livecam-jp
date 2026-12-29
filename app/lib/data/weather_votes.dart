@@ -10,6 +10,10 @@
 /// - 「いま」は直近 30〜60 分（現在の枠＋1 つ前の枠）。6 時間ぶんは 1 時間ごとの最多
 /// - 1 台 1 時間 1 票。1 時間以内に別の天気を押すと票が移る（前の票を引いて足す）。
 ///   端末側の制限で、サーバーでは強制していない
+/// - 全国ぶんは区域コード `000000` の文書に同じ形で持つ（`m06201.t27.n` = 山形市の
+///   13:30 枠の雪）。区域の「いま」に票が無いとき「全国ではこの6時間に 8人」と、
+///   新しい順の市区町村を出す（2026-12-29。利用者が少ないうちは区域ごとの票が
+///   ほとんど重ならないため。「いま」でなく 6 時間なのはユーザー決定: 数が増える）
 library;
 
 import 'dart:convert';
@@ -64,7 +68,11 @@ class MyVote {
       required this.slot,
       required this.area,
       required this.muni,
-      required this.kind});
+      required this.kind,
+      this.nation = true});
+
+  /// 全国の文書にも足した票か（1.7.14 以前の票は足していないので、移し替えで引かない）
+  final bool nation;
 
   /// 投票した instant
   final DateTime at;
@@ -80,6 +88,7 @@ class MyVote {
         'area': area,
         'muni': muni,
         'kind': kind.code,
+        'nation': nation,
       };
 
   static MyVote? fromJson(Object? j) {
@@ -93,6 +102,7 @@ class MyVote {
       area: '${j['area']}',
       muni: '${j['muni']}',
       kind: kind,
+      nation: j['nation'] == true,
     );
   }
 }
@@ -179,25 +189,26 @@ class VoteTally {
     if (doc is! Map) return;
     final fields = doc['fields'];
     if (fields is! Map) return;
-    void read(Object? v, Map<VoteSlot, Map<VoteKind, int>> into) {
-      final slots = _mapFields(v);
-      for (final e in slots.entries) {
-        if (!e.key.startsWith('t')) continue;
-        final idx = int.tryParse(e.key.substring(1));
-        if (idx == null || idx < 0 || idx > 47) continue;
-        for (final k in _mapFields(e.value).entries) {
-          final kind = VoteKind.ofCode(k.key);
-          final v = k.value;
-          final n = v is Map ? int.tryParse('${v['integerValue']}') : null;
-          if (kind == null || n == null) continue;
-          final s = into.putIfAbsent(VoteSlot(day, idx), () => {});
-          s[kind] = (s[kind] ?? 0) + n;
-        }
+    readSlots(day, fields['a'], area);
+    readSlots(day, fields['m$muni'], this.muni);
+  }
+
+  /// 文書の 1 項目（枠 → 種類 → 数の入れ子）を [into] に足し込む
+  static void readSlots(String day, Object? v, Map<VoteSlot, Map<VoteKind, int>> into) {
+    final slots = _mapFields(v);
+    for (final e in slots.entries) {
+      if (!e.key.startsWith('t')) continue;
+      final idx = int.tryParse(e.key.substring(1));
+      if (idx == null || idx < 0 || idx > 47) continue;
+      for (final k in _mapFields(e.value).entries) {
+        final kind = VoteKind.ofCode(k.key);
+        final v = k.value;
+        final n = v is Map ? int.tryParse('${v['integerValue']}') : null;
+        if (kind == null || n == null) continue;
+        final s = into.putIfAbsent(VoteSlot(day, idx), () => {});
+        s[kind] = (s[kind] ?? 0) + n;
       }
     }
-
-    read(fields['a'], area);
-    read(fields['m$muni'], this.muni);
   }
 
   static Map<String, dynamic> _mapFields(Object? v) {
@@ -206,6 +217,83 @@ class VoteTally {
     if (mv is! Map) return const {};
     final f = mv['fields'];
     return f is Map<String, dynamic> ? f : const {};
+  }
+}
+
+/// 全国の直近 6 時間の 1 市区町村ぶん
+class NationVote {
+  const NationVote(this.muni, this.kind, this.count, this.age, this.slot);
+
+  /// JIS 5桁
+  final String muni;
+
+  /// いちばん多い天気（同数なら荒れているほう）
+  final VoteKind kind;
+  final int count;
+
+  /// いちばん新しい票の枠が、現在の枠から何枠前か（0 が最新）
+  final int age;
+
+  /// いちばん新しい票の枠
+  final VoteSlot slot;
+
+  /// その枠の始まりの時刻（「14:30」）
+  String get timeLabel => '${slot.index ~/ 2}:${slot.index.isEven ? '00' : '30'}';
+}
+
+/// 全国の直近 [WeatherVotes.windowHours] 時間。新しい順、同じ枠なら票の多い順
+class NationNow {
+  NationNow(this.recent);
+  final List<NationVote> recent;
+
+  int get total => recent.fold(0, (a, b) => a + b.count);
+
+  /// 全国の文書（日付 → Firestore REST の文書）から作る
+  factory NationNow.of(Map<String, Object?> docs, DateTime wall) {
+    final slots = [
+      for (var i = 0; i <= WeatherVotes.windowHours * 2; i++)
+        VoteSlot.of(wall.subtract(Duration(minutes: 30 * i))),
+    ];
+    final byMuni = <String, Map<VoteSlot, Map<VoteKind, int>>>{};
+    for (final e in docs.entries) {
+      final doc = e.value;
+      final fields = doc is Map ? doc['fields'] : null;
+      if (fields is! Map) continue;
+      for (final f in fields.entries) {
+        final key = '${f.key}';
+        if (!RegExp(r'^m[0-9]{5}$').hasMatch(key)) continue;
+        VoteTally.readSlots(e.key, f.value, byMuni.putIfAbsent(key.substring(1), () => {}));
+      }
+    }
+    final out = <NationVote>[];
+    for (final e in byMuni.entries) {
+      final counts = <VoteKind, int>{};
+      int? age;
+      for (var i = 0; i < slots.length; i++) {
+        for (final c in (e.value[slots[i]] ?? const <VoteKind, int>{}).entries) {
+          if (c.value <= 0) continue;
+          counts[c.key] = (counts[c.key] ?? 0) + c.value;
+          age ??= i;
+        }
+      }
+      if (age == null) continue;
+      var best = counts.keys.first;
+      for (final k in VoteKind.values.reversed) {
+        if ((counts[k] ?? 0) > (counts[best] ?? 0)) best = k;
+      }
+      // 同数は荒れているほう（values の後ろ）を採る
+      for (final k in VoteKind.values) {
+        if ((counts[k] ?? 0) == counts[best] && k.index > best.index) best = k;
+      }
+      out.add(NationVote(e.key, best, counts.values.fold(0, (a, b) => a + b), age, slots[age]));
+    }
+    out.sort((a, b) {
+      final c = a.age.compareTo(b.age);
+      if (c != 0) return c;
+      final n = b.count.compareTo(a.count);
+      return n != 0 ? n : a.muni.compareTo(b.muni);
+    });
+    return NationNow(out);
   }
 }
 
@@ -223,6 +311,9 @@ class WeatherVotes {
 
   static const _myVoteKey = 'weather_vote_last';
   static const _collection = 'wvotes';
+
+  /// 全国ぶんを持つ文書の区域コード（実在の区域コードと重ならない）
+  static const nationArea = '000000';
 
   static bool get enabled => firebaseProjectId.isNotEmpty;
 
@@ -271,10 +362,29 @@ class WeatherVotes {
       {DateTime? nowJst, Duration maxAge = cacheTtl}) async {
     if (!enabled || !validCodes(area, muni)) return null;
     final wall = nowJst ?? jstNow();
+    final docs = await _getDocs(area, daysOf(wall), maxAge);
+    if (docs == null) return null;
+    final tally = VoteTally();
+    for (final e in docs.entries) {
+      tally.addDocument(e.key, e.value, muni);
+    }
+    return tally;
+  }
+
+  /// 全国の直近 6 時間を読む。取得できなければ null
+  Future<NationNow?> fetchNation({DateTime? nowJst, Duration maxAge = cacheTtl}) async {
+    if (!enabled) return null;
+    final wall = nowJst ?? jstNow();
+    final docs = await _getDocs(nationArea, daysOf(wall), maxAge);
+    return docs == null ? null : NationNow.of(docs, wall);
+  }
+
+  /// [area] の [days] ぶんの文書（日付 → 文書。無い日は null）。取得できなければ null
+  Future<Map<String, Object?>?> _getDocs(String area, List<String> days, Duration maxAge) async {
     http.Client? opened;
     try {
-      final tally = VoteTally();
-      for (final day in daysOf(wall)) {
+      final out = <String, Object?>{};
+      for (final day in days) {
         final id = docId(day, area);
         final hit = _docs[id];
         Object? doc;
@@ -294,9 +404,9 @@ class WeatherVotes {
           }
           _docs[id] = (DateTime.now(), doc);
         }
-        tally.addDocument(day, doc, muni);
+        out[day] = doc;
       }
-      return tally;
+      return out;
     } catch (_) {
       return null;
     } finally {
@@ -323,6 +433,10 @@ class WeatherVotes {
       [
         if (prev != null) _write(prev.area, prev.muni, prev.slot, prev.kind, -1),
         _write(area, muni, slot, kind, 1),
+        // 全国ぶん（同じ形の文書。区域コードだけ違う）
+        if (prev != null && prev.nation)
+          _write(nationArea, prev.muni, prev.slot, prev.kind, -1),
+        _write(nationArea, muni, slot, kind, 1),
       ];
 
   /// 投票する。成功したら新しい自分の票を返す（同じ天気を押し直したときは前の票のまま）。
@@ -345,6 +459,7 @@ class WeatherVotes {
       // 控えには自分の票が入っていないので、次は読み直す
       _docs.remove(docId(slot.day, area));
       if (prev != null) _docs.remove(docId(prev.slot.day, prev.area));
+      _docs.remove(docId(slot.day, nationArea));
       final mine = MyVote(at: prev?.at ?? at, slot: slot, area: area, muni: muni, kind: kind);
       await (await _p()).setString(_myVoteKey, jsonEncode(mine.toJson()));
       return mine;

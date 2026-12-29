@@ -102,7 +102,12 @@ void main() {
     final t0 = DateTime.utc(2026, 12, 26, 4, 20); // JST 13:20
     final a = await v.vote('140010', '14205', VoteKind.rain, now: t0);
     expect(a!.slot, const VoteSlot('20261226', 26));
-    expect((bodies[0]['writes'] as List).length, 1);
+    // 区域の文書と、全国の文書（区域コード 000000）の 2 つに足す
+    expect((bodies[0]['writes'] as List).length, 2);
+    final nation = (bodies[0]['writes'] as List)[1]['transform'] as Map;
+    expect(nation['document'], endsWith('/wvotes/20261226_000000'));
+    expect((nation['fieldTransforms'] as List).map((f) => f['fieldPath']),
+        ['a.t26.r', 'm14205.t26.r']);
     final tr = (bodies[0]['writes'] as List)[0]['transform'] as Map;
     expect(tr['document'], endsWith('/wvotes/20261226_140010'));
     expect((tr['fieldTransforms'] as List).map((f) => f['fieldPath']),
@@ -116,7 +121,11 @@ void main() {
     final b = await v.vote('140010', '14205', VoteKind.snow,
         now: t0.add(const Duration(minutes: 20)));
     final w = bodies[1]['writes'] as List;
-    expect(w.length, 2);
+    expect(w.length, 4);
+    expect(w.map((e) => (e['transform']['document'] as String).split('_').last),
+        ['140010', '140010', '000000', '000000']);
+    expect(w[2]['transform']['fieldTransforms'][1],
+        {'fieldPath': 'm14205.t26.r', 'increment': {'integerValue': '-1'}});
     expect(w[0]['transform']['fieldTransforms'][0],
         {'fieldPath': 'a.t26.r', 'increment': {'integerValue': '-1'}});
     expect(w[1]['transform']['fieldTransforms'][0],
@@ -125,7 +134,114 @@ void main() {
 
     // 1 時間たてば新しい票
     await v.vote('140010', '14205', VoteKind.sun, now: t0.add(const Duration(minutes: 61)));
-    expect((bodies[2]['writes'] as List).length, 1);
+    expect((bodies[2]['writes'] as List).length, 2);
+  });
+
+  test('1.7.14 以前の票（全国に足していない）を移し替えるとき、全国からは引かない', () async {
+    final t0 = DateTime.utc(2026, 12, 26, 4, 20);
+    SharedPreferences.setMockInitialValues({
+      'weather_vote_last': jsonEncode({
+        'at': t0.millisecondsSinceEpoch,
+        'day': '20261226',
+        'slot': 26,
+        'area': '140010',
+        'muni': '14205',
+        'kind': 'r',
+      })
+    });
+    final bodies = <Map<String, dynamic>>[];
+    final v = WeatherVotes(
+        client: MockClient((req) async {
+          bodies.add(jsonDecode(req.body) as Map<String, dynamic>);
+          return http.Response('{}', 200);
+        }),
+        prefs: await SharedPreferences.getInstance());
+    await v.vote('140010', '14205', VoteKind.snow, now: t0.add(const Duration(minutes: 10)));
+    final w = bodies[0]['writes'] as List;
+    expect(w.map((e) => (e['transform']['document'] as String).split('_').last),
+        ['140010', '140010', '000000']);
+    expect(w[2]['transform']['fieldTransforms'][0]['increment'], {'integerValue': '1'});
+  });
+
+  test('全国の直近 6 時間は新しい順。同じ枠なら多い順、同数は荒れているほう', () {
+    Map<String, dynamic> m(Map<String, Map<String, int>> slots) => {
+          'mapValue': {
+            'fields': {for (final e in slots.entries) e.key: _slot(e.value)}
+          }
+        };
+    final doc = {
+      'fields': {
+        'a': m({'t20': {'s': 9}}),
+        'm06201': m({'t27': {'n': 1}}), // 13:30
+        'm35215': m({'t28': {'s': 1, 'c': 1}}), // 14:00
+        'm03201': m({'t28': {'n': 2}}),
+        'm01100': m({'t15': {'s': 3}}), // 7:30（6 時間より前）
+        'm40381': m({'t27': {'r': 1, 'c': -1}}),
+        'mxx': m({'t28': {'s': 5}}),
+      }
+    };
+    final n = NationNow.of({'20261226': doc, '20261225': null}, DateTime(2026, 12, 26, 14, 10));
+    expect(n.recent.map((e) => (e.muni, e.kind, e.count, e.timeLabel)), [
+      ('03201', VoteKind.snow, 2, '14:00'),
+      ('35215', VoteKind.cloud, 2, '14:00'),
+      ('06201', VoteKind.snow, 1, '13:30'),
+      ('40381', VoteKind.rain, 1, '13:30'),
+    ]);
+    expect(n.total, 6);
+  });
+
+  testWidgets('区域に票が無いときは全国の 6 時間を出し、投票すると区域の数に替わる', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    Map<String, dynamic> all(String kind) => {
+          'mapValue': {
+            'fields': {for (var i = 0; i < 48; i++) 't$i': _slot({kind: 1})}
+          }
+        };
+    final votes = WeatherVotes(
+        client: MockClient((req) async {
+          if (req.method != 'GET') return http.Response('{}', 200);
+          if (!req.url.path.contains('_000000')) return http.Response('{}', 404);
+          return http.Response(
+              jsonEncode({
+                'fields': {'m06201': all('n'), 'm35215': all('s')}
+              }),
+              200,
+              headers: {'content-type': 'application/json; charset=utf-8'});
+        }),
+        prefs: prefs);
+    WeatherVotes.resetCache();
+    final app = AppState(CameraRepository(
+        api: ApiClient(client: MockClient((_) async => http.Response('', 404))),
+        cache: CacheStore(Directory.systemTemp)));
+    HereArea area(String muni, String name) => HereArea(
+        muni: muni, muniName: name, area: '${muni.substring(0, 2)}0010', areaName: '区域', areaEnName: '');
+    await tester.pumpWidget(MaterialApp(
+      locale: const Locale('ja'),
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      supportedLocales: AppLocalizations.supportedLocales,
+      home: Scaffold(
+        body: WeatherVotePanel(
+          app: app,
+          votes: votes,
+          loadExtras: false,
+          areaLoader: (m) async =>
+              area(m, const {'06201': '山形市', '35215': '周南市'}[m] ?? ''),
+          hereLoader: () async => area('14205', '藤沢市'),
+        ),
+      ),
+    ));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('weather_vote_nation')), findsOneWidget);
+    // 1 市区町村あたり 13 枠（6 時間＋現在の枠）× 1 票
+    expect(find.text('全国ではこの6時間に 26人'), findsOneWidget);
+    expect(find.text('山形市'), findsOneWidget);
+    expect(find.text('周南市'), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('weather_vote_snow')));
+    await tester.pumpAndSettle();
+    expect(find.text('いま 1人'), findsOneWidget);
+    expect(find.byKey(const Key('weather_vote_nation')), findsNothing);
   });
 
   test('区域・市区町村コードが数字でなければ送らない', () async {

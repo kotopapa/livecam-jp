@@ -3301,6 +3301,11 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get wvBackToHere => '現在地';
+
+  @override
+  String wvNation(int n) {
+    return '全国ではこの6時間に $n人';
+  }
 }
 
 /// The translations for Japanese, using the Hiragana script (`ja_Hira`).
@@ -6650,4 +6655,9 @@ class AppLocalizationsJaHira extends AppLocalizationsJa {
 
   @override
   String get wvBackToHere => 'いまいる ばしょ';
+
+  @override
+  String wvNation(int n) {
+    return 'ぜんこくでは この6じかんに $nにん';
+  }
 }

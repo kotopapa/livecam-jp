@@ -3286,6 +3286,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get wvBackToHere => '当前位置';
+
+  @override
+  String wvNation(int n) {
+    return '全国最近6小时 $n人';
+  }
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -6570,4 +6575,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get wvBackToHere => '目前位置';
+
+  @override
+  String wvNation(int n) {
+    return '全國最近6小時 $n人';
+  }
 }
