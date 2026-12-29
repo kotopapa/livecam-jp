@@ -3289,7 +3289,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String wvNation(int n) {
-    return '全国最近6小时 $n人';
+    return '全国最近6小时 $n票';
   }
 }
 
@@ -6578,6 +6578,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String wvNation(int n) {
-    return '全國最近6小時 $n人';
+    return '全國最近6小時 $n票';
   }
 }

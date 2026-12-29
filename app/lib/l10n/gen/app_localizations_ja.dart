@@ -3304,7 +3304,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String wvNation(int n) {
-    return '全国ではこの6時間に $n人';
+    return '全国ではこの6時間に $n件';
   }
 }
 
@@ -6658,6 +6658,6 @@ class AppLocalizationsJaHira extends AppLocalizationsJa {
 
   @override
   String wvNation(int n) {
-    return 'ぜんこくでは この6じかんに $nにん';
+    return 'ぜんこくでは この6じかんに $nけん';
   }
 }

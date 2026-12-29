@@ -3318,6 +3318,6 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String wvNation(int n) {
-    return '전국 최근 6시간 $n명';
+    return '전국 최근 6시간 $n건';
   }
 }

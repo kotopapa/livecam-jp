@@ -234,7 +234,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('weather_vote_nation')), findsOneWidget);
     // 1 市区町村あたり 13 枠（6 時間＋現在の枠）× 1 票
-    expect(find.text('全国ではこの6時間に 26人'), findsOneWidget);
+    expect(find.text('全国ではこの6時間に 26件'), findsOneWidget);
     expect(find.text('山形市'), findsOneWidget);
     expect(find.text('周南市'), findsOneWidget);
 

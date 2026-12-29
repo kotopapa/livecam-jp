@@ -5869,7 +5869,7 @@ abstract class AppLocalizations {
   /// No description provided for @wvNation.
   ///
   /// In ja, this message translates to:
-  /// **'全国ではこの6時間に {n}人'**
+  /// **'全国ではこの6時間に {n}件'**
   String wvNation(int n);
 }
 
