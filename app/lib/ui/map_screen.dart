@@ -4796,7 +4796,8 @@ class _MapScreenState extends State<MapScreen> {
                     message: expanded
                         ? context.l10n.mapControllerCollapse
                         : context.l10n.mapControllerExpand,
-                    child: Icon(expanded ? Icons.expand_less : Icons.expand_more,
+                    // 下に固定されて上へ開くパネルなので、開いているとき下向き（畳む方向）
+                    child: Icon(expanded ? Icons.expand_more : Icons.expand_less,
                         size: 20, color: scheme.onSurfaceVariant),
                   ),
                 ]),
