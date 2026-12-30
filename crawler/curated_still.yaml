@@ -90164,3 +90164,30 @@ cameras:
     page_url: "https://hikosanjingu.or.jp/camera/"
     refresh_sec: 60
     note: "2026-12-30 初詣の調査。神宮公式サイトのウェブカメラページからリンクされたネットワークカメラ（http のみ）。同日に画像を確認。座標は番地の代表点"
+
+  # ---- 2026-12-30 初詣の調査 保留分（ユーザー判断で採用） ----
+  - id: curated-ny-w-samukawa-soto
+    name: "寒川神社 外庭（社務所前）"
+    operator: "寒川神社"
+    category: scenic
+    prefecture: "14"
+    lat: 35.3791
+    lng: 139.3833
+    feed_type: web_page
+    feed_url: "https://samukawajinjya.jp/#soto"
+    image_url: "https://samukawajinjya.jp/#soto"
+    page_url: "https://samukawajinjya.jp/"
+    note: "2026-12-30 初詣の調査。公式サイトに埋め込まれた独自プレーヤーのため誘導型（同一ページなのでアンカーで区別）。同日 15 時の時点ではプレーヤーが配信停止中の表示"
+
+  - id: curated-ny-w-samukawa-uchi
+    name: "寒川神社 内庭（御本殿前）"
+    operator: "寒川神社"
+    category: scenic
+    prefecture: "14"
+    lat: 35.3791
+    lng: 139.3833
+    feed_type: web_page
+    feed_url: "https://samukawajinjya.jp/#uchi"
+    image_url: "https://samukawajinjya.jp/#uchi"
+    page_url: "https://samukawajinjya.jp/"
+    note: "2026-12-30 初詣の調査。公式サイトに埋め込まれた独自プレーヤーのため誘導型（同一ページなのでアンカーで区別）。同日 15 時の時点ではプレーヤーが配信停止中の表示"
