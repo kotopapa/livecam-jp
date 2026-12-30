@@ -21865,6 +21865,7 @@ cameras:
     note: "埋め込み不可(oEmbed 401)のため誘導型。youtubei player(WEB) isLive=true で配信中確認(2026-08-25)。座標:GSI「呉市郷原町」(概略)"
 
   # 2026-08-31 配信枠更新: CQq2uqstWdc → UWWcduabPb0
+  # 2026-12-30 配信枠更新: UWWcduabPb0 → W8P8WHoBse0
   - id: curated-link-scenic-kinpusenji
     name: "総本山金峯山寺（吉野山）"
     operator: "総本山金峯山寺"
@@ -21872,10 +21873,10 @@ cameras:
     prefecture: "29"
     lat: 34.359539
     lng: 135.85939
-    image_url: "https://www.youtube.com/watch?v=UWWcduabPb0"
-    page_url: "https://www.youtube.com/watch?v=UWWcduabPb0"
+    image_url: "https://www.youtube.com/watch?v=W8P8WHoBse0"
+    page_url: "https://www.youtube.com/watch?v=W8P8WHoBse0"
     feed_type: "web_page"
-    feed_url: "https://www.youtube.com/watch?v=UWWcduabPb0"
+    feed_url: "https://www.youtube.com/watch?v=W8P8WHoBse0"
     note: "埋め込み不可(oEmbed 401)のため誘導型。youtubei player(WEB) isLive=true で配信中確認(2026-08-25)。座標:GSI「吉野町吉野山2498」"
 
   - id: curated-link-port-airportview-naha
@@ -34328,6 +34329,7 @@ cameras:
     image_url: https://www.youtube.com/watch?v=EDmEOeWNbtU
     page_url: https://www.youtube.com/@fujiyamanakako
     note: '埋め込み不可(oEmbed 401)のため誘導型。チャンネル配信一覧でライブ中確認(タイトル: 【LIVE】富士山ライブカメラ)。座標は地図中心(概略)'
+  # 2026-12-30 配信枠更新: EDmEOeWNbtU → eB0f0PM5l_k
   - id: curated-link-lcdb-4f82d88c
     name: 富士山山中湖パノラマ
     operator: 富士山中湖パノラマライブカメラ
@@ -34336,8 +34338,8 @@ cameras:
     lat: 35.419904
     lng: 138.828883
     feed_type: web_page
-    feed_url: https://www.youtube.com/watch?v=EDmEOeWNbtU
-    image_url: https://www.youtube.com/watch?v=EDmEOeWNbtU
+    feed_url: https://www.youtube.com/watch?v=eB0f0PM5l_k
+    image_url: https://www.youtube.com/watch?v=eB0f0PM5l_k
     page_url: https://www.youtube.com/@fujiyamanakako
     note: '埋め込み不可(oEmbed 401)のため誘導型。チャンネル配信一覧でライブ中確認(タイトル: 【LIVE】富士山中湖 パノラマライブカメラ)。座標は地図中心(概略)'
   - id: curated-link-lcdb-e9d2fc15
@@ -89955,3 +89957,210 @@ cameras:
     page_url: "https://www.shiga-dourokousha.or.jp/"
     refresh_sec: 60
     note: "2026-12-20 道路カメラ再調査。トップページの画像名が約 1 分ごとに変わり、古い画像は 40 分以内に消えるため誘導型。座標は守山側料金所付近の推定"
+
+  # ---- 2026-12-30 初詣・初日の出の調査（ユーザー判断で採用） ----
+  - id: curated-ny-w-ise-01
+    name: "伊勢神宮周辺 県道32号 猿田彦神社前（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: road
+    prefecture: "24"
+    lat: 34.4656
+    lng: 136.7216
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_1"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_1"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-02
+    name: "伊勢神宮周辺 国道23号 宇治浦田町交差点（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: road
+    prefecture: "24"
+    lat: 34.4661
+    lng: 136.7216
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_2"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_2"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-03
+    name: "伊勢神宮周辺 国道23号 神宮会館前（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: road
+    prefecture: "24"
+    lat: 34.4633
+    lng: 136.7213
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_3"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_3"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-04
+    name: "伊勢神宮周辺 国道23号 内宮前（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: road
+    prefecture: "24"
+    lat: 34.46
+    lng: 136.7228
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_4"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_4"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-05
+    name: "伊勢神宮周辺 内宮A2駐車場付近（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: other
+    prefecture: "24"
+    lat: 34.4592
+    lng: 136.7248
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_5"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_5"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-06
+    name: "伊勢神宮周辺 国道23号 内宮B1駐車場付近（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: other
+    prefecture: "24"
+    lat: 34.4645
+    lng: 136.7213
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_6"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_6"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-07
+    name: "伊勢神宮周辺 内宮B3駐車場付近（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: other
+    prefecture: "24"
+    lat: 34.4652
+    lng: 136.724
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_7"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_7"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-08
+    name: "伊勢神宮周辺 県道32号 浦田橋（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: road
+    prefecture: "24"
+    lat: 34.4652
+    lng: 136.7246
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_8"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_8"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-09
+    name: "伊勢神宮周辺 県道32号 伊勢西IC付近（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: road
+    prefecture: "24"
+    lat: 34.4735
+    lng: 136.7125
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_9"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_9"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-10
+    name: "伊勢神宮周辺 伊勢自動車道 伊勢料金所（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: road
+    prefecture: "24"
+    lat: 34.4722
+    lng: 136.7085
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_10"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_10"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-11
+    name: "伊勢神宮周辺 国道23号 伊勢IC付近（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: road
+    prefecture: "24"
+    lat: 34.4805
+    lng: 136.731
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_11"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_11"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-12
+    name: "伊勢神宮周辺 外宮前（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: other
+    prefecture: "24"
+    lat: 34.4881
+    lng: 136.7052
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_12"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_12"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-13
+    name: "伊勢神宮周辺 外宮北御門（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: other
+    prefecture: "24"
+    lat: 34.4896
+    lng: 136.703
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_13"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_13"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-w-ise-14
+    name: "伊勢神宮周辺 県道32号 明倫小学校前（らくらく伊勢もうで）"
+    operator: "伊勢地域観光交通対策協議会（らくらく伊勢もうで）"
+    category: road
+    prefecture: "24"
+    lat: 34.4836
+    lng: 136.7096
+    feed_type: web_page
+    feed_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_14"
+    image_url: "https://www.rakurakuise.jp/web_camera.php#web_camra_box_14"
+    page_url: "https://www.rakurakuise.jp/web_camera.php"
+    note: "2026-12-30 初詣の調査。画像名に撮影時刻が入り固定 URL が無いため誘導型（同一ページなのでアンカーで区別）。同日に画像の更新を確認。座標は地点名からの推定"
+
+  - id: curated-ny-s-hikosan-sando
+    name: "英彦山神宮 参道"
+    operator: "英彦山神宮"
+    category: scenic
+    prefecture: "40"
+    lat: 33.4843
+    lng: 130.9146
+    image_url: "http://hikosan.aa4.netvolante.jp:1210/axis-cgi/jpg/image.cgi"
+    page_url: "https://hikosanjingu.or.jp/camera/"
+    refresh_sec: 60
+    note: "2026-12-30 初詣の調査。神宮公式サイトのウェブカメラページからリンクされたネットワークカメラ（http のみ）。同日に画像を確認。座標は番地の代表点"
+
+  - id: curated-ny-s-hikosan-hoheiden
+    name: "英彦山神宮 奉幣殿"
+    operator: "英彦山神宮"
+    category: scenic
+    prefecture: "40"
+    lat: 33.4843
+    lng: 130.9146
+    image_url: "http://hikosan.aa4.netvolante.jp:1230/axis-cgi/jpg/image.cgi"
+    page_url: "https://hikosanjingu.or.jp/camera/"
+    refresh_sec: 60
+    note: "2026-12-30 初詣の調査。神宮公式サイトのウェブカメラページからリンクされたネットワークカメラ（http のみ）。同日に画像を確認。座標は番地の代表点"

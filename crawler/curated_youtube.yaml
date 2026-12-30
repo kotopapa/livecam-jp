@@ -1194,10 +1194,11 @@ cameras:
     lat: 24.799
     lng: 125.269
 
+  # 2026-12-30 配信枠更新: 5jHCxMEGor0 → Pu_yjra492Q
   - id: curated-ishigaki-rbc
     name: 石垣港・サザンゲートブリッジ
     operator: "琉球放送（RBC）"
-    video_id: "5jHCxMEGor0"
+    video_id: "Pu_yjra492Q"
     category: port
     prefecture: "47"
     lat: 24.336
@@ -2041,10 +2042,11 @@ cameras:
     lat: 43.057
     lng: 141.357
 
+  # 2026-12-30 配信枠更新: GpMWkjnO1js → JFb7FBo3gn8
   - id: curated-kamisu-kashima
     name: 鹿島港 津波監視カメラ
     operator: "神栖市"
-    video_id: "GpMWkjnO1js"
+    video_id: "JFb7FBo3gn8"
     category: port
     prefecture: "08"
     lat: 35.926
@@ -2976,10 +2978,11 @@ cameras:
 
   # 2026-08-31 配信枠更新: RUB0oL0SHl0 → cptolqWrjcw
   # 2026-09-23 配信枠更新: cptolqWrjcw → xxp2gAxFPqA
+  # 2026-12-30 配信枠更新: xxp2gAxFPqA → qeh6s1SbU8Q
   - id: curated-r2-81277eca
     name: 原宿駅前（明治神宮方面）
     operator: "原宿駅・表参道口ライブカメラ（民間）"
-    video_id: xxp2gAxFPqA
+    video_id: "qeh6s1SbU8Q"
     category: other
     prefecture: "13"
     lat: 35.6702
@@ -3504,10 +3507,11 @@ cameras:
     lng: 139.149
     note: "御岳山(929m)山上"
 
+  # 2026-12-30 配信枠更新: hBaHx5WdnbQ → cvrTVNfsgCM
   - id: curated-r2-2fda414c
     name: 富士山（ふもとっぱらキャンプ場）
     operator: "ふもとっぱら"
-    video_id: "hBaHx5WdnbQ"
+    video_id: "cvrTVNfsgCM"
     category: scenic
     prefecture: "22"
     lat: 35.403
@@ -4108,10 +4112,11 @@ cameras:
     lng: 138.8508
     note: "山中湖越しの富士山"
 
+  # 2026-12-30 配信枠更新: _qdu714QT1E → uMxa6Z_YfD0
   - id: curated-r2-18944c56
     name: 本栖湖から富士山(YBS)
     operator: "YBS山梨放送"
-    video_id: "_qdu714QT1E"
+    video_id: "uMxa6Z_YfD0"
     category: scenic
     prefecture: "19"
     lat: 35.4522
@@ -4968,10 +4973,11 @@ cameras:
   # ---- 2026-08-22 津波観測 第2弾(YouTube) ----
   # 2026-09-01 配信枠更新: NVZSmBwvtaQ → R5ExsReQMnI
   # 2026-09-23 配信枠更新: R5ExsReQMnI → IvLscoOQclM
+  # 2026-12-30 チャンネル登録化（旧 IvLscoOQclM。配信枠が替わるため）
   - id: curated-hors-hasaki
     name: 波崎海洋研究施設 観測桟橋（鹿島灘）
     operator: 港湾空港技術研究所
-    video_id: IvLscoOQclM
+    channel_id: UCwnL1oawHTCb7xZw0GzNnmw
     category: coast
     prefecture: "08"
     lat: 35.767437
@@ -6128,10 +6134,11 @@ cameras:
     lng: 131.42686
     note: "oEmbed 200確認(2026-08-24)。チャンネル/live または /streams で配信中(LIVE)確認(2026-08-24)。座標:Nominatim(別府市城島高原)。geo=城島高原パーク, 別府市, 大分県, 874-8666, 日本"
 
+  # 2026-12-30 配信枠更新: J8E-prFNjOA → BHFde_cjO0Y
   - id: curated-shrine-tarumaesan
     name: "樽前山神社 参道・境内"
     operator: "街角ライブカメラ（YouTubeチャンネル名。樽前山神社設置）"
-    video_id: "J8E-prFNjOA"
+    video_id: "BHFde_cjO0Y"
     category: "scenic"
     prefecture: "01"
     lat: 42.67895
@@ -6170,10 +6177,11 @@ cameras:
     note: "oEmbed 200確認(2026-08-24)。チャンネル/live または /streams で配信中(LIVE)確認(2026-08-24)。座標:Nominatim(身延町身延)。geo=久遠寺, 身延, 身延町, 南巨摩郡, 山梨県, 409-2593, 日本"
 
   # 2026-09-23 配信枠更新: UsmzDJtTraM → QnqdUyl5zaY
+  # 2026-12-30 配信枠更新: QnqdUyl5zaY → I4MO8qVJkJc
   - id: curated-temple-hieizan-daireien-parking
     name: "比叡山延暦寺大霊園 大駐車場"
     operator: "比叡山延暦寺大霊園"
-    video_id: QnqdUyl5zaY
+    video_id: "I4MO8qVJkJc"
     category: "other"
     prefecture: "25"
     lat: 35.16201
@@ -6259,10 +6267,11 @@ cameras:
     lng: 135.82082
     note: "oEmbed 200確認(2026-08-24)。@kyototouristspotlive の/streamsでLIVE確認。既存「京都観光混雑状況Live」系列の未登録分。座標:Nominatim。geo=寂光院, 草生上野線, 大原草生町, 大原, 左京区, 京都市, 京都府, 601-1242, 日本"
 
+  # 2026-12-30 配信枠更新: 5Ica9fIP_Ng → LQNFwE2DoHY
   - id: curated-kyoto-zuishinin
     name: "京都 随心院"
     operator: "京都観光混雑状況Live"
-    video_id: "5Ica9fIP_Ng"
+    video_id: "LQNFwE2DoHY"
     category: "scenic"
     prefecture: "26"
     lat: 34.96023
@@ -8680,10 +8689,11 @@ cameras:
     lng: 136.765
     note: "oEmbed 200 / isLiveNow:true。タイトルに10/13配信停止予定(夏山期間限定)。白山室堂ビジターセンターの既知座標"
 
+  # 2026-12-30 配信枠更新: cL2zQrbW3vg → hvpzxZB1US8
   - id: curated-mountain-tsukubasan-channel-miyukigahara
     name: "筑波山 御幸ヶ原（筑波山チャンネル）"
     operator: "筑波山チャンネル"
-    video_id: "cL2zQrbW3vg"
+    video_id: "hvpzxZB1US8"
     category: "scenic"
     prefecture: "08"
     lat: 36.226
@@ -9109,10 +9119,11 @@ cameras:
   # lng: 135.7768
   # note: "oEmbed 200 / isLiveNow:true。公式チャンネル"
 
+  # 2026-12-30 配信枠更新: POMYJSiGEo0 → 5Gh5hwFz_fk
   - id: curated-temple-saihoji-maizuru
     name: "西法寺（舞鶴）"
     operator: "西法寺"
-    video_id: "POMYJSiGEo0"
+    video_id: "5Gh5hwFz_fk"
     category: "scenic"
     prefecture: "26"
     lat: 35.4511
@@ -12117,6 +12128,7 @@ cameras:
     channel_id: UCf_xNp0VLb7v392IeiWC2CA
     live_match: 雨水路
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.youtube.com/watch?v=rII7vYxzMWs'
+  # 2026-12-30 配信枠更新: MHEcWrKRKh8 → -HczNnc8WN4
   - id: curated-lcdb-396217f5
     name: テレビ神奈川富士山
     operator: テレビ神奈川(tvk3ch)
@@ -12124,7 +12136,7 @@ cameras:
     prefecture: '14'
     lat: 35.385265
     lng: 139.044024
-    video_id: MHEcWrKRKh8
+    video_id: "-HczNnc8WN4"
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.tvk-yokohama.com/'
   # 2026-10-28 チャンネル登録化（旧 V2opV-U3VRI。同チャンネルが複数拠点を同時配信するので題名に「イッツコムスタジオ市が尾」を含む枠だけを選ぶ）
   - id: curated-lcdb-3d40d36a
@@ -13030,6 +13042,7 @@ cameras:
     channel_id: UCmKf9eG5VDWv3XMEMvRqwWQ
     live_match: 郡山城情報館駐車場
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.yk-kankou.jp/spotDetail179.html'
+  # 2026-12-30 配信枠更新: wcLsf4cq_eI → -5F-QtPe6j8
   - id: curated-lcdb-7b9ae89a
     name: 郡山城跡
     operator: 大和郡山市役所
@@ -13037,7 +13050,7 @@ cameras:
     prefecture: '29'
     lat: 34.651748
     lng: 135.77428
-    video_id: wcLsf4cq_eI
+    video_id: "-5F-QtPe6j8"
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.city.yamatokoriyama.lg.jp/soshiki/chiikishinkoka/kanko/2/1630.html'
   - id: curated-lcdb-c02c693a
     name: やまと郡山城ホール駐車場
@@ -16174,6 +16187,7 @@ cameras:
     lng: 139.063668
     video_id: 2hu2Lc5zO4o
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.ybs.jp/'
+  # 2026-12-30 配信枠更新: WjVH-0qSwOw → ZPa9fEC6XqE
   - id: curated-lcdb-2b0a1224
     name: 忍野CATV富士山
     operator: 忍野CATV
@@ -16181,7 +16195,7 @@ cameras:
     prefecture: '19'
     lat: 35.425849
     lng: 138.881724
-    video_id: WjVH-0qSwOw
+    video_id: "ZPa9fEC6XqE"
     note: 'ライブカメラDB索引経由。oEmbed 200・isLive確認。座標は地図中心(概略)。掲載元: https://www.youtube.com/watch?v=WjVH-0qSwOw'
 
   # --- livecam.asia 索引経由の一次ソース確認分 (2026-08-29) ---
@@ -16373,6 +16387,7 @@ cameras:
   # video_id: laW5cace19E
   # note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 益田川漁業協同組合 がライブ配信中！)。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.mashitagawa.jp/'
   # 2026-08-31 配信枠更新: _T7uS8rAGtc → 3jd8V_o17N0
+  # 2026-12-30 配信枠更新: 3jd8V_o17N0 → ns1A-KTHrCk
   - id: curated-lcdb-cfbff66e
     name: 金華山山頂
     operator: ぎふ金華山ロープウェー
@@ -16380,7 +16395,7 @@ cameras:
     prefecture: '21'
     lat: 35.432269
     lng: 136.777989
-    video_id: 3jd8V_o17N0
+    video_id: "ns1A-KTHrCk"
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 自分の配信)。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.kinkazan.co.jp/pages/live_camera'
   # 2026-09-01 配信枠更新: bUvOgjaoDO4 → 3_N34R-LDn8
   - id: curated-lcdb-a41070b9
@@ -17044,6 +17059,7 @@ cameras:
     lng: 135.501963
     video_id: VsE1-B2nZso
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 北野病院　採血コーナー　待ち時間ライブ配信です。)。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.kitano-hp.or.jp/'
+  # 2026-12-30 チャンネル登録化（旧 Gp7pjA_OeoY。日替わりの配信枠）
   - id: curated-lcdb-8eb26476
     name: 明覚寺
     operator: 浄土真宗本願寺派明覚寺
@@ -17051,7 +17067,7 @@ cameras:
     prefecture: '27'
     lat: 34.385594
     lng: 135.274847
-    video_id: Gp7pjA_OeoY
+    channel_id: UCCPpAE9B3f_MizQFVivp8zQ
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 令和8/8/29 明覚寺 みょうかくじ 本堂 リモート 参拝)。oEmbed 200。座標は地図中心(概略)。掲載元: http://www.myokakuji.com/'
   - id: curated-lcdb-d0c8d4f4
     name: 理容ルパン富田本店混雑状況
@@ -17329,10 +17345,11 @@ cameras:
     channel_id: "UCORWlxVcJjm3UWsmjDZqDFA"
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 【4K】富山短期大学 立山連峰 ライブカメラ 2026/08/29 PM)。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.toyama-c.ac.jp/'
   # 2026-12-03 配信枠更新: Kuy0xi4ndhU → iMTmavLLlOs
+  # 2026-12-30 配信枠更新: iMTmavLLlOs → 8CVbNk79pp4
   - id: curated-lcdb-da057a14
     name: 熊野那智大社那智の瀧
     operator: 熊野那智大社
-    video_id: "iMTmavLLlOs"
+    video_id: "8CVbNk79pp4"
     category: scenic
     prefecture: '30'
     lat: 33.674232
@@ -18032,15 +18049,16 @@ cameras:
     video_id: IJC9vmvNfWk
     note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: ハチ高原　ホテルプラトーこのはな　ライブカメラ)。oEmbed 200。座標は地図中心(概略)。掲載元: https://hotel-konohana.com/webcamera640.jpg'
   # 2026-09-23 配信枠更新: R5ExsReQMnI → IvLscoOQclM
-  - id: curated-lcdb-7f9ece00
-    name: 鹿島灘鹿島灘波崎海洋研究施設
-    operator: 波崎海洋研究施設
-    category: coast
-    prefecture: 08
-    lat: 35.840229
-    lng: 140.758762
-    video_id: IvLscoOQclM
-    note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 【LIVE】砂浜ライブカメラ：太平洋側 茨城県鹿島灘 Hasaki Beach )。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.pari.go.jp/about/facilities/hzk/'
+  # 2026-12-30 退役: curated-hors-hasaki と同じ配信の二重登録
+  # - id: curated-lcdb-7f9ece00
+  #   name: 鹿島灘鹿島灘波崎海洋研究施設
+  #   operator: 波崎海洋研究施設
+  #   category: coast
+  #   prefecture: 08
+  #   lat: 35.840229
+  #   lng: 140.758762
+  #   video_id: IvLscoOQclM
+  #   note: 'ライブカメラDB索引→チャンネル配信一覧で現在のライブ枠を特定(タイトル: 【LIVE】砂浜ライブカメラ：太平洋側 茨城県鹿島灘 Hasaki Beach )。oEmbed 200。座標は地図中心(概略)。掲載元: https://www.pari.go.jp/about/facilities/hzk/'
   - id: curated-lcdb-c2e0e7c8
     name: トニイ珠洲市内沿岸部
     operator: トニイの珠洲チャンネル(Tony’s Suzu Channel.)
@@ -20425,11 +20443,12 @@ cameras:
     note: "2026-09-30 全国多角調査(transport_culture)。status=OK isLiveNow=true embed=true（22:10）。以前の枠 D8AlstxJhuk は LOGIN_REQUIRED（非公開）で現行枠に切替済み。枠が変わりやすいので channel_id 併記"
 
   # 2026-10-14 配信枠更新: ylwAxICbJkA → I6dX-AFFwX4
+  # 2026-12-30 配信枠更新: I6dX-AFFwX4 → o156bAigpXg
   - id: curated-tc-hotel-kuu-kyoto-higashihonganji
     name: "京都 東本願寺・烏丸通（HOTEL KUU KYOTO）"
     operator: "HOTEL KUU KYOTO"
     category: other
-    video_id: "I6dX-AFFwX4"
+    video_id: "o156bAigpXg"
     prefecture: "26"
     lat: 34.9925
     lng: 135.759
@@ -27077,10 +27096,11 @@ cameras:
     lng: 138.5897
     note: "2026-12-03 追加（冬のカメラ調査）。2026-12-03 12:00 JST watch ページで isLiveNow・playableInEmbed・チャンネルID を確認"
 
+  # 2026-12-30 配信枠更新: atSLRsIDOgk → CgWe_tZStEg
   - id: curated-wn-y-9720997d
     name: "新倉山浅間公園 忠霊塔展望デッキ（富士山）"
     operator: "富士吉田市（【公式】ふじよしだ-観光・イベント広報）"
-    video_id: "atSLRsIDOgk"
+    video_id: "CgWe_tZStEg"
     category: scenic
     prefecture: "19"
     lat: 35.5006
@@ -29342,3 +29362,216 @@ cameras:
     lat: 35.3194
     lng: 139.5513
     note: "2026-12-21 藤沢周辺の YouTube 調査。同日 watch で配信中・playableInEmbed=true を確認。同時配信のあるチャンネルのため video_id。座標は既収録の第1カメラ付近（推定）"
+
+  # ---- 2026-12-30 初詣・初日の出の調査（ユーザー判断で採用。同日に再生画面を確認） ----
+  - id: curated-ny-y-46762570
+    name: "弥彦 温泉街入口「弥彦」交差点（年末年始）"
+    operator: "弥彦村"
+    video_id: "KEoScGGgR-Q"
+    category: road
+    prefecture: "15"
+    lat: 37.7015
+    lng: 138.8318
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。年末年始だけの枠。終了後に退役する"
+
+  - id: curated-ny-y-20e55341
+    name: "弥彦 おもてなし広場前（年末年始）"
+    operator: "弥彦村"
+    video_id: "z_GUuoa8lfA"
+    category: other
+    prefecture: "15"
+    lat: 37.7035
+    lng: 138.8295
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。年末年始だけの枠。終了後に退役する"
+
+  - id: curated-ny-y-edc4ce69
+    name: "弥彦 県信用組合交差点（年末年始）"
+    operator: "弥彦村"
+    video_id: "3pFD7cmWR-4"
+    category: road
+    prefecture: "15"
+    lat: 37.705
+    lng: 138.8275
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。年末年始だけの枠。終了後に退役する"
+
+  - id: curated-ny-y-8642c3c8
+    name: "彌彦神社 一の鳥居前（年末年始）"
+    operator: "弥彦村"
+    video_id: "_MxwB0VxdsU"
+    category: scenic
+    prefecture: "15"
+    lat: 37.70691
+    lng: 138.82622
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。年末年始だけの枠。終了後に退役する"
+
+  - id: curated-ny-y-01425f1b
+    name: "彌彦神社前 大門町駐車場 下段（年末年始）"
+    operator: "弥彦村"
+    video_id: "AI4T54Knl20"
+    category: other
+    prefecture: "15"
+    lat: 37.7068
+    lng: 138.827
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。年末年始だけの枠。終了後に退役する"
+
+  - id: curated-ny-y-c9d85027
+    name: "彌彦神社前 大門町大型車駐車場 上段（年末年始）"
+    operator: "弥彦村"
+    video_id: "YcNwNNgB1pc"
+    category: other
+    prefecture: "15"
+    lat: 37.7072
+    lng: 138.8274
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。年末年始だけの枠。終了後に退役する"
+
+  - id: curated-ny-y-96b6fbd8
+    name: "弥彦競輪第1駐車場 南側入口・城山通り（年末年始）"
+    operator: "弥彦村"
+    video_id: "Ic2inbtBXWY"
+    category: road
+    prefecture: "15"
+    lat: 37.704
+    lng: 138.824
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。年末年始だけの枠。終了後に退役する"
+
+  - id: curated-ny-y-d460fd7a
+    name: "弥彦競輪第5駐車場・城山通り（年末年始）"
+    operator: "弥彦村"
+    video_id: "c7Iyhs-wL9U"
+    category: road
+    prefecture: "15"
+    lat: 37.703
+    lng: 138.8225
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。年末年始だけの枠。終了後に退役する"
+
+  - id: curated-ny-y-6f7156a7
+    name: "櫛引八幡宮 境内（正月）"
+    operator: "櫛引八幡宮"
+    video_id: "bEnqzY269Jo"
+    category: scenic
+    prefecture: "02"
+    lat: 40.4896
+    lng: 141.4348
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。年末年始だけの枠。終了後に退役する"
+
+  - id: curated-ny-y-c7c633ca
+    name: "成田山新勝寺 新参道"
+    operator: "成田市観光協会"
+    video_id: "GQj-Xs7yBlc"
+    category: scenic
+    prefecture: "12"
+    lat: 35.7838
+    lng: 140.3172
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。"
+
+  - id: curated-ny-y-f7907a43
+    name: "成田山新勝寺 総門前"
+    operator: "成田市観光協会"
+    video_id: "AtG0HU_e2ug"
+    category: scenic
+    prefecture: "12"
+    lat: 35.7851
+    lng: 140.318
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。"
+
+  - id: curated-ny-y-34c2c631
+    name: "善巧寺 境内（黒部市）"
+    operator: "白雪山善巧寺"
+    video_id: "V0F0We_WBIQ"
+    category: scenic
+    prefecture: "16"
+    lat: 36.8636
+    lng: 137.5208
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。"
+
+  - id: curated-ny-y-7676755e
+    name: "草津 白根神社参道（livecamera24）"
+    operator: "livecamera24.jp"
+    channel_id: UCjngLF19d2ep1NcbaS30G7g
+    category: scenic
+    prefecture: "10"
+    lat: 36.6238
+    lng: 138.5954
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。"
+
+  - id: curated-ny-y-98aa000f
+    name: "西宮神社 参道"
+    operator: "西宮神社"
+    video_id: "7ozycpzkvxU"
+    category: scenic
+    prefecture: "28"
+    lat: 34.7343
+    lng: 135.3359
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。"
+
+  - id: curated-ny-y-da3d330f
+    name: "八坂神社 西楼門 参道（年末年始）"
+    operator: "京都市観光協会"
+    video_id: "DeoJuSfhii4"
+    category: scenic
+    prefecture: "26"
+    lat: 35.0037
+    lng: 135.7785
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。2027-01-05 までの枠。終了後に退役する"
+
+  - id: curated-ny-y-eebe03a8
+    name: "須佐神社 境内"
+    operator: "須佐神社"
+    video_id: "nVZZsduNE4k"
+    category: scenic
+    prefecture: "32"
+    lat: 35.2377
+    lng: 132.7414
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。"
+
+  - id: curated-ny-y-ab806431
+    name: "京都 仁和寺"
+    operator: "京都観光混雑状況Live"
+    video_id: "zOmsv_U32DA"
+    category: scenic
+    prefecture: "26"
+    lat: 35.0285
+    lng: 135.7145
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。"
+
+  - id: curated-ny-y-4f504f71
+    name: "上色見熊野座神社 参拝者駐車場"
+    operator: "阿蘇DC"
+    video_id: "xFeWZBySflU"
+    category: other
+    prefecture: "43"
+    lat: 32.8538
+    lng: 131.1585
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。"
+
+  - id: curated-ny-y-7611bee4
+    name: "京都 八坂神社前（livecamera24）"
+    operator: "livecamera24.jp"
+    channel_id: UCZYLLEEenE2C8rC0ZBzdqUQ
+    embed: false
+    category: other
+    prefecture: "26"
+    lat: 35.0035
+    lng: 135.7765
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認（埋め込み不可）。座標は地点名からの推定。"
+
+  - id: curated-ny-y-6fc001ef
+    name: "精進湖民宿村から富士山"
+    operator: "精進湖民宿村"
+    channel_id: UCFgYp_dOj7S-wRroOxBD2Ag
+    category: scenic
+    prefecture: "19"
+    lat: 35.4814
+    lng: 138.6264
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。"
+
+  - id: curated-ny-y-4f18ccd5
+    name: "日南 梅ヶ浜（ii-nami）"
+    operator: "いい波プロジェクト(ii-nami)"
+    channel_id: UCAu_SrUI1IBv8wFgYSi6kVg
+    live_match: 梅ヶ浜
+    category: coast
+    prefecture: "45"
+    lat: 31.5885
+    lng: 131.4068
+    note: "2026-12-30 初詣・初日の出の調査。同日 watch で配信中を確認・playableInEmbed=true。座標は地点名からの推定。"
