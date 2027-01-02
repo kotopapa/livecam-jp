@@ -1,5 +1,5 @@
 {
- "version": "2026-12-02T15:23:05Z",
+ "version": "2027-01-02T00:24:12Z",
  "notice": "商品リンクにはアフィリエイトプログラムを利用しています。",
  "merchants": {
   "_comment": "バリューコマースの提携承認状況。true にして publish するとアプリ更新なしで導線に出る（キーは app/lib/config.dart の vcMerchants.key / hotelSites.key）",
@@ -1023,12 +1023,6 @@
        "shop": "official",
        "title": "山善 防災バッグ 一次避難用 災害対策30点セット YBG-30（18L・1.97kg・防災士監修）",
        "url": "https://yamazenbizcom.jp/item/22666.html",
-       "checked_at": "2026-09-01"
-      },
-      {
-       "shop": "official",
-       "title": "ミドリ安全 非常持出セット17（9点・保存年数5年）",
-       "url": "https://ec.midori-anzen.com/shop/g/g4082100554/",
        "checked_at": "2026-09-01"
       }
      ]
