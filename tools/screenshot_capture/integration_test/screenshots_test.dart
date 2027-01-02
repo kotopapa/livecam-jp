@@ -320,8 +320,14 @@ void main() {
     await snap(tester, 'bosai_quake');
     await tapText(tester, l10n.bosaiTabWarning, after: 4);
     await snap(tester, 'bosai_warning');
-    await tapText(tester, l10n.bosaiTabHeat, after: 4);
-    await snap(tester, 'bosai_heat');
+    // 3 番目のタブは季節で入れ替わる（4/22〜10/21 熱中症、ほかは積雪）
+    if (find.text(l10n.bosaiTabHeat).evaluate().isNotEmpty) {
+      await tapText(tester, l10n.bosaiTabHeat, after: 4);
+      await snap(tester, 'bosai_heat');
+    } else if (find.text(l10n.bosaiTabSnow).evaluate().isNotEmpty) {
+      await tapText(tester, l10n.bosaiTabSnow, after: 6);
+      await snap(tester, 'bosai_snow');
+    }
     await push(tester, const XAccountsScreen(), after: 5);
     await snap(tester, 'x_accounts');
     await pop(tester);
