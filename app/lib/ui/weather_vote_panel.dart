@@ -92,6 +92,28 @@ String? nearestMunicipality(Iterable<Camera> cameras, double lat, double lng,
   return math.sqrt(bestD) * 111.0 <= maxKm ? best : null;
 }
 
+/// 市区町村 [muni]（JIS 5桁）へ地図を動かすときの行き先。その市区町村のカメラのうち、
+/// 真ん中（緯度・経度の中央値）にいちばん近い 1 台の位置を返す。カメラの位置そのものなので、
+/// そこで [nearestMunicipality] を引くと同じ市区町村になる。1 台も無ければ null
+(double, double)? municipalityCenter(Iterable<Camera> cameras, String muni) {
+  final pts = <(double, double)>[
+    for (final c in cameras)
+      if (c.municipality == muni && !c.isWorld && c.lat != null && c.lng != null)
+        (c.lat!, c.lng!),
+  ];
+  if (pts.isEmpty) return null;
+  final lats = [for (final p in pts) p.$1]..sort();
+  final lngs = [for (final p in pts) p.$2]..sort();
+  final mLat = lats[lats.length ~/ 2], mLng = lngs[lngs.length ~/ 2];
+  final k = math.cos(mLat * math.pi / 180);
+  double d2((double, double) p) {
+    final dy = p.$1 - mLat, dx = (p.$2 - mLng) * k;
+    return dx * dx + dy * dy;
+  }
+
+  return pts.reduce((a, b) => d2(a) <= d2(b) ? a : b);
+}
+
 /// 最後の既知位置から現在地の区域を求める。位置情報の許可は新たに求めない。
 /// 逆ジオコーダは、前回から 1km 以上動いたときだけ呼ぶ（結果は端末に控える）
 Future<HereArea?> loadHereArea() async {
@@ -165,7 +187,7 @@ class _WxTile extends StatelessWidget {
   }
 }
 
-/// 全国の直近 6 時間（区域の「いま」に票が無いときに出す）
+/// 全国の直近 6 時間（「いま」を見ているあいだ、区域の票の下に出す）
 class NationLine {
   const NationLine(this.total, this.items);
   final int total;
@@ -189,10 +211,15 @@ class VoteBody extends StatefulWidget {
     this.hideWhenEmpty = false,
     this.loading = false,
     this.nation,
+    this.onNationTap,
   });
 
-  /// 全国の直近 6 時間。区域の「いま」に票が無いときだけ出す
+  /// 全国の直近 6 時間。「いま」を見ているあいだ出す（2027-01-02 利用者指摘:
+  /// 投票したとたんに消えていた）。過去の時間帯の内訳を見ているあいだは出さない
   final NationLine? nation;
+
+  /// 全国の行の市区町村を押したとき（JIS 5桁）。地図をその場所へ動かす
+  final ValueChanged<String>? onNationTap;
   final HereArea area;
   final VoteTally? tally;
   final DateTime wall;
@@ -302,7 +329,6 @@ class _VoteBodyState extends State<VoteBody> {
           ]),
         if (widget.nation != null &&
             widget.nation!.total > 0 &&
-            total == 0 &&
             past == null &&
             !waiting)
           _nationRow(context, widget.nation!, sub),
@@ -319,7 +345,6 @@ class _VoteBodyState extends State<VoteBody> {
       padding: const EdgeInsets.only(top: 6),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Text(l.wvNation(nation.total), style: sub),
-        const SizedBox(height: 3),
         Row(children: [
           for (final (name, v) in nation.items)
             Flexible(
@@ -327,8 +352,17 @@ class _VoteBodyState extends State<VoteBody> {
                 padding: const EdgeInsets.only(right: 10),
                 child: Semantics(
                   label: '$name ${voteKindLabel(l, v.kind)} ${v.timeLabel}',
+                  button: widget.onNationTap != null,
                   excludeSemantics: true,
-                  child: Row(mainAxisSize: MainAxisSize.min, children: [
+                  child: InkWell(
+                    key: Key('weather_vote_nation_${v.muni}'),
+                    borderRadius: BorderRadius.circular(6),
+                    onTap: widget.onNationTap == null
+                        ? null
+                        : () => widget.onNationTap!(v.muni),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 5),
+                      child: Row(mainAxisSize: MainAxisSize.min, children: [
                     _WxTile(v.kind, size: 16),
                     const SizedBox(width: 4),
                     Flexible(
@@ -339,7 +373,8 @@ class _VoteBodyState extends State<VoteBody> {
                     ),
                     const SizedBox(width: 4),
                     Text(v.timeLabel, style: sub.copyWith(fontSize: 10)),
-                  ]),
+                  ])),
+                  ),
                 ),
               ),
             ),
@@ -471,6 +506,7 @@ class WeatherVotePanel extends StatefulWidget {
     this.viewMuni,
     this.viewLat,
     this.viewLng,
+    this.onOpenMunicipality,
     this.hereLoader = loadHereArea,
     this.areaLoader,
     this.votes,
@@ -486,6 +522,9 @@ class WeatherVotePanel extends StatefulWidget {
   /// 地図の中心（見ている場所の気温を最寄りのアメダスから取る）
   final double? viewLat;
   final double? viewLng;
+
+  /// 全国の行の市区町村を押したとき（JIS 5桁）。地図をその場所へ動かす
+  final ValueChanged<String>? onOpenMunicipality;
   final HereAreaLoader hereLoader;
   final MuniAreaLoader? areaLoader;
   final WeatherVotes? votes;
@@ -526,7 +565,7 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   MuniWarnings? _placeWarn;
   VoteTally? _viewTally;
 
-  /// 全国の直近 6 時間（区域の「いま」に票が無いときに出す）
+  /// 全国の直近 6 時間
   NationLine? _nation;
   bool _nationLoading = false;
 
@@ -622,11 +661,13 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
   }
 
   /// 全国の直近 6 時間を読み、新しい順に 3 件の名前を引く
-  Future<void> _loadNation() async {
+  Future<void> _loadNation({bool fresh = false}) async {
     if (_nationLoading || !WeatherVotes.enabled) return;
     _nationLoading = true;
     try {
-      final now = await _votes.fetchNation(nowJst: _wall());
+      final now = fresh
+          ? await _votes.fetchNation(nowJst: _wall(), maxAge: Duration.zero)
+          : await _votes.fetchNation(nowJst: _wall());
       if (!mounted || now == null) return;
       final ja = Localizations.localeOf(context).languageCode == 'ja';
       final items = <(String, NationVote)>[];
@@ -754,7 +795,16 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
       t.add(mine.slot, mine.kind, 1);
       _mine = mine;
     });
+    // 全国の行に自分の票を入れる
+    _loadNation(fresh: true);
     Analytics.event('weather_vote', params: {'kind': kind.name, 'changed': prev == null ? 0 : 1});
+  }
+
+  /// 全国の行の市区町村へ地図を動かす。「現在地」で戻していた区域でも、その票を出す
+  void _openMuni(String muni) {
+    if (_viewDismissed != null) setState(() => _viewDismissed = null);
+    Analytics.event('weather_vote_nation_open');
+    widget.onOpenMunicipality?.call(muni);
   }
 
   Future<void> _toggle() async {
@@ -880,7 +930,8 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
                       tally: _viewTally,
                       wall: _wall(),
                       loading: _viewLoading,
-                      nation: _nation)
+                      nation: _nation,
+                      onNationTap: _openMuni)
                   : VoteBody(
                       // 同じ区域の別の市区町村を見ているときも、票は現在地の区域のもの
                       area: here!,
@@ -891,6 +942,7 @@ class _WeatherVotePanelState extends State<WeatherVotePanel> {
                       onVote: _vote,
                       showMuni: atHere,
                       nation: _nation,
+                      onNationTap: _openMuni,
                     ),
             ),
         ]),

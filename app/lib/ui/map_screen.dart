@@ -4183,6 +4183,14 @@ class _MapScreenState extends State<MapScreen> {
     if (muni != _voteViewMuni && mounted) setState(() => _voteViewMuni = muni);
   }
 
+  /// みんなの天気の「全国では…」の市区町村を押したとき、その市区町村へ地図を動かす。
+  /// 位置はその市区町村のカメラの真ん中（中央値）。1 台も無ければ動かさない
+  void _openVoteMunicipality(String muni) {
+    final c = municipalityCenter(widget.app.repository.cameras, muni);
+    if (c == null) return;
+    _moveCamera(LatLng(c.$1, c.$2), _zoom < 11 ? 11 : _zoom);
+  }
+
   Widget _mapStackSized(BuildContext context) {
     final pins = _pinBitmapsFor(context);
     if (!_pinsPreloaded) {
@@ -4565,7 +4573,8 @@ class _MapScreenState extends State<MapScreen> {
             app: widget.app,
             viewMuni: _voteViewMuni,
             viewLat: _center.latitude,
-            viewLng: _center.longitude),
+            viewLng: _center.longitude,
+            onOpenMunicipality: _openVoteMunicipality),
         AnimatedSize(
           duration: const Duration(milliseconds: 180),
           curve: Curves.easeOut,

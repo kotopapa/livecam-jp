@@ -214,6 +214,7 @@ void main() {
     final app = AppState(CameraRepository(
         api: ApiClient(client: MockClient((_) async => http.Response('', 404))),
         cache: CacheStore(Directory.systemTemp)));
+    final opened = <String>[];
     HereArea area(String muni, String name) => HereArea(
         muni: muni, muniName: name, area: '${muni.substring(0, 2)}0010', areaName: '区域', areaEnName: '');
     await tester.pumpWidget(MaterialApp(
@@ -225,6 +226,7 @@ void main() {
           app: app,
           votes: votes,
           loadExtras: false,
+          onOpenMunicipality: opened.add,
           areaLoader: (m) async =>
               area(m, const {'06201': '山形市', '35215': '周南市'}[m] ?? ''),
           hereLoader: () async => area('14205', '藤沢市'),
@@ -241,7 +243,11 @@ void main() {
     await tester.tap(find.byKey(const Key('weather_vote_snow')));
     await tester.pumpAndSettle();
     expect(find.text('いま 1人'), findsOneWidget);
-    expect(find.byKey(const Key('weather_vote_nation')), findsNothing);
+    // 投票したあとも全国の行は残る（2027-01-02 利用者指摘）
+    expect(find.byKey(const Key('weather_vote_nation')), findsOneWidget);
+    // 市区町村を押すと、その市区町村へ地図を動かす合図が出る
+    await tester.tap(find.byKey(const Key('weather_vote_nation_06201')));
+    expect(opened, ['06201']);
   });
 
   test('区域・市区町村コードが数字でなければ送らない', () async {
@@ -350,6 +356,8 @@ void main() {
     expect(nearestMunicipality(cams, 35.35, 139.50), '14205');
     expect(nearestMunicipality(cams, 35.44, 139.63), '14104');
     expect(nearestMunicipality(cams, 33.0, 135.0), isNull);
+    expect(municipalityCenter(cams, '14205'), (35.34, 139.49));
+    expect(municipalityCenter(cams, '01100'), isNull);
   });
 
   testWidgets('地図を別の区域へ動かすと見るだけの表示になり、「現在地」で戻る', (tester) async {
